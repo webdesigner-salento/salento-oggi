@@ -1,6 +1,28 @@
 {
- "updated_at": "2026-11-29T23:45:41.101667+00:00",
+ "updated_at": "2026-11-30T04:41:40.849262+00:00",
  "items": [
+  {
+   "id": "65d3e700cb18",
+   "title": "Come l’estrema destra ha conquistato il parlamento europeo",
+   "summary": "Il Partito popolare a Strasburgo vota spesso i provvedimenti con i sovranisti, sposando i loro valori senza dichiararlo apertamente. L’inchiesta di un gruppo di giornali europei svela meccanismi e pr…",
+   "image": "https://media.internazionale.it/images/2026/11/26/364932-hd.jpg",
+   "url": "https://www.internazionale.it/reportage/gian-paolo-accardo/2026/11/30/estrema-destra-parlamento-europeo",
+   "source": "Internazionale",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-11-30T05:28:03+01:00"
+  },
+  {
+   "id": "c012d422a20f",
+   "title": "La Spagna scarica Sànchez: al leader socialista non riesce l’ultimo miracolo. Cade l’ultimo argine alla destra in Europa dopo 8 anni di governo tra riforme sociali, parole radicali e i no a Trump",
+   "summary": "L’era di Pedro Sànchez è finita, almeno per ora. Nelle urne spagnole – rigonfie di voti come solo nei primi anni della democrazia – cade l’ultimo baluardo della sinistra europea, quello che per anni…",
+   "image": null,
+   "url": "https://www.ilfattoquotidiano.it/2026/11/30/la-spagna-scarica-sanchez-al-leader-socialista-non-riesce-lultimo-miracolo-cade-lultimo-argine-alla-destra-in-europa-dopo-8-anni-di-governo-tra-riforme-sociali-parole-radicali-e-i-no-a-trump/8587771/",
+   "source": "Il Fatto Quotidiano",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-11-29T23:54:39+00:00"
+  },
   {
    "id": "147d82d6501f",
    "title": "Lecce, contro l'Atalanta di Krstovic serve una prova di carattere. Le probabili formazioni",
@@ -66,6 +88,17 @@
    "category": "Altro",
    "zone": "Italia",
    "published_at": "2026-11-29T22:26:27+00:00"
+  },
+  {
+   "id": "2f654e342fbe",
+   "title": "Associazione editori a Taranto il 30 novembre",
+   "summary": "Proposta per il riconoscimento dell’autonomia dell’impresa editoriale pugliese",
+   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/9975122417713/associazione-editori-a-taranto-il-30-novembre.png",
+   "url": "https://www.lecceprima.it/eventi/associazione-editori-a-taranto-il-30-novembre-15687413.html",
+   "source": "LeccePrima",
+   "category": "Eventi",
+   "zone": "Taranto",
+   "published_at": "2026-11-29T23:05:00+01:00"
   },
   {
    "id": "dbc05f6b419b",
@@ -1047,6 +1080,17 @@
    "published_at": "2026-11-29T13:21:31+00:00"
   },
   {
+   "id": "daaa9ff7643f",
+   "title": "Il tamburello nella storia musicale europea: a Lecce la presentazione del volume di Andrea Piccioni",
+   "summary": "Dal contesto delle feste popolari ai salotti aristocratici e alle sale da concerto, il tamburello h…",
+   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/10331910673906/il-tamburello-nella-storia-musicale-europea-a-lecce-la-presentazione-del-volume-di-andrea-piccioni-al-conservatorio-tito-schipa.jpg",
+   "url": "https://www.lecceprima.it/eventi/cultura/il-tamburello-nella-storia-musicale-europea-a-lecce-15697016.html",
+   "source": "LeccePrima",
+   "category": "Cultura",
+   "zone": "Lecce",
+   "published_at": "2026-11-29T14:09:00+01:00"
+  },
+  {
    "id": "9da4920f7f29",
    "title": "Finale Coppa Davis, Italia-Spagna in diretta: iniziata la sfida Cobolli-Alcaraz. Musetti ha vinto la maratona contro Jodar | Risultato live",
    "summary": "L'articolo Finale Coppa Davis, Italia-Spagna in diretta: iniziata la sfida Cobolli-Alcaraz. Musetti ha vinto la maratona contro Jodar | Risultato live proviene da Il Fatto Quotidiano .",
@@ -1353,6 +1397,17 @@
    "category": "Cronaca",
    "zone": "Lecce",
    "published_at": "2026-11-29T12:13:11+01:00"
+  },
+  {
+   "id": "836bba7ae1a0",
+   "title": "Monteroni, vittoria di carattere: San Vito superato 65-48",
+   "summary": "Monteroni, vittoria di carattere: San Vito superato 65-48! *La Stefanizzi Insurance Partners Nuova…",
+   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/23456687634701/monteroni-vittoria-di-carattere-san-vito-superato-65-48.jpg",
+   "url": "https://www.lecceprima.it/sport/basket/monteroni-vittoria-di-carattere-san-vito-superato-65-48-15702155.html",
+   "source": "LeccePrima",
+   "category": "Altro",
+   "zone": "Salento",
+   "published_at": "2026-11-29T12:12:00+01:00"
   },
   {
    "id": "212938f168c2",
@@ -1991,28 +2046,6 @@
    "category": "Altro",
    "zone": "Salento",
    "published_at": "2026-11-29T08:00:00+01:00"
-  },
-  {
-   "id": "22edb8a4397e",
-   "title": "Davanti alla pervasività del flusso di informazioni, meglio leggere un libro: ecco perché",
-   "summary": "di Fabrizio Caruso Viviamo nell’era dei social media e degli schermi: la loro pervasività rende veramente arduo sottrarsi al loro richiamo ammaliante. Anche per i lettori più motivati, la competizion…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/11/29/lettura-libri-sovraccarico-informativo-dobelli/8584438/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Cultura",
-   "zone": "Italia",
-   "published_at": "2026-11-29T06:55:45+00:00"
-  },
-  {
-   "id": "0d9d6a754b92",
-   "title": "Glifosato, Coldiretti chiede lo stop al grano canadese. Ma il rischio non ha passaporto",
-   "summary": "di Monia Caramma* “Bayer pagherà 7,25 miliardi di dollari negli Usa per le cause dei tumori provocati da glifosate. Adesso l’Unione europea fermi l’import di grano canadese”. Così recita il manifesto…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/11/29/glifosato-grano-canadese-coldiretti-notizie/8583173/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-11-29T06:51:18+00:00"
   },
   {
    "id": "ff96684c9b30",
@@ -4367,76 +4400,43 @@
    "category": "Eventi",
    "zone": "Lecce",
    "published_at": "2026-11-27T11:46:42+01:00"
-  },
-  {
-   "id": "fe28af237881",
-   "title": "Rally, Mortosport Scorrano protagonista in Croazia",
-   "summary": "",
-   "image": "https://wp.trnews.it/wp-content/uploads/2026/11/Screenshot_20261127_113508_WhatsApp-1024x579.jpg",
-   "url": "https://trnews.it/2026/11/27/rally-mortosport-scorrano-protagonista-in-croazia",
-   "source": "TeleRama News",
-   "category": "Sport",
-   "zone": "Lecce",
-   "published_at": "2026-11-27T10:36:03+00:00"
-  },
-  {
-   "id": "ff867bcb70f2",
-   "title": "Nuovo allarme Listeria nelle cucine del \"Perrino\": chiusi tre locali dopo i controlli Asl",
-   "summary": "Tamponi positivi su tre campioni su quaranta. Nessuna interruzione per il servizio mensa destinato a pazienti e dipendenti, mentre si attendono gli esiti delle nuove verifiche. L'episodio richiama il…",
-   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/67308311573546/esterno-ospedale-perrino.jpg",
-   "url": "https://www.brindisireport.it/cronaca/brindisi-nuovo-allarme-listeria-cucine-perrino-chiusi-tre-locali-controlli-asl.html",
-   "source": "BrindisiReport",
-   "category": "Cronaca",
-   "zone": "Salento",
-   "published_at": "2026-11-27T11:34:00+01:00"
-  },
-  {
-   "id": "f74ceebd35b9",
-   "title": "Una nuova settimana di Puglia Culture: debutta “Figli” con Edoardo Pesce e Silvia D’Amico",
-   "summary": "FRANCAVILLA FONTANA - Sarà il Cinema Teatro Italia di Francavilla Fontana ad aprire, lunedì 30 no…",
-   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/12228656095071/foto-dei-protagonisti-dello-spettacolo-figli.jpg",
-   "url": "https://www.brindisireport.it/eventi/teatro/francavilla-fontana-puglia-culture-tetro-figli-edoardo-pesce-silvia-d-amico.html",
-   "source": "BrindisiReport",
-   "category": "Altro",
-   "zone": "Brindisi",
-   "published_at": "2026-11-27T11:12:00+01:00"
   }
  ],
  "sources_status": [
   {
    "source": "Corriere Salentino",
    "ok": true,
-   "last_ok": "2026-11-29T23:45:41.101667+00:00",
+   "last_ok": "2026-11-30T04:41:40.849262+00:00",
    "error": null
   },
   {
    "source": "TeleRama News",
    "ok": true,
-   "last_ok": "2026-11-29T23:45:41.101667+00:00",
+   "last_ok": "2026-11-30T04:41:40.849262+00:00",
    "error": null
   },
   {
    "source": "LecceNews24",
    "ok": true,
-   "last_ok": "2026-11-29T23:45:41.101667+00:00",
+   "last_ok": "2026-11-30T04:41:40.849262+00:00",
    "error": null
   },
   {
    "source": "LeccePrima",
    "ok": true,
-   "last_ok": "2026-11-29T23:45:41.101667+00:00",
+   "last_ok": "2026-11-30T04:41:40.849262+00:00",
    "error": null
   },
   {
    "source": "LecceSette",
    "ok": true,
-   "last_ok": "2026-11-29T23:45:41.101667+00:00",
+   "last_ok": "2026-11-30T04:41:40.849262+00:00",
    "error": null
   },
   {
    "source": "BrindisiReport",
    "ok": true,
-   "last_ok": "2026-11-29T23:45:41.101667+00:00",
+   "last_ok": "2026-11-30T04:41:40.849262+00:00",
    "error": null
   },
   {
@@ -4448,43 +4448,43 @@
   {
    "source": "Valigia Blu",
    "ok": true,
-   "last_ok": "2026-11-29T23:45:41.101667+00:00",
+   "last_ok": "2026-11-30T04:41:40.849262+00:00",
    "error": null
   },
   {
    "source": "IrpiMedia",
    "ok": true,
-   "last_ok": "2026-11-29T23:45:41.101667+00:00",
+   "last_ok": "2026-11-30T04:41:40.849262+00:00",
    "error": null
   },
   {
    "source": "Altreconomia",
    "ok": true,
-   "last_ok": "2026-11-29T23:45:41.101667+00:00",
+   "last_ok": "2026-11-30T04:41:40.849262+00:00",
    "error": null
   },
   {
    "source": "Openpolis",
    "ok": true,
-   "last_ok": "2026-11-29T23:45:41.101667+00:00",
+   "last_ok": "2026-11-30T04:41:40.849262+00:00",
    "error": null
   },
   {
    "source": "Internazionale",
    "ok": true,
-   "last_ok": "2026-11-29T23:45:41.101667+00:00",
+   "last_ok": "2026-11-30T04:41:40.849262+00:00",
    "error": null
   },
   {
    "source": "TGCOM24",
    "ok": true,
-   "last_ok": "2026-11-29T23:45:41.101667+00:00",
+   "last_ok": "2026-11-30T04:41:40.849262+00:00",
    "error": null
   },
   {
    "source": "Il Fatto Quotidiano",
    "ok": true,
-   "last_ok": "2026-11-29T23:45:41.101667+00:00",
+   "last_ok": "2026-11-30T04:41:40.849262+00:00",
    "error": null
   }
  ]
