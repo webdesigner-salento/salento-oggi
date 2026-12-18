@@ -1,6 +1,325 @@
 {
- "updated_at": "2026-12-18T01:49:59.253619+00:00",
+ "updated_at": "2026-12-18T07:25:08.067047+00:00",
  "items": [
+  {
+   "id": "0115c80b37ba",
+   "title": "Lampedusa, gommone di migranti contro la scogliera: \"Almeno 4 morti\"",
+   "summary": "Trentadue superstiti, continuano le ricerche in mare",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/18/071650564-86193c43-a9c2-4744-99bb-a747d7538f7e.png",
+   "url": "https://www.tgcom24.mediaset.it/cronaca/lampedusa-migranti-scogliera-cala-maluk_120255571-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-18T07:17:20+00:00"
+  },
+  {
+   "id": "3e18dcd37fbb",
+   "title": "Aliscafo affondato a Ponza, i sommozzatori recuperano la scatola nera: inchiesta per disastro colposo",
+   "summary": "Disastro colposo: è il reato ipotizzato per l'incidente avvenuto mercoledì sera quando un aliscafo della compagnia Laziomar si è schiantato sullo scoglio rosso e qualche centinaia di metri dal porto…",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/18/065315457-4706a82d-c359-4173-9d54-0ecccb42a4f6.jpg",
+   "url": "https://www.tgcom24.mediaset.it/2026/video/aliscafo-affondato-a-ponza-i-sommozzatori-recuperano-la-scatola-nera-inchiesta-per-disastro-colposo_120254481-02k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-18T07:09:00+00:00"
+  },
+  {
+   "id": "a266bf9ab156",
+   "title": "Accordo di Programma: \"Bene le clausole sociali, ma servono più risorse\"",
+   "summary": "Giudizio positivo di Confsal Fismic, Cisal e Ugl: Le tre sigle sindacali promuovono l'impianto dell'intesa per la riconversione industriale di Brindisi, ma chiedono al Governo maggiori finanziamenti…",
+   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/7769537313715/centrale-enel-federico-ii-cerano-2.jpg",
+   "url": "https://www.brindisireport.it/economia/accordo-programma-piu-risorse.html",
+   "source": "BrindisiReport",
+   "category": "Economia",
+   "zone": "Brindisi",
+   "published_at": "2026-12-18T08:04:50+01:00"
+  },
+  {
+   "id": "1f457f3b5de5",
+   "title": "Ti ricordi… Aca Arandelovic, il calciatore senza patria che ha segnato in mezzo mondo, frequentato principesse e dormito con gli aborigeni",
+   "summary": "106 anni oggi. Forse. Non si sa se il 18 dicembre sia davvero la data di nascita di Aleksandar Arandelovic, detto “L’ammazzasquadroni” , “Aca autobus” o “l’uomo dal piede blindato”, ma in una storia…",
+   "image": null,
+   "url": "https://www.ilfattoquotidiano.it/2026/12/18/ti-ricordi-aca-arandelovic-storia-calciatore-gol-principesse-aborigeni/8606221/",
+   "source": "Il Fatto Quotidiano",
+   "category": "Sport",
+   "zone": "Italia",
+   "published_at": "2026-12-18T07:01:18+00:00"
+  },
+  {
+   "id": "a1cc696683ca",
+   "title": "C’è un’Olimpia senza Banchi e una con: così il ct della Nazionale ha ribaltato tutto. I numeri della rivoluzione",
+   "summary": "Una vittoria e 10 sconfitte nelle prime 11 di Eurolega, sei vittorie e zero sconfitte nelle successive sei. Il punto di svolta? Il cambio in panchina. Che sia una coincidenza o meno, non è dato saper…",
+   "image": null,
+   "url": "https://www.ilfattoquotidiano.it/2026/12/18/olimpia-milano-banchi-rivoluzione-eurolega-numeri-statistiche-moses-wright/8606058/",
+   "source": "Il Fatto Quotidiano",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-18T07:00:56+00:00"
+  },
+  {
+   "id": "6afb12ffbfcf",
+   "title": "Argentina, approvata la riforma elettorale voluta da Milei: sospese le primarie obbligatorie. L’opposizione: “Così favorisce la sua rielezione”",
+   "summary": "La Camera dei deputati argentina ha approvato mercoledì la riforma elettorale promossa dal presidente Javier Milei. Uno dei punti centrali della legge, che aveva già ricevuto il via libera del Senato…",
+   "image": null,
+   "url": "https://www.ilfattoquotidiano.it/2026/12/18/riforma-elettorale-argentina-milei-paso-notizie/8606483/",
+   "source": "Il Fatto Quotidiano",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-18T07:00:32+00:00"
+  },
+  {
+   "id": "c2cc46a6c51c",
+   "title": "La crisi di Cuba e il piano del Pentagono: inviare centinaia di truppe nella base di Guantanamo per “esercitazioni”",
+   "summary": "Centinaia di truppe americane trasferite a Cuba, nella base di Guantanamo Bay: ufficialmente, la missione riguarderà l’addestramento. L’esclusiva, nelle scorse ore, è stata firmata dall’emittente Nbc…",
+   "image": null,
+   "url": "https://www.ilfattoquotidiano.it/2026/12/18/cuba-truppe-guantanamo-pentagono-notizie/8606186/",
+   "source": "Il Fatto Quotidiano",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-18T07:00:20+00:00"
+  },
+  {
+   "id": "154dfc331797",
+   "title": "La prima mossa dell’Afd alla guida del Land? Abolire tv e radio pubblica: “Costa troppo”. I giornalisti: “Hanno paura dell’informazione indipendente”",
+   "summary": "La AfD è riuscita a far passare nel parlamento della Sassonia-Anhalt con l’appoggio dell’alleanza Sahra Wagenknecht – 43 voti a 39 – una mozione che incarica il Governo regionale di disdire i sette c…",
+   "image": null,
+   "url": "https://www.ilfattoquotidiano.it/2026/12/18/la-prima-mossa-dellafd-alla-guida-del-land-abolire-tv-e-radio-pubblica-costa-troppo-i-giornalisti-hanno-paura-dellinformazione-indipendente/8606040/",
+   "source": "Il Fatto Quotidiano",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-18T06:59:56+00:00"
+  },
+  {
+   "id": "8a195660e5ec",
+   "title": "Polemica in Sicilia per il doppio incarico del direttore artistico Giorgetti. Ma per il Teatro Stabile di Catania “non è incompatibile”",
+   "summary": "Un doppio e prestigioso incarico ma con il nodo della potenziale incompatibilità. Da una parte il ruolo di commissario straordinario della Fondazione Toscana Spettacolo, e dall’altra quello di dirett…",
+   "image": null,
+   "url": "https://www.ilfattoquotidiano.it/2026/12/18/giorgetti-doppio-incarico-teatro-stabile-catania-notizie/8606360/",
+   "source": "Il Fatto Quotidiano",
+   "category": "Cronaca",
+   "zone": "Italia",
+   "published_at": "2026-12-18T06:59:36+00:00"
+  },
+  {
+   "id": "643d31631da1",
+   "title": "Cacciatori europei e statunitensi in Ucraina per uccidere cervi e lupi: come funzionano i tour di turismo venatorio perfino durante la guerra",
+   "summary": "Tremila euro per il cervo maculato di Dybowski, fino a 4mila per quello rosso, mille euro per il lupo. Sono i costi dei trofei per chi pratica turismo venatorio in un Paese che da quasi cinque anni v…",
+   "image": null,
+   "url": "https://www.ilfattoquotidiano.it/2026/12/18/turismo-venatorio-ucraina-caccia-trofei-notizie/8605886/",
+   "source": "Il Fatto Quotidiano",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-18T06:59:13+00:00"
+  },
+  {
+   "id": "12ab4234efb2",
+   "title": "Disse al suo indagato di “non usare il telefono”: ora il giudice torna in servizio nella città dove è in corso il processo",
+   "summary": "Aveva suggerito a un suo indagato eccellente, sottoposto a intercettazioni, di “togliere la sim” e “non utilizzare il telefono“. Come unica conseguenza, due anni più tardi, era stato trasferito d’uff…",
+   "image": null,
+   "url": "https://www.ilfattoquotidiano.it/2026/12/18/giudice-michaeler-bolzano-csm-notizie/8605869/",
+   "source": "Il Fatto Quotidiano",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-18T06:58:27+00:00"
+  },
+  {
+   "id": "557b135c14e3",
+   "title": "Ogni lucina una promessa, ogni gradino un desiderio",
+   "summary": "Lo scatto realizzato a Matino da una lettrice",
+   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/66040433192025/img-20261213-wa0030.jpg",
+   "url": "https://www.lecceprima.it/speciale/foto-giorno/foto-del-giorno-matino-18-dicembre-2026.html",
+   "source": "LeccePrima",
+   "category": "Altro",
+   "zone": "Lecce",
+   "published_at": "2026-12-18T07:55:19+01:00"
+  },
+  {
+   "id": "91acd8ef861e",
+   "title": "Musica, artisti di strada e gastronomia nel centro storico con \"Borgo in Festa\"",
+   "summary": "CAROVIGNO - Il centro storico di Carovigno si prepara a vivere una serata di festa, musica e divert…",
+   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/36561974178586/le-luminarie-di-natale-2026-in-piazza-a-carovigno.jpeg",
+   "url": "https://www.brindisireport.it/eventi/carovigno-borgo-festa-musica-artisti-gastronomia-centro-storico-19-dicembre-2026.html",
+   "source": "BrindisiReport",
+   "category": "Eventi",
+   "zone": "Brindisi",
+   "published_at": "2026-12-18T07:55:00+01:00"
+  },
+  {
+   "id": "b739237bcc27",
+   "title": "Rubano un cassone metallico da 8mila euro in uno stabilimento: tre uomini ai domiciliari",
+   "summary": "Il furto nella zona industriale risale all'11 giugno scorso. Secondo la ricostruzione dei Carabinieri, due lavoratori avrebbero agevolato l'ingresso del terzo complice, che si sarebbe introdotto nell…",
+   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/23085762187138/furto-cassone.jpeg",
+   "url": "https://www.brindisireport.it/cronaca/furto-cassone-zona-industriale-arresti-brindisi.html",
+   "source": "BrindisiReport",
+   "category": "Cronaca",
+   "zone": "Salento",
+   "published_at": "2026-12-18T07:34:42+01:00"
+  },
+  {
+   "id": "921b8a8444bf",
+   "title": "Crimea, attacco ucraino notturno contro il ponte di Kerch: lanciati droni e missili | Colpito minibus nel Lugansk: tre morti",
+   "summary": "Stando alle testimonianze raccolte dal canale, l'arco del ponte ferroviario sarebbe rimasto in piedi",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/18/052907684-2bf1c187-9829-4f8e-86c1-c7f24b725a0b.jpeg",
+   "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-18-dicembre_120252645-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-18T06:34:41+00:00"
+  },
+  {
+   "id": "d59d44e1213d",
+   "title": "Alfa Romeo Tonale, 500 “Volante Plus” per la Polizia di Stato – FOTO",
+   "summary": "La nuova Alfa Romeo Tonale entra nella flotta della Polizia di Stato. La prima delle 500 vetture destinate al controllo del territorio è stata consegnata al Viminale alla presenza del ministro dell’I…",
+   "image": "https://st.ilfattoquotidiano.it/wp-content/uploads/2026/12/18/08_Alfa-Romeo-Tonale_Polizia-di-Stato-630x354.jpg",
+   "url": "https://www.ilfattoquotidiano.it/2026/12/18/alfa-romeo-tonale-500-volante-plus-per-la-polizia-di-stato-foto/8606573/",
+   "source": "Il Fatto Quotidiano",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-18T06:22:05+00:00"
+  },
+  {
+   "id": "a75f5ddb6690",
+   "title": "Furto alla Tamoil: rintracciato il sospettato, accertamenti sulle tracce di sangue",
+   "summary": "I poliziotti della Sezione Volanti hanno individuato e condotto in questura un uomo presumibilmente coinvolto nell'intrusione avvenuta giovedì notte. Rubate le mance dei dipendenti",
+   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/5666342244430/tamoil-via-provinciale-san-vito.jpg",
+   "url": "https://www.brindisireport.it/cronaca/individuato-responsabile-furto-tamoli-brindisi.html",
+   "source": "BrindisiReport",
+   "category": "Cronaca",
+   "zone": "Salento",
+   "published_at": "2026-12-18T07:11:00+01:00"
+  },
+  {
+   "id": "d52950a40aea",
+   "title": "Attacco ucraino con droni e missili contro il ponte di Kerch",
+   "summary": "Droni e missili ucraini hanno colpito nella notte la penisola della Crimea, occupata dalla Russia, prendendo presumibilmente di mira il ponte sullo Stretto di Kerch. Lo riferisce il canale Telegram C…",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/18/055703566-ada29356-d658-4c5a-bd7a-b0038eaf9ba2.png",
+   "url": "https://www.tgcom24.mediaset.it/2026/video/attacco-ucraino-con-droni-e-missili-contro-il-ponte-di-kerch_120253081-02k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-18T05:57:00+00:00"
+  },
+  {
+   "id": "2d550a8c2862",
+   "title": "Campo largo e sostegno all’Ucraina: gli otto nodi che l’appello non scioglie",
+   "summary": "Non piace neanche a me l’appello “Quattro punti per un accordo ancora possibile” pubblicato l’altro giorno sul manifesto, firmato da intellettuali progressisti e indicato da Bonelli, Fratoianni e Sch…",
+   "image": null,
+   "url": "https://www.ilfattoquotidiano.it/2026/12/18/accordo-campo-largo-guerra-ucraina-appello-nodi-irrisolti-luttazzi/8606176/",
+   "source": "Il Fatto Quotidiano",
+   "category": "Politica",
+   "zone": "Italia",
+   "published_at": "2026-12-18T05:54:22+00:00"
+  },
+  {
+   "id": "171472e6344f",
+   "title": "L’almanacco di oggi 18 dicembre",
+   "summary": "Il Santo del giorno: San Graziano. Il proverbio di Mesciu Ronzu: Tamme via e nu me tare fatia. Significato: Dammi la via ma non darmi il lavoro.Fammi fare tutta la strada che vuoi basta che non mi fa…",
+   "image": null,
+   "url": "https://www.corrieresalentino.it/2026/12/lalmanacco-di-oggi-18-dicembre/",
+   "source": "Corriere Salentino",
+   "category": "Altro",
+   "zone": "Salento",
+   "published_at": "2026-12-18T05:40:04+00:00"
+  },
+  {
+   "id": "84fe91ef0aaa",
+   "title": "Günter Eich, Svegliatevi! Siate sabbia, non olio nel mondo (Traduzione di Stefanie Golisch)",
+   "summary": "La poesia “Svegliatevi”, dello scrittore tedesco Günter Eich (1907-1972), fa parte del suo famoso dramma radiofonico “Sogni” che dopo essere andato in onda nel 1951, causò immediatamente uno scandalo…",
+   "image": null,
+   "url": "https://www.ilfattoquotidiano.it/2026/12/18/gunter-eich-svegliatevi-poesia-traduzione/8605015/",
+   "source": "Il Fatto Quotidiano",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-18T05:12:03+00:00"
+  },
+  {
+   "id": "3cab41cce20d",
+   "title": "Pentagono: fuori Hegseth, dentro Ratcliffe? Perché il capo della Cia è cruciale in Ucraina",
+   "summary": "di Giacomo Gabellini La débâcle repubblicana alle elezioni di medio termine ha ridisegnato radicalmente gli equilibri interni al Congresso e potrebbe comportare alcune sostanziali modifiche alla trai…",
+   "image": null,
+   "url": "https://www.ilfattoquotidiano.it/2026/12/18/john-ratcliffe-pentagono-hegseth-ucraina-analisi/8605443/",
+   "source": "Il Fatto Quotidiano",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-18T05:09:16+00:00"
+  },
+  {
+   "id": "27f6c6f274d1",
+   "title": "Lecce-Inter si gioca su TeleRama: gli aggiornamenti con Lecce Channel in Campo",
+   "summary": "",
+   "image": "https://wp.trnews.it/wp-content/uploads/2026/12/IMG_20261216_163609-1024x576.jpg",
+   "url": "https://trnews.it/2026/12/18/lecce-inter-si-gioca-su-telerama-gli-aggiornamenti-con-lecce-channel-in-campo",
+   "source": "TeleRama News",
+   "category": "Sport",
+   "zone": "Lecce",
+   "published_at": "2026-12-18T05:00:52+00:00"
+  },
+  {
+   "id": "975ff81692b0",
+   "title": "La ricetta del giorno: Pasta fagioli e cozze",
+   "summary": "Ingredienti: 500 gr di pasta di pasta corta 1 kg di cozze nere 150 gr di fagioli bianchi cotti 3 pomodori 1 spicchio di aglio Olio di oliva Prezzemolo tritato Pepe nero Procedimento: Pulire le cozze;…",
+   "image": null,
+   "url": "https://www.corrieresalentino.it/2026/12/la-ricetta-del-giorno-pasta-fagioli-e-cozze/",
+   "source": "Corriere Salentino",
+   "category": "Altro",
+   "zone": "Salento",
+   "published_at": "2026-12-18T05:00:31+00:00"
+  },
+  {
+   "id": "5eea855e7d6b",
+   "title": "Steven Spielberg compie 80 anni: nei suoi capolavori un misticismo segreto",
+   "summary": "Sessantatrè film diretti, ma soprattutto quasi duecento prodotti (compresi quelli in lavorazione, fra cui l’annunciata serie tv Napoleon, pensata a suo tempo da Stanley Kubrick) hanno fatto di Steven…",
+   "image": "https://st.ilfattoquotidiano.it/wp-content/uploads/2026/12/16/24670639_small-630x423.jpg",
+   "url": "https://www.ilfattoquotidiano.it/2026/12/18/spielberg-80-anni-misticismo-cinema-analisi/8604600/",
+   "source": "Il Fatto Quotidiano",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-18T05:00:24+00:00"
+  },
+  {
+   "id": "ccdce445585f",
+   "title": "Raddoppiano i posti del Centro Dialisi di Martano, telemonitoraggio in tempo reale",
+   "summary": "Il Centro Dialisi di Martano raddoppia i posti da 8 a 16 con telemonitoraggio da Lecce e un nuovo Ambulatorio di Nefrologia in apertura a gennaio 2027.",
+   "image": null,
+   "url": "https://www.leccenews24.it/attualita/centro-dialisi-martano-raddoppia-posti-telemonitoraggio-asl-lecce.htm",
+   "source": "LecceNews24",
+   "category": "Altro",
+   "zone": "Lecce",
+   "published_at": "2026-12-18T04:43:50+00:00"
+  },
+  {
+   "id": "78d3253b4a1e",
+   "title": "Presunti abusi sessuali su una turista 12enne nel Salento. Animatore turistico condannato a 5 anni",
+   "summary": "Condannato a 5 anni di reclusione un animatore 29enne accusato di violenza sessuale su una 12enne ad Alimini. Il verdetto dopo il rito abbreviato a Lecce.",
+   "image": null,
+   "url": "https://www.leccenews24.it/cronaca/alimini-violenza-sessuale-12enne-condanna-5-anni-animatore.htm",
+   "source": "LecceNews24",
+   "category": "Cronaca",
+   "zone": "Lecce",
+   "published_at": "2026-12-18T04:37:23+00:00"
+  },
+  {
+   "id": "02c25907f826",
+   "title": "Giallorossi chiudono il 2026 contro l’Inter, le probabili formazioni",
+   "summary": "Lecce-Inter al Via del Mare: scopri probabili formazioni, assenze, recuperi, arbitro Sacchi e dove vedere la partita in diretta su DAZN.",
+   "image": null,
+   "url": "https://www.leccenews24.it/sport/calcio/lecce-inter-probabili-formazioni-dove-vederla-2026.htm",
+   "source": "LecceNews24",
+   "category": "Sport",
+   "zone": "Lecce",
+   "published_at": "2026-12-18T04:32:50+00:00"
+  },
+  {
+   "id": "6d71857c0850",
+   "title": "Film, libri e canzoni: il meglio dell’anno",
+   "summary": "I film scelti dal critico cinematografico del New Yorker. I cento libri selezionati dai critici del New York Times. I migliori brani secondo il Guardian. Leggi",
+   "image": "https://media.internazionale.it/images/2026/12/16/366475-hd.jpg",
+   "url": "https://www.internazionale.it/notizie/2026/12/18/migliori-film-libri-canzoni-2026",
+   "source": "Internazionale",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-18T05:05:02+01:00"
+  },
   {
    "id": "0e9176a66ffe",
    "title": "Energia e lavoro: al via a Brindisi un corso di formazione per tecnici dell’energia rinnovabile",
@@ -1828,28 +2147,6 @@
    "published_at": "2026-12-17T13:01:04+00:00"
   },
   {
-   "id": "b24678e3b58b",
-   "title": "Bologna, accusato di aver abusato di una 15enne: il trapper Medy Cartier condannato a 7 anni",
-   "summary": "Rispondeva anche di evasione dai domiciliari",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/17/125127119-099027e5-9ab4-4aef-9266-ba95a33fb89e.jpg",
-   "url": "https://www.tgcom24.mediaset.it/cronaca/bologna-accusato-abusi-15enne-medy-cartier-condannato_120231430-202602k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-17T12:55:04+00:00"
-  },
-  {
-   "id": "3e66b37501af",
-   "title": "“Non pensavamo fosse suo”: per quasi un mese hanno avuto il nuovo murales di Banksy sotto gli occhi ma non se ne sono accorti, la storia di “The Office Party” – VIDEO",
-   "summary": "Una grande mongolfiera gialla con una faccina sorridente che si schianta contro due tralicci dell’elettricità, impigliandosi tra i cavi dell’alta tensione sopra un paesaggio in bianco e nero fatto di…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/17/non-pensavamo-fosse-suo-per-quasi-un-mese-hanno-avuto-il-nuovo-murales-di-banksy-sotto-gli-occhi-ma-non-se-ne-sono-accorti-la-storia-di-the-office-party-video/8605738/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-17T12:54:07+00:00"
-  },
-  {
    "id": "de262d193cd0",
    "title": "\"Monteroni di Lecce villa di ville\" presentazione della seconda edizione",
    "summary": "Sabato 19 dicembre 2026 alle ore 18.00, presso il Laboratorio Urbano (Via Lopez y Royo 7) a Montero…",
@@ -1859,17 +2156,6 @@
    "category": "Eventi",
    "zone": "Lecce",
    "published_at": "2026-12-17T13:53:53+01:00"
-  },
-  {
-   "id": "94534c3803ac",
-   "title": "Il boato e poi gli allarmi: le immagini dell’aliscafo che si è schiantato contro lo Scoglio Rosso a Ponza",
-   "summary": "Proseguono senza sosta le operazioni di monitoraggio e di tutela dell’ambiente marino dopo l’incidente che ieri sera ha coinvolto un aliscafo nei pressi di Ponza. Sul posto, presenti i sommozzatori e…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/17/aliscafo-ponza-scoglio-rosso-incidente-notizie/8605861/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Cronaca",
-   "zone": "Italia",
-   "published_at": "2026-12-17T12:50:36+00:00"
   },
   {
    "id": "e3561b17919d",
@@ -1883,17 +2169,6 @@
    "published_at": "2026-12-17T12:49:10+00:00"
   },
   {
-   "id": "8bc736a043d0",
-   "title": "“Mia moglie voleva andare a St. Moritz, le ho detto: ‘Tu fa come vuoi, io vado a vedere Altamura-Crotone'”: perché Galliani ha scelto la Puglia prima del voto Figc",
-   "summary": "La neve di St. Moritz non gli interessava, mentre la Puglia portava in dote i voti decisivi. Lunedì 14 dicembre Adriano Galliani ha conquistato la presidenza della Figc al primo scrutinio con il 61,9…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/17/mia-moglie-voleva-andare-a-st-moritz-le-ho-detto-tu-fa-come-vuoi-io-vado-a-vedere-altamura-crotone-perche-galliani-ha-scelto-la-puglia-prima-del-voto-figc/8605828/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Sport",
-   "zone": "Italia",
-   "published_at": "2026-12-17T12:47:37+00:00"
-  },
-  {
    "id": "8d0cb4cc97d6",
    "title": "Basket F, Monteroni batte Bozzano al supplementare",
    "summary": "",
@@ -1903,17 +2178,6 @@
    "category": "Sport",
    "zone": "Salento",
    "published_at": "2026-12-17T12:43:57+00:00"
-  },
-  {
-   "id": "b716f8714033",
-   "title": "Michelle Hunziker: “Quando succede qualcosa di brutto non evito il dolore: ci entro mani e piedi per poi risalire. I 50 anni? Non farei mai a cambio con la me ventenne”",
-   "summary": "Un quiz, Il Club dell’1% – La risposta è sotto i vostri occhi, e una conduzione al femminile, quella di Michelle Hunziker, a partire da lunedì 21 dicembre alle 21.20 su Canale 5. La conduttrice dice…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/17/michelle-hunziker-quando-succede-qualcosa-di-brutto-non-evito-il-dolore-ci-entro-mani-e-piedi-per-poi-risalire-i-50-anni-non-farei-mai-a-cambio-con-la-me-ventenne/8605844/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-17T12:43:14+00:00"
   },
   {
    "id": "d3033f185f80",
@@ -1938,39 +2202,6 @@
    "published_at": "2026-12-17T13:41:00+01:00"
   },
   {
-   "id": "c421b9c33d59",
-   "title": "Il cardinale Pizzaballa in visita pastorale a Gaza",
-   "summary": "Il Cardinale Pierbattista Pizzaballa, Patriarca Latino di Gerusalemme, è giunto a Gaza per una visita pastorale alla Parrocchia della Sacra Famiglia, fedele alla tradizione di stare accanto alla comu…",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/17/124048033-67f0bee3-57ee-4428-8de9-312ea3c961df.jpeg",
-   "url": "https://www.tgcom24.mediaset.it/2026/video/il-cardinale-pizzaballa-in-visita-pastorale-a-gaza_120232407-02k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-17T12:40:00+00:00"
-  },
-  {
-   "id": "6386ee90e152",
-   "title": "Ibrahimovic e il trattamento con aghi e impulsi elettrici sui glutei: il video è virale. Che cos’è l’elettroagopuntura e a cosa serve",
-   "summary": "Se n’è parlato tanto da calciatore, poi anche da dirigente, soprattutto nella passata stagione per i presunti screzi con Massimiliano Allegri. Ora Zlatan Ibrahimovic – da quest’anno – è meno sotto i…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/17/ibrahimovic-elettroagopuntura-video-virale-glutei-cose-a-cosa-serve/8605826/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Sport",
-   "zone": "Italia",
-   "published_at": "2026-12-17T12:37:58+00:00"
-  },
-  {
-   "id": "e48c5eb2af27",
-   "title": "“Un pacchetto di aiuti militari italiani all’Ucraina è fermo alle dogane. Moriremo di burocrazia”: il racconto di Crosetto in Parlamento",
-   "summary": "Nella giornata di ieri, il ministro della Difesa Guido Crosetto, in audizione di Commissione Difesa di Camera e Senato riunite per dibattere del Documento programmatico pluriennale per la Difesa per…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/17/aiuti-militari-ucraina-crosetto-burocrazia-notizie/8605687/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Politica",
-   "zone": "Italia",
-   "published_at": "2026-12-17T12:37:05+00:00"
-  },
-  {
    "id": "030bdb786550",
    "title": "Carabinieri, gli auguri del colonnello Siazzu: “Fieri del lavoro di squadra”",
    "summary": "L’incontro si è tenuto nella parrocchia San Giovanni Battista, nel rione omonimo: una scelta simbolica per ribadire la vicinanza dell’Arma a ogni parte della comunità",
@@ -1980,39 +2211,6 @@
    "category": "Altro",
    "zone": "Salento",
    "published_at": "2026-12-17T13:25:45+01:00"
-  },
-  {
-   "id": "593795274b21",
-   "title": "Carolyn Smith: “Ogni lunedì faccio la chemio, dopo Ballando farò Tac e Pet. Sono positiva. Se devo morire va bene, dimmelo che mi organizzo. Odio sprecare il tempo. La finale? Ci sarò”",
-   "summary": "“Mi vedrete seduta al mio posto. Ma stavolta non alzerò la coppa con il vincitore, è troppo pesante, lascerò il compito a un gentiluomo. E poi… ci rivediamo l’anno prossimo”: Carolyn Smith ci sarà. P…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/17/carolyn-smith-ogni-lunedi-faccio-la-chemio-dopo-ballando-faro-tac-e-pet-se-devo-morire-va-bene-dimmelo-che-mi-organizzo-odio-sprecare-il-tempo-la-finale-ci-saro/8605730/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-17T12:22:59+00:00"
-  },
-  {
-   "id": "b34f186b19f6",
-   "title": "Reintroduzione della leva militare, Crosetto al senatore Fdi: “Non rispondo per motivi politici”",
-   "summary": "“Io credo che il dispositivo costituzionale della difesa della patria come sacro dovere del cittadino andrebbe comunque in qualche modo reimmaginato”. Roberto Menia, senatore di Fratelli d’Italia in…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/17/leva-militare-crosetto-risposta-notizie/8605661/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Politica",
-   "zone": "Italia",
-   "published_at": "2026-12-17T12:22:39+00:00"
-  },
-  {
-   "id": "4fe5480f2af4",
-   "title": "Auto cinesi negli Usa, stop a import e produzione fino al 2042: ok del Senato",
-   "summary": "Stop a importazione, vendita e produzione negli Stati Uniti di auto cinesi fino al 2042. Gli Usa varano una mossa protezionistica strategica per l’industria automobilistica del Paese, che nel corso d…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/17/auto-cinesi-usa-stop-produzione-import-notizie/8605763/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Economia",
-   "zone": "Italia",
-   "published_at": "2026-12-17T12:22:01+00:00"
   },
   {
    "id": "3d27cd9b0856",
@@ -2026,28 +2224,6 @@
    "published_at": "2026-12-17T13:22:00+01:00"
   },
   {
-   "id": "d6bc214a8b8a",
-   "title": "La Corea del Nord si ferma in memoria di Kim Jong Il: cerimonia solenne per l'anniversario della morte dell'ex leader",
-   "summary": "",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/17/121800325-5f5da1a5-19a0-4cd6-8fd6-3f2bbbf89fb7.jpg",
-   "url": "https://www.tgcom24.mediaset.it/2026/video/la-corea-del-nord-si-ferma-in-memoria-di-kim-jong-il-cerimonia-solenne-per-l-anniversario-della-morte-dell-ex-leader-_120230951-02k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-17T12:16:00+00:00"
-  },
-  {
-   "id": "baf0bf4a6cef",
-   "title": "Nina/404-L’ora prima: lirica, rock e salute mentale in un atto unico",
-   "summary": "Mi accade, di tanto in tanto, di essere scambiato per un tradizionalista. L’equivoco nasce dalla mia scarsa pazienza verso le riduzioni moderne a tutti i costi; ma chi ama la tradizione desidera anzi…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/17/nina-404-ora-prima-rai-radio3/8605715/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Eventi",
-   "zone": "Italia",
-   "published_at": "2026-12-17T12:13:46+00:00"
-  },
-  {
    "id": "d0d685688845",
    "title": "Lecce-Inter ultima dell’anno, Di Francesco alla vigilia: “Serve rispetto, non timore”",
    "summary": "Vigilia di Lecce-Inter allo stadio Via del Mare: le parole di Di Francesco sul momento della squadra, il dubbio Gaspar, Gorter, Trinchera e l’obiettivo salvezza.",
@@ -2057,17 +2233,6 @@
    "category": "Sport",
    "zone": "Lecce",
    "published_at": "2026-12-17T12:11:20+00:00"
-  },
-  {
-   "id": "606d55e4bd0d",
-   "title": "L’Italia continua a invecchiare: oltre sei anziani per ogni bambino. Nuovo minimo storico di figli per donna. Aumentano gli arrivi dall’estero",
-   "summary": "La popolazione italiana invecchia sempre di più. Per ogni bambino, ci sono oltre sei anziani ed è stato toccato il nuovo minimo storico di figli per donna: il tasso di fecondità totale nel 2025 è sce…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/17/istat-popolazione-2025-italia-invecchiamento-fecondita-immigrazione-figli-anziani-bambini-fertilita-notizie/8605718/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Cronaca",
-   "zone": "Italia",
-   "published_at": "2026-12-17T12:10:02+00:00"
   },
   {
    "id": "84189a06cab4",
@@ -2101,50 +2266,6 @@
    "category": "Altro",
    "zone": "Brindisi",
    "published_at": "2026-12-17T13:09:00+01:00"
-  },
-  {
-   "id": "4de1b14bdced",
-   "title": "Ucraina, Avs propone una mediazione in cinque punti al campo largo. Ma il M5s la respinge: “Apre anche all’invio di armi”",
-   "summary": "Cessate il fuoco, politica di pace, tutela dei civili e no all’ingresso dell’Ucraina nella Nato. Più l’ipotesi di riaprire le relazioni con la Russia se si arrivasse a una conferenza di pace, sul mod…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/17/guerra-ucraina-avs-mediazione-notizie/8605740/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Politica",
-   "zone": "Italia",
-   "published_at": "2026-12-17T12:08:10+00:00"
-  },
-  {
-   "id": "bb27d5d912e1",
-   "title": "Gadi Eisenkot e l’immagine di Israele",
-   "summary": "Il nuovo primo ministro è percepito come una figura di rottura rispetto al suo predecessore Benjamin Netanyahu. Ma è il risultato delle stesse storture della società israeliana Leggi",
-   "image": "https://media.internazionale.it/images/2026/12/16/366446-hd.jpg",
-   "url": "https://www.internazionale.it/notizie/francesca-gnetti/2026/12/17/gadi-eisenkot-israele",
-   "source": "Internazionale",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-17T13:06:57+01:00"
-  },
-  {
-   "id": "9dc84bf522bb",
-   "title": "Garlasco, Garofano davanti ai pm scarica Marino: \"Non sapevo dei test, altrimenti sarei intervenuto\"",
-   "summary": "\"Non sapevo nulla, non avrei avuto motivo di nascondere dati sull'indagine di Garlasco\", ha affermato l'ex generale all'uscita dalla Procura",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/17/075639604-e730d75b-7546-4d07-b492-da1613f25f0a.jpg",
-   "url": "https://www.tgcom24.mediaset.it/cronaca/delitto-di-garlasco-luciano-garofano-dichiarazioni_120218680-202602k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-17T12:06:20+00:00"
-  },
-  {
-   "id": "284b70825c87",
-   "title": "Ucraina, il nodo del sostegno militare a Kiev divide le coalizioni",
-   "summary": "Nel centrosinistra Conte fa muro, nel centrodestra Salvini avverte: mai più armi a Kiev e minaccia di non votare nuovi decreti prima delle elezioni politiche. Una posizione netta, nel gelo degli alle…",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/17/120441717-df2de758-bf1a-46d5-bd27-1800f8728059.jpg",
-   "url": "https://www.tgcom24.mediaset.it/2026/video/ucraina-il-nodo-del-sostegno-militare-a-kiev-divide-le-coalizioni_120230589-02k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-17T12:05:38+00:00"
   },
   {
    "id": "b9b962be8aef",
@@ -4279,164 +4400,43 @@
    "category": "Altro",
    "zone": "Salento",
    "published_at": "2026-12-16T09:22:59+00:00"
-  },
-  {
-   "id": "9149c1f2bcd2",
-   "title": "Giovedì 17 dicembre Talk, musica e danza per “Strumenti di pace. Suoni e storie dal Mediterraneo”",
-   "summary": "SALENTO – Musica, cinema, talk, testimonianze, laboratori, visite guidate: dal 17 al 30 dicembre tra Lecce, Cursi e Calimera si conclude “Strumenti di pace. Suoni e storie dal Mediterraneo”, rassegna…",
-   "image": null,
-   "url": "https://www.corrieresalentino.it/2026/12/giovedi-17-dicembre-talk-musica-e-danza-per-strumenti-di-pace-suoni-e-storie-dal-mediterraneo/",
-   "source": "Corriere Salentino",
-   "category": "Eventi",
-   "zone": "Lecce",
-   "published_at": "2026-12-16T09:17:20+00:00"
-  },
-  {
-   "id": "9eb87d3ca034",
-   "title": "Notte di fuoco nel Salento: due incendi, due auto distrutte ed un veicolo danneggiato",
-   "summary": "Doppio incendio notturno nel Salento: tre veicoli sono stati coinvolti in due distinti roghi tra Ugento e Nardò.Il primo episodio a UgentoIl primo intervento è avvenuto intorno alle 3.10 in via...",
-   "image": "https://slyvi-tstorage.fra1.digitaloceanspaces.com/l100750213320_tml668590913281_471508210901_1797412170431560.jpg",
-   "url": "https://www.leccesette.it/news/17237970438/due-incendi-di-autovetture-nella-notte-tra-ugento-e-nardo",
-   "source": "LecceSette",
-   "category": "Cronaca",
-   "zone": "Lecce",
-   "published_at": "2026-12-16T10:15:00+01:00"
-  },
-  {
-   "id": "f1378da54f7a",
-   "title": "Villa Castelli, un evento pubblico per celebrare i 100 anni di autonomia del Comune",
-   "summary": "L'iniziativa promossa dalla Pro Loco, con il patrocinio dell'Amministrazione comunale, vedrà riuniti i sindaci di Villa Castelli, Francavilla Fontana, Ceglie Messapica e Monteiasi, insieme al preside…",
-   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/51287812042356/villa-castelli-municipio-2-3.jpg",
-   "url": "https://www.brindisireport.it/attualita/villa-castelli-evento-pubblico-celebrare-100-anni-autonomia-del-comune.html",
-   "source": "BrindisiReport",
-   "category": "Altro",
-   "zone": "Brindisi",
-   "published_at": "2026-12-16T09:57:00+01:00"
-  },
-  {
-   "id": "1c90704f27a0",
-   "title": "Nardò, in corso sanificazione della rete di fognatura nera: diverse strade interessate",
-   "summary": "NARDO' - Come comunicato attraverso il proprio sito istituzionale, Acquedotto Pugliese, nell'ambito dei servizi di manutenzione delle reti idriche e fognarie, sta eseguendo in città il terzo ciclo...",
-   "image": "https://slyvi-tstorage.fra1.digitaloceanspaces.com/l100750213320_tml668590913281_59191350485_1797410864857423.jpg",
-   "url": "https://www.leccesette.it/news/292115877382/nard-in-corso-sanificazione-della-rete-di-fognatura-nera",
-   "source": "LecceSette",
-   "category": "Altro",
-   "zone": "Lecce",
-   "published_at": "2026-12-16T09:48:00+01:00"
-  },
-  {
-   "id": "e3f0d99a9876",
-   "title": "Futsal4Xmas: il calcio a 5 giallorosso scende in campo per il sociale e la solidarietà natalizia",
-   "summary": "Dal 18 al 20 dicembre torna a Lecce e Villa Convento l’iniziativa benefica, cofinanziata dalla Regione Puglia, tra incontri con i più piccoli, sfide di campionato e un torneo aperto al territorio",
-   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/69538129626115/8b604228-1426-47a8-a78d-dc8fa93c56bc-1.jpeg",
-   "url": "https://www.lecceprima.it/sport/calcio/futsal4xmas-calcio-5-sociale.html",
-   "source": "LeccePrima",
-   "category": "Sport",
-   "zone": "Lecce",
-   "published_at": "2026-12-16T09:41:20+01:00"
-  },
-  {
-   "id": "38a313cc4750",
-   "title": "Auto in fiamme nella notte nel Salento, due roghi tra Ugento e Nardò",
-   "summary": "Notte di lavoro per i Vigili del Fuoco di Gallipoli: due incendi d'auto a Ugento e Nardò distruggono tre mezzi. Indagini dei Carabinieri in corso.",
-   "image": null,
-   "url": "https://www.leccenews24.it/cronaca/cronaca-salento-auto-in-fiamme-notte-ugento-nardo.htm",
-   "source": "LecceNews24",
-   "category": "Cronaca",
-   "zone": "Lecce",
-   "published_at": "2026-12-16T08:36:15+00:00"
-  },
-  {
-   "id": "c1ffc3710198",
-   "title": "Trentadue colli sotto sequestro presso alcuni corrieri del Salento",
-   "summary": "Sigilli e denunce da parte della polizia della questura leccese e dei commissariati",
-   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/51829330469367/avassetexportpreset1280x720-240.jpg",
-   "url": "https://www.lecceprima.it/video/polizia-botti.html",
-   "source": "LeccePrima",
-   "category": "Altro",
-   "zone": "Salento",
-   "published_at": "2026-12-16T09:34:18+01:00"
-  },
-  {
-   "id": "bc3d3a3d1c40",
-   "title": "Puglia, via libera a nuovi fondi per formazione, sanità e istruzione",
-   "summary": "Come riportato attraverso il proprio sito istituzionale, la Giunta regionale della Puglia, nella giornata di ieri, ha approvato una serie di provvedimenti che riguardano formazione, istruzione,...",
-   "image": "https://slyvi-tstorage.fra1.digitaloceanspaces.com/l100750213320_tml668590913281_30435202261_179372062524175.jpg",
-   "url": "https://www.leccesette.it/news/255608655366/puglia-nuovi-fondi-per-formazione-sanita-e-istruzione",
-   "source": "LecceSette",
-   "category": "Cronaca",
-   "zone": "Salento",
-   "published_at": "2026-12-16T09:28:03+01:00"
-  },
-  {
-   "id": "a887ee19cba1",
-   "title": "Riconoscimenti: prefetto, presidente della provincia e sindaco accademici al merito",
-   "summary": "La cerimonia si è svolta il 15 dicembre alla presenza del cavaliere Omri Antonio Giaimis, del contrammiraglio Marco Cisternino e del maresciallo Piero Benegiamo. Conferiti anche attestati di benemere…",
-   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/35725320270168/tutte-le-persone-che-hanno-ricevuto-il-riconoscimento.jpeg",
-   "url": "https://www.brindisireport.it/attualita/riconoscimenti-autorita-onorificenze-brindisi.html",
-   "source": "BrindisiReport",
-   "category": "Altro",
-   "zone": "Brindisi",
-   "published_at": "2026-12-16T09:26:29+01:00"
-  },
-  {
-   "id": "2a5f5808ee5e",
-   "title": "All’Ospedale Vito Fazzi donate quattro poltrone per i genitori in Oncoematologia pediatrica",
-   "summary": "Donate quattro poltrone reclinabili all'Oncoematologia pediatrica del Vito Fazzi di Lecce grazie alle associazioni Gli Amici di Raniero e Figli in Paradiso.",
-   "image": null,
-   "url": "https://www.leccenews24.it/attualita/donazione-poltrone-oncoematologia-pediatrica-vito-fazzi-lecce.htm",
-   "source": "LecceNews24",
-   "category": "Altro",
-   "zone": "Lecce",
-   "published_at": "2026-12-16T08:18:43+00:00"
-  },
-  {
-   "id": "15b6929827c3",
-   "title": "Natale solidale nel Salento: l’Eurospin di Otranto rinnova il proprio impegno al fianco delle famiglie in difficoltà",
-   "summary": "L’avvicinarsi delle festività natalizie riporta l’attenzione sulle numerose fragilità economiche e sociali che interessano il territorio salentino. Se per molti il Natale rappresenta un momento...",
-   "image": "https://slyvi-tstorage.fra1.digitaloceanspaces.com/l100750213320_tml668590913281_544220665045_1796549587723853.jpg",
-   "url": "https://www.leccesette.it/news/530486562310/natale-solidale-otranto-donazione-generi-alimentari-eurospin",
-   "source": "LecceSette",
-   "category": "Altro",
-   "zone": "Lecce",
-   "published_at": "2026-12-16T09:13:32+01:00"
   }
  ],
  "sources_status": [
   {
    "source": "Corriere Salentino",
    "ok": true,
-   "last_ok": "2026-12-18T01:49:59.253619+00:00",
+   "last_ok": "2026-12-18T07:25:08.067047+00:00",
    "error": null
   },
   {
    "source": "TeleRama News",
    "ok": true,
-   "last_ok": "2026-12-18T01:49:59.253619+00:00",
+   "last_ok": "2026-12-18T07:25:08.067047+00:00",
    "error": null
   },
   {
    "source": "LecceNews24",
    "ok": true,
-   "last_ok": "2026-12-18T01:49:59.253619+00:00",
+   "last_ok": "2026-12-18T07:25:08.067047+00:00",
    "error": null
   },
   {
    "source": "LeccePrima",
    "ok": true,
-   "last_ok": "2026-12-18T01:49:59.253619+00:00",
+   "last_ok": "2026-12-18T07:25:08.067047+00:00",
    "error": null
   },
   {
    "source": "LecceSette",
    "ok": true,
-   "last_ok": "2026-12-18T01:49:59.253619+00:00",
+   "last_ok": "2026-12-18T07:25:08.067047+00:00",
    "error": null
   },
   {
    "source": "BrindisiReport",
    "ok": true,
-   "last_ok": "2026-12-18T01:49:59.253619+00:00",
+   "last_ok": "2026-12-18T07:25:08.067047+00:00",
    "error": null
   },
   {
@@ -4448,43 +4448,43 @@
   {
    "source": "Valigia Blu",
    "ok": true,
-   "last_ok": "2026-12-18T01:49:59.253619+00:00",
+   "last_ok": "2026-12-18T07:25:08.067047+00:00",
    "error": null
   },
   {
    "source": "IrpiMedia",
    "ok": false,
    "last_ok": "2026-12-17T06:19:06.291541+00:00",
-   "error": "ValueError: feed vuoto o non valido"
+   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "source": "Altreconomia",
    "ok": true,
-   "last_ok": "2026-12-18T01:49:59.253619+00:00",
+   "last_ok": "2026-12-18T07:25:08.067047+00:00",
    "error": null
   },
   {
    "source": "Openpolis",
    "ok": true,
-   "last_ok": "2026-12-18T01:49:59.253619+00:00",
+   "last_ok": "2026-12-18T07:25:08.067047+00:00",
    "error": null
   },
   {
    "source": "Internazionale",
    "ok": true,
-   "last_ok": "2026-12-18T01:49:59.253619+00:00",
+   "last_ok": "2026-12-18T07:25:08.067047+00:00",
    "error": null
   },
   {
    "source": "TGCOM24",
    "ok": true,
-   "last_ok": "2026-12-18T01:49:59.253619+00:00",
+   "last_ok": "2026-12-18T07:25:08.067047+00:00",
    "error": null
   },
   {
    "source": "Il Fatto Quotidiano",
    "ok": true,
-   "last_ok": "2026-12-18T01:49:59.253619+00:00",
+   "last_ok": "2026-12-18T07:25:08.067047+00:00",
    "error": null
   }
  ]
