@@ -1,6 +1,83 @@
 {
- "updated_at": "2026-12-18T22:55:24.209182+00:00",
+ "updated_at": "2026-12-19T01:45:24.877759+00:00",
  "items": [
+  {
+   "id": "716a917baa94",
+   "title": "Lecce, altra sbandata: l'Inter ne fa cinque. Riflessioni aperte",
+   "summary": "",
+   "image": "https://wp.trnews.it/wp-content/uploads/2026/12/IMG-20261218-WA0212-1024x684.jpg",
+   "url": "https://trnews.it/2026/12/19/lecce-altra-sbandata-linter-ne-fa-cinque-riflessioni-aperte",
+   "source": "TeleRama News",
+   "category": "Sport",
+   "zone": "Lecce",
+   "published_at": "2026-12-19T00:50:18+00:00"
+  },
+  {
+   "id": "c2f5f6287f4c",
+   "title": "Human Day al liceo “Quinto Ennio” di Gallipoli: una giornata di arte, emozioni e talento",
+   "summary": "Giovedì nella sede di via Torino la manifestazione che ha saputo coniugare cultura, arte, creatività, riflessione e spirito di squadra tra gli studenti. Momento toccante con la dedica particolare a T…",
+   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/58940739765251/img-20261218-wa0038.jpg",
+   "url": "https://www.lecceprima.it/scuola/human-day-al-liceo-quinto-ennio-di-gallipoli-una-giornata-di-arte-emozioni-e-talento.html",
+   "source": "LeccePrima",
+   "category": "Altro",
+   "zone": "Lecce",
+   "published_at": "2026-12-19T01:12:58+01:00"
+  },
+  {
+   "id": "41a0f6cd38fa",
+   "title": "Garlasco, nuovi dubbi sulle analisi dei tappetini: \"Era una baraonda, non si capiva chi aveva guanti e calzari\"",
+   "summary": "A \"Quarto Grado\" Piercarlo Collivignarelli, ex assessore alla sicurezza: \"Un carabiniere entrò nell'auto di Stasi\"",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/18/233032055-2f2976b6-75e1-4aff-ab1d-bafc052fa620.jpg",
+   "url": "https://www.tgcom24.mediaset.it/cronaca/garlasco-analisi-tappetini-auto-stasi_120299042-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-18T23:30:00+00:00"
+  },
+  {
+   "id": "ac9bdd84ad19",
+   "title": "Governance turistica, replica della Lega: “Modello snello con i privati, no al carico sui Comuni”",
+   "summary": "Nel rispondere all'intervento di Giuseppe Coppola il senatore Marti ha ribadito la necessità di evitare strutture sovradimensionate, scongiurare l'aumento della tassa di soggiorno e coinvolgere diret…",
+   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/4554814635676/roberto-marti-6.jpeg",
+   "url": "https://www.lecceprima.it/attualita/governance-turistica-replica-della-lega-modello-snello-con-i-privati-no-al-carico-sui-comuni.html",
+   "source": "LeccePrima",
+   "category": "Altro",
+   "zone": "Lecce",
+   "published_at": "2026-12-19T00:06:46+01:00"
+  },
+  {
+   "id": "7e1a6f8fb0c1",
+   "title": "Lecce, Gaspar rompe il silenzio sulla crisi e indica la strada per uscirne",
+   "summary": "LECCE – Non cerca alibi Kialonda Gaspar. Il difensore del Lecce mette sul tavolo tutta la difficoltà di un momento che sta diventando sempre più pesante, dentro e fuori dal campo. Sei sconfitte conse…",
+   "image": null,
+   "url": "https://www.corrieresalentino.it/2026/12/lecce-gaspar-rompe-il-silenzio-sulla-crisi-e-indica-la-strada-per-uscirne/",
+   "source": "Corriere Salentino",
+   "category": "Sport",
+   "zone": "Lecce",
+   "published_at": "2026-12-18T22:57:36+00:00"
+  },
+  {
+   "id": "4a9b97d8fffe",
+   "title": "Inter, Chivu: \"Volevamo i tre punti\"",
+   "summary": "",
+   "image": "https://wp.trnews.it/wp-content/uploads/2026/12/IMG-20261218-WA0232-1024x768.jpg",
+   "url": "https://trnews.it/2026/12/18/inter-chivu-volevamo-i-tre-punti",
+   "source": "TeleRama News",
+   "category": "Sport",
+   "zone": "Salento",
+   "published_at": "2026-12-18T22:53:16+00:00"
+  },
+  {
+   "id": "b92635deaf09",
+   "title": "Lecce, Di Francesco \"preferisce\" non parlare",
+   "summary": "",
+   "image": "https://wp.trnews.it/wp-content/uploads/2026/12/IMG-20261218-WA0212-1024x684.jpg",
+   "url": "https://trnews.it/2026/12/18/lecce-di-francesco-non-parla",
+   "source": "TeleRama News",
+   "category": "Sport",
+   "zone": "Lecce",
+   "published_at": "2026-12-18T22:36:32+00:00"
+  },
   {
    "id": "02990883c2fb",
    "title": "Torino, tensione al corteo per Askatasuna: razzi e bombe carta contro la polizia, otto agenti feriti",
@@ -25,7 +102,7 @@
   },
   {
    "id": "e851d7c2bd9a",
-   "title": "Torino, tensione al corteo per Askatasuna: bottiglie di vetro e bombe carta contro la polizia",
+   "title": "Torino, tensione al corteo per Askatasuna: bottiglie di vetro e bombe carta contro gli agenti",
    "summary": "Era partito pacificamente, il corteo per il primo anniversario dello sgombero dell'edificio occupato dal centro sociale Asaktasuna a Torino. Poi 20 minuti di guerriglia in cui alcuni dei manifestanti…",
    "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/18/220854181-a6220bed-e229-414c-abfb-07c29275f331.jpg",
    "url": "https://www.tgcom24.mediaset.it/2026/video/torino-tensione-al-corteo-per-askatasuna-bottiglie-di-vetro-e-bombe-carta-contro-la-polizia_120296999-02k.shtml",
@@ -38,7 +115,7 @@
    "id": "b13300c06ae5",
    "title": "Lecce, Gaspar: \"Momento difficile. Dispiace per i tifosi. Meritano di più\"",
    "summary": "",
-   "image": "https://wp.trnews.it/wp-content/uploads/2024/09/K.-Gaspar--scaled-e1788960593282-1024x795.jpg",
+   "image": "https://wp.trnews.it/wp-content/uploads/2026/12/IMG-20261218-WA0231-1024x768.jpg",
    "url": "https://trnews.it/2026/12/18/gaspar-momento-difficile-dispiace-per-i-tifosi-conta-la-testa",
    "source": "TeleRama News",
    "category": "Sport",
@@ -99,6 +176,17 @@
    "category": "Sport",
    "zone": "Lecce",
    "published_at": "2026-12-18T21:43:50+00:00"
+  },
+  {
+   "id": "d7286300844d",
+   "title": "Sugli errori del Lecce l’Inter costruisce la sua goleada. E la contestazione si fa più pesante",
+   "summary": "Dopo un buon quarto d’ora la squadra salentina si sfarina e il primo tempo finisce 0 a 3. Il gol di Geubbels sembra aprire uno spiraglio, invece è solo un abbaglio. Sticchi Damiani e Di Francesco sul…",
+   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/34457892770976/3z3a1071.jpg",
+   "url": "https://www.lecceprima.it/sport/calcio/lecce-inter-1-5-errori-difensivi-contestazione-tifosi.html",
+   "source": "LeccePrima",
+   "category": "Sport",
+   "zone": "Lecce",
+   "published_at": "2026-12-18T22:43:00+01:00"
   },
   {
    "id": "f5e255c276bc",
@@ -213,7 +301,7 @@
   {
    "id": "36f2d11c093e",
    "title": "Gallipoli, Fasano cade dopo 7 mesi. Coppola: “Hanno firmato in 9 dal notaio. Politica decaduta”. Minutello: “Decideva solo”",
-   "summary": "GALLIPOLI – È finita all’improvviso. Fratelli d’Italia e il consigliere eletto in una lista civica vicina, Gianluca Cajffa, mettono fine all’amministrazione di Flavio Fasano, dopo soli 7 mesi di gove…",
+   "summary": "GALLIPOLI – È finita all’improvviso. Fratelli d’Italia e il consigliere eletto in una lista civica di centrodestra, Gianluca Cajffa, mettono fine all’amministrazione di Flavio Fasano, dopo soli 7 mes…",
    "image": null,
    "url": "https://www.corrieresalentino.it/2026/12/gallipoli-fasano-cade-dopo-7-mesi-coppola-hanno-firmato-in-9-dal-notaio-politica-decaduta-minutello-decideva-solo/",
    "source": "Corriere Salentino",
@@ -385,6 +473,17 @@
    "category": "Altro",
    "zone": "Salento",
    "published_at": "2026-12-18T20:22:00+01:00"
+  },
+  {
+   "id": "0f328cfc8e04",
+   "title": "San Cassiano, il gospel degli A.M. Family accende il Natale solidale",
+   "summary": "SAN CASSIANO - Le sonorità della tradizione afroamericana, la forza evocativa degli spiritual e l�…",
+   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/10750913316948/coro-gospel-am-family-san-cassiano-avif.jpg",
+   "url": "https://www.lecceprima.it/eventi/concerti/san-cassiano-il-gospel-degli-a-m-family-accende-il-natale-solidale.html",
+   "source": "LeccePrima",
+   "category": "Altro",
+   "zone": "Salento",
+   "published_at": "2026-12-18T20:11:00+01:00"
   },
   {
    "id": "f0bd3abda043",
@@ -561,6 +660,17 @@
    "category": "Politica",
    "zone": "Salento",
    "published_at": "2026-12-18T18:15:22+00:00"
+  },
+  {
+   "id": "d5139dc48825",
+   "title": "A Calimera il Natale si racconta in musica: sabato 19 dicembre in scena \"De Natale alla Strina\"",
+   "summary": "CALIMERA - Le feste tornano a prendere voce attraverso le sonorità e i racconti della tradizione s…",
+   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/50768434399806/antonio-melegari-de-natale-alla-strina.jpg",
+   "url": "https://www.lecceprima.it/eventi/concerti/a-calimera-il-natale-si-racconta-in-musica-sabato-19-dicembre-in-scena-de-natale-alla-strina.html",
+   "source": "LeccePrima",
+   "category": "Altro",
+   "zone": "Lecce",
+   "published_at": "2026-12-18T19:15:00+01:00"
   },
   {
    "id": "84b5f8ee4d3a",
@@ -849,6 +959,17 @@
    "published_at": "2026-12-18T16:42:34+00:00"
   },
   {
+   "id": "ed4ece7db72d",
+   "title": "Calimera, il Griko riparte dai bambini",
+   "summary": "",
+   "image": "https://wp.trnews.it/wp-content/uploads/2026/12/Screenshot-2026-12-18-164140-1-1024x576.png",
+   "url": "https://trnews.it/2026/12/18/calimera-il-griko-riparte-dai-bambini",
+   "source": "TeleRama News",
+   "category": "Altro",
+   "zone": "Lecce",
+   "published_at": "2026-12-18T16:42:27+00:00"
+  },
+  {
    "id": "400e3486d79f",
    "title": "Scoperta centrale del riciclaggio e furti auto: 22 indagati, 9 sono brindisini",
    "summary": "Emessi gli avvisi. Al centro un'organizzazione attiva dal 2021: oltre 120 i veicoli sottratti, smontati per i pezzi di ricambio o rivenduti sui social con guadagni fino a 20 mila euro a mezzo. A 13 c…",
@@ -1100,17 +1221,6 @@
    "category": "Altro",
    "zone": "Lecce",
    "published_at": "2026-12-18T15:46:33+00:00"
-  },
-  {
-   "id": "ed4ece7db72d",
-   "title": "Calimera, il Griko riparte dai bambini",
-   "summary": "",
-   "image": "https://wp.trnews.it/wp-content/uploads/2026/12/Screenshot-2026-12-18-164140-1-1024x576.png",
-   "url": "https://trnews.it/2026/12/18/calimera-il-griko-riparte-dai-bambini",
-   "source": "TeleRama News",
-   "category": "Altro",
-   "zone": "Lecce",
-   "published_at": "2026-12-18T15:42:27+00:00"
   },
   {
    "id": "b8afdfe733bb",
@@ -1707,6 +1817,17 @@
    "published_at": "2026-12-18T13:38:53+00:00"
   },
   {
+   "id": "034c330b0051",
+   "title": "Volley A2, Melendugno abbraccia i suoi sponsor",
+   "summary": "",
+   "image": "https://wp.trnews.it/wp-content/uploads/2026/12/Screenshot_20261218_132715_Instagram-1024x833.jpg",
+   "url": "https://trnews.it/2026/12/18/volley-a2-melendugno-abbraccia-i-suoi-sponsor",
+   "source": "TeleRama News",
+   "category": "Sport",
+   "zone": "Lecce",
+   "published_at": "2026-12-18T13:36:27+00:00"
+  },
+  {
    "id": "f7d0f6c99c46",
    "title": "Precipita per 50 metri e sopravvive per 22 ore al gelo sui Pirenei: “Pensavo alla mia compagna incinta di nove mesi. Quando ho visto i soccorritori ho fischiato e mi hanno sentito”",
    "summary": "Solo, gravemente ferito, a oltre duemila metri di quota sui Pirenei francesi. È la storia di Iban, alpinista di 36 anni che per 22 ore è rimasto al gelo. A salvarlo un fischio. Il suo. Iban ha raccon…",
@@ -1738,6 +1859,17 @@
    "category": "Eventi",
    "zone": "Lecce",
    "published_at": "2026-12-18T14:22:00+01:00"
+  },
+  {
+   "id": "2d81e14f626a",
+   "title": "ECCELLENZA, Taranto: vietato sbagliare",
+   "summary": "",
+   "image": "https://wp.trnews.it/wp-content/uploads/2025/08/nuovo-logo-taranto-1024x594.png",
+   "url": "https://trnews.it/2026/12/18/eccellenza-taranto-vietato-sbagliare",
+   "source": "TeleRama News",
+   "category": "Sport",
+   "zone": "Taranto",
+   "published_at": "2026-12-18T13:21:57+00:00"
   },
   {
    "id": "0ec1591c04a4",
@@ -1938,17 +2070,6 @@
    "published_at": "2026-12-18T13:43:00+01:00"
   },
   {
-   "id": "034c330b0051",
-   "title": "Volley A2, Melendugno abbraccia i suoi sponsor",
-   "summary": "",
-   "image": "https://wp.trnews.it/wp-content/uploads/2026/12/Screenshot_20261218_132715_Instagram-1024x833.jpg",
-   "url": "https://trnews.it/2026/12/18/volley-a2-melendugno-abbraccia-i-suoi-sponsor",
-   "source": "TeleRama News",
-   "category": "Sport",
-   "zone": "Lecce",
-   "published_at": "2026-12-18T12:36:27+00:00"
-  },
-  {
    "id": "dbbd502bdb3c",
    "title": "Cambio al vertice della DIA di Foggia: Michelina Di Carlo succede a Paolo Iannucci",
    "summary": "",
@@ -2024,17 +2145,6 @@
    "category": "Cronaca",
    "zone": "Salento",
    "published_at": "2026-12-18T12:25:49+00:00"
-  },
-  {
-   "id": "2d81e14f626a",
-   "title": "ECCELLENZA, Taranto: vietato sbagliare",
-   "summary": "",
-   "image": "https://wp.trnews.it/wp-content/uploads/2025/08/nuovo-logo-taranto-1024x594.png",
-   "url": "https://trnews.it/2026/12/18/eccellenza-taranto-vietato-sbagliare",
-   "source": "TeleRama News",
-   "category": "Sport",
-   "zone": "Taranto",
-   "published_at": "2026-12-18T12:21:57+00:00"
   },
   {
    "id": "148cfe11fb0c",
@@ -2167,17 +2277,6 @@
    "category": "Altro",
    "zone": "Italia",
    "published_at": "2026-12-18T11:56:56+00:00"
-  },
-  {
-   "id": "3cf6b513f811",
-   "title": "“Sono qui perché voglio ucciderla” e aggredisce una ragazza conosciuta online: arrestato 27enne a Milano",
-   "summary": "Aveva un coltello con una lama da trenta centimetri nello zaino. Diego Tavano, studente di 27 anni del Politecnico di Torino, si è presentato a Milano all’università di una ragazza conosciuta online…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/18/aggressione-coltello-pavia-discord-notizie/8606878/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Cronaca",
-   "zone": "Italia",
-   "published_at": "2026-12-18T11:56:15+00:00"
   },
   {
    "id": "a3b045d2b283",
@@ -4301,142 +4400,43 @@
    "category": "Altro",
    "zone": "Lecce",
    "published_at": "2026-12-17T08:46:12+00:00"
-  },
-  {
-   "id": "2327644315bd",
-   "title": "Concerto di Natale del Lions Club Lecce Messapia. Musica, danza e solidarietà al Teatro Apollo",
-   "summary": "Scopri la IX edizione del Concerto di Natale del Lions Club Lecce Messapia al Teatro Apollo: musica, danza con il Balletto del Sud e solidarietà per il Vito Fazzi.",
-   "image": null,
-   "url": "https://www.leccenews24.it/turismo/night-day/concerto-di-natale-lions-club-lecce-messapia-2026-teatro-apollo.htm",
-   "source": "LecceNews24",
-   "category": "Altro",
-   "zone": "Lecce",
-   "published_at": "2026-12-17T08:41:34+00:00"
-  },
-  {
-   "id": "8ec68aa3330d",
-   "title": "Neya (Mundys) e Carborea piantano 115.000 ulivi in Salento contro gli effetti della Xylella",
-   "summary": "Neya, società controllata da Mundys, avvia le attività di riforestazione in Italia e sostiene i territori pugliesi con il progetto “Salento Rebirth” (sviluppato da Carborea, società leccese, in colla…",
-   "image": null,
-   "url": "https://www.corrieresalentino.it/2026/12/neya-mundys-e-carborea-piantano-115-000-ulivi-in-salento-contro-gli-effetti-della-xylella/",
-   "source": "Corriere Salentino",
-   "category": "Altro",
-   "zone": "Salento",
-   "published_at": "2026-12-17T08:39:57+00:00"
-  },
-  {
-   "id": "60bf6410e8dc",
-   "title": "Appalto pulimento Asl, sit-in dei sindacati per chiedere la revoca del bando",
-   "summary": "Domani 18 dicembre Filcams Cgil e Fisascat Cisl protestano contro il nuovo appalto esterno. La richiesta è quella di ritirare la gara e avviare l'internalizzazione del servizio, come già avvenuto nel…",
-   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/51507854530888/sede-asl-brindisi-2.jpeg",
-   "url": "https://www.brindisireport.it/attualita/brindisi-appalto-pulimento-asl-sit-in-cisl-cgil-revoca-bando.html",
-   "source": "BrindisiReport",
-   "category": "Altro",
-   "zone": "Salento",
-   "published_at": "2026-12-17T09:36:00+01:00"
-  },
-  {
-   "id": "101d2140f6fc",
-   "title": "Pubblicato il bando per 170 allievi ufficiali dell’Accademia Militare di Modena",
-   "summary": "Pubblicato il bando del Concorso Accademia Militare 2027-2028 per 170 Allievi Ufficiali dell’Esercito. Domande entro il 12 gennaio: requisiti, posti e calendario prove.",
-   "image": null,
-   "url": "https://www.leccenews24.it/attualita/concorso-accademia-militare-2027-2028-bando-170-allievi-ufficiali.htm",
-   "source": "LecceNews24",
-   "category": "Altro",
-   "zone": "Salento",
-   "published_at": "2026-12-17T08:32:08+00:00"
-  },
-  {
-   "id": "f9f8e0f4b4f0",
-   "title": "“Navigare in pace”, a Tricase tre appuntamenti tra musica e storia",
-   "summary": "Scopri il programma di «Navigare in pace» a Tricase: il 18, 19 e 29 dicembre tre eventi gratuiti tra Palazzo Gallone e Spazio Mare Maestro con Officina Zoè, musica albanese e canti in griko.",
-   "image": null,
-   "url": "https://www.leccenews24.it/turismo/night-day/navigare-in-pace-tricase-programma-dicembre.htm",
-   "source": "LecceNews24",
-   "category": "Altro",
-   "zone": "Lecce",
-   "published_at": "2026-12-17T08:21:50+00:00"
-  },
-  {
-   "id": "9afc83bc01d1",
-   "title": "Sgomberato e murato un immobile fatiscente diventato rifugio di diversi senzatetto",
-   "summary": "Intervento congiunto di polizia locale e questura nei pressi dell’area ex Enel. Operazione necessaria, non potendosi escludere cedimenti nell’edificio. Al via le operazioni di sanificazione e chiusur…",
-   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/5790796885907/20261217_082301.jpg",
-   "url": "https://www.lecceprima.it/cronaca/sgomberato-immobile-fatiscente.html",
-   "source": "LeccePrima",
-   "category": "Cronaca",
-   "zone": "Salento",
-   "published_at": "2026-12-17T09:20:53+01:00"
-  },
-  {
-   "id": "d7f67b52c847",
-   "title": "Narconon, brusca frenata dopo l’impresa di Roma: Costa Volpino passa 3-0",
-   "summary": "Nella quattordicesima giornata di Serie A2, le salentine cedono alle bergamasche pagando poca lucidità in attacco e il muro orobico. Domenica si torna subito in campo contro Busto Arsizio",
-   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/45550796524910/foto-gruppo-c-v.jpg",
-   "url": "https://www.lecceprima.it/sport/volley/narconon-brusca-frenata-dopo-l-impresa-di-roma-costa-volpino-passa-3-0.html",
-   "source": "LeccePrima",
-   "category": "Altro",
-   "zone": "Salento",
-   "published_at": "2026-12-17T09:17:00+01:00"
-  },
-  {
-   "id": "3315ca267569",
-   "title": "Lecce-Inter, le probabili formazioni: DiFra col dubbio Gaspar. Chivu recupera 2 pezzi da 90",
-   "summary": "Il Via del Mare si prepara a una serata di grande calcio. Domani, alle 20.45, il Lecce ospita l’Inter nella sedicesima giornata di Serie A, con l’obiettivo di provare a fermare una delle squadre più…",
-   "image": null,
-   "url": "https://www.corrieresalentino.it/2026/12/lecce-inter-le-probabili-formazioni-difra-col-dubbio-gaspar-chivu-recupera-2-pezzi-da-90/",
-   "source": "Corriere Salentino",
-   "category": "Sport",
-   "zone": "Lecce",
-   "published_at": "2026-12-17T08:15:52+00:00"
-  },
-  {
-   "id": "40ca2e3730ed",
-   "title": "Lecce – Inter. I nerazzurri al Via del Mare per la 21esima volta. Finora tre vittorie per i giallorossi",
-   "summary": "Per la 16esima giornata il Lecce, dopo dieci mesi, ritorna ad ospitare l’Inter. È la 21sima volta che le due squadre si affrontano nel Salento, in campionato. Nelle precedenti 20 partite (chiaramente…",
-   "image": null,
-   "url": "https://www.corrieresalentino.it/2026/12/lecce-inter-i-nerazzurri-al-via-del-mare-per-la-21esima-volta-finora-tre-vittorie-per-i-giallorossi/",
-   "source": "Corriere Salentino",
-   "category": "Sport",
-   "zone": "Lecce",
-   "published_at": "2026-12-17T08:13:07+00:00"
   }
  ],
  "sources_status": [
   {
    "source": "Corriere Salentino",
    "ok": true,
-   "last_ok": "2026-12-18T22:55:24.209182+00:00",
+   "last_ok": "2026-12-19T01:45:24.877759+00:00",
    "error": null
   },
   {
    "source": "TeleRama News",
    "ok": true,
-   "last_ok": "2026-12-18T22:55:24.209182+00:00",
+   "last_ok": "2026-12-19T01:45:24.877759+00:00",
    "error": null
   },
   {
    "source": "LecceNews24",
    "ok": true,
-   "last_ok": "2026-12-18T22:55:24.209182+00:00",
+   "last_ok": "2026-12-19T01:45:24.877759+00:00",
    "error": null
   },
   {
    "source": "LeccePrima",
    "ok": true,
-   "last_ok": "2026-12-18T22:55:24.209182+00:00",
+   "last_ok": "2026-12-19T01:45:24.877759+00:00",
    "error": null
   },
   {
    "source": "LecceSette",
    "ok": true,
-   "last_ok": "2026-12-18T22:55:24.209182+00:00",
+   "last_ok": "2026-12-19T01:45:24.877759+00:00",
    "error": null
   },
   {
    "source": "BrindisiReport",
    "ok": true,
-   "last_ok": "2026-12-18T22:55:24.209182+00:00",
+   "last_ok": "2026-12-19T01:45:24.877759+00:00",
    "error": null
   },
   {
@@ -4448,43 +4448,43 @@
   {
    "source": "Valigia Blu",
    "ok": true,
-   "last_ok": "2026-12-18T22:55:24.209182+00:00",
+   "last_ok": "2026-12-19T01:45:24.877759+00:00",
    "error": null
   },
   {
    "source": "IrpiMedia",
-   "ok": false,
-   "last_ok": "2026-12-18T19:05:08.405761+00:00",
-   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "last_ok": "2026-12-19T01:45:24.877759+00:00",
+   "error": null
   },
   {
    "source": "Altreconomia",
    "ok": true,
-   "last_ok": "2026-12-18T22:55:24.209182+00:00",
+   "last_ok": "2026-12-19T01:45:24.877759+00:00",
    "error": null
   },
   {
    "source": "Openpolis",
    "ok": true,
-   "last_ok": "2026-12-18T22:55:24.209182+00:00",
+   "last_ok": "2026-12-19T01:45:24.877759+00:00",
    "error": null
   },
   {
    "source": "Internazionale",
    "ok": true,
-   "last_ok": "2026-12-18T22:55:24.209182+00:00",
+   "last_ok": "2026-12-19T01:45:24.877759+00:00",
    "error": null
   },
   {
    "source": "TGCOM24",
    "ok": true,
-   "last_ok": "2026-12-18T22:55:24.209182+00:00",
+   "last_ok": "2026-12-19T01:45:24.877759+00:00",
    "error": null
   },
   {
    "source": "Il Fatto Quotidiano",
    "ok": true,
-   "last_ok": "2026-12-18T22:55:24.209182+00:00",
+   "last_ok": "2026-12-19T01:45:24.877759+00:00",
    "error": null
   }
  ]
