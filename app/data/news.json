@@ -1,6 +1,17 @@
 {
- "updated_at": "2026-12-19T23:36:57.121209+00:00",
+ "updated_at": "2026-12-20T02:31:08.830911+00:00",
  "items": [
+  {
+   "id": "d7ee3c011e98",
+   "title": "Nessuna interpretazione, ecco la verità di Fiore e Caiffa: “Condivisione zero, chiesta fiducia al buio”",
+   "summary": "I due ex consiglieri dimissionari della maggioranza, in maniera distinta, hanno chiarito il dissenso rispetto ai metodi imposti dal sindaco: “C’era un uomo solo al comando”. Decisiva anche la scelta…",
+   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/41052066857602/caterina-fiore-8.jpg",
+   "url": "https://www.lecceprima.it/politica/nessuna-interpretazione-ecco-la-verita-di-fiore-e-caiffa-condivisione-zero-chiesta-fiducia-al-buio.html",
+   "source": "LeccePrima",
+   "category": "Politica",
+   "zone": "Lecce",
+   "published_at": "2026-12-20T01:32:48+01:00"
+  },
   {
    "id": "a45c9da177d2",
    "title": "Proteste antigovernative in Israele: agenti feriti e 17 arresti, messo in \"salvo\" il presidente della Knesset",
@@ -4389,54 +4400,43 @@
    "category": "Cronaca",
    "zone": "Lecce",
    "published_at": "2026-12-17T19:14:17+00:00"
-  },
-  {
-   "id": "31b367ebca51",
-   "title": "Castrì di Gusto, un Natale da non perdere",
-   "summary": "Castri di Lecce – A Castri di Lecce in via Giovanni Vernazza, Palazzo Ducale, sabato 19 dicembre 2026, alle ore 16, apertura mercatino di Natale e degustazione di eccellenze locali per la manifestazi…",
-   "image": null,
-   "url": "https://www.corrieresalentino.it/2026/12/castri-di-gusto-un-natale-da-non-perdere/",
-   "source": "Corriere Salentino",
-   "category": "Eventi",
-   "zone": "Lecce",
-   "published_at": "2026-12-17T19:12:33+00:00"
   }
  ],
  "sources_status": [
   {
    "source": "Corriere Salentino",
    "ok": true,
-   "last_ok": "2026-12-19T23:36:57.121209+00:00",
+   "last_ok": "2026-12-20T02:31:08.830911+00:00",
    "error": null
   },
   {
    "source": "TeleRama News",
    "ok": true,
-   "last_ok": "2026-12-19T23:36:57.121209+00:00",
+   "last_ok": "2026-12-20T02:31:08.830911+00:00",
    "error": null
   },
   {
    "source": "LecceNews24",
    "ok": true,
-   "last_ok": "2026-12-19T23:36:57.121209+00:00",
+   "last_ok": "2026-12-20T02:31:08.830911+00:00",
    "error": null
   },
   {
    "source": "LeccePrima",
    "ok": true,
-   "last_ok": "2026-12-19T23:36:57.121209+00:00",
+   "last_ok": "2026-12-20T02:31:08.830911+00:00",
    "error": null
   },
   {
    "source": "LecceSette",
    "ok": true,
-   "last_ok": "2026-12-19T23:36:57.121209+00:00",
+   "last_ok": "2026-12-20T02:31:08.830911+00:00",
    "error": null
   },
   {
    "source": "BrindisiReport",
    "ok": true,
-   "last_ok": "2026-12-19T23:36:57.121209+00:00",
+   "last_ok": "2026-12-20T02:31:08.830911+00:00",
    "error": null
   },
   {
@@ -4448,43 +4448,43 @@
   {
    "source": "Valigia Blu",
    "ok": true,
-   "last_ok": "2026-12-19T23:36:57.121209+00:00",
+   "last_ok": "2026-12-20T02:31:08.830911+00:00",
    "error": null
   },
   {
    "source": "IrpiMedia",
    "ok": true,
-   "last_ok": "2026-12-19T23:36:57.121209+00:00",
+   "last_ok": "2026-12-20T02:31:08.830911+00:00",
    "error": null
   },
   {
    "source": "Altreconomia",
    "ok": true,
-   "last_ok": "2026-12-19T23:36:57.121209+00:00",
+   "last_ok": "2026-12-20T02:31:08.830911+00:00",
    "error": null
   },
   {
    "source": "Openpolis",
    "ok": true,
-   "last_ok": "2026-12-19T23:36:57.121209+00:00",
+   "last_ok": "2026-12-20T02:31:08.830911+00:00",
    "error": null
   },
   {
    "source": "Internazionale",
    "ok": true,
-   "last_ok": "2026-12-19T23:36:57.121209+00:00",
+   "last_ok": "2026-12-20T02:31:08.830911+00:00",
    "error": null
   },
   {
    "source": "TGCOM24",
    "ok": true,
-   "last_ok": "2026-12-19T23:36:57.121209+00:00",
+   "last_ok": "2026-12-20T02:31:08.830911+00:00",
    "error": null
   },
   {
    "source": "Il Fatto Quotidiano",
    "ok": true,
-   "last_ok": "2026-12-19T23:36:57.121209+00:00",
+   "last_ok": "2026-12-20T02:31:08.830911+00:00",
    "error": null
   }
  ]
