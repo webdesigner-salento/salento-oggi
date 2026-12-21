@@ -1,6 +1,28 @@
 {
- "updated_at": "2026-12-20T22:01:37.378808+00:00",
+ "updated_at": "2026-12-21T01:23:05.373060+00:00",
  "items": [
+  {
+   "id": "0961394d570d",
+   "title": "Memphis, giudice assolve un uomo dopo 20 anni e scoppia in lacrime: \"Il mondo in cui torni è cambiato\"",
+   "summary": "Andew Hayes era stato condannato per un omicidio del 2007 a causa di un verbale risultato falsato. Il toccante discorso del togato diventa virale",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/20/224535261-5c850959-a775-4aa7-b2d4-22d629ba1147.jpg",
+   "url": "https://www.tgcom24.mediaset.it/mondo/memphis-giudice-lacrime-assolve-20-anni-carcere_120381968-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-20T22:53:28+00:00"
+  },
+  {
+   "id": "e47b0118aa23",
+   "title": "Colombia, massacro in una zona rurale: 8 giovani morti e 7 feriti | L'ombra del Clan del Golfo",
+   "summary": "L'attacco nel dipartimento di Risaralda è il 122esimo massacro registrato nel Paese nel 2026. Il presidente De la Espriella riunisce polizia ed esercito",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/20/220029226-4adff0ee-37de-4f23-bd5a-1faeb1f319f4.jpg",
+   "url": "https://www.tgcom24.mediaset.it/mondo/colombia-massacro-morti-feriti-clan-golfo_120380870-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-20T22:05:09+00:00"
+  },
   {
    "id": "af215fcbf49d",
    "title": "Volley femminile A2: Narconon Melendugno rimontata e battuta da Busto Arsizio",
@@ -71,7 +93,7 @@
    "id": "a6f23480d350",
    "title": "Lecce, scontro sui semafori e sul traffico. Capoccia a Occhineri: “Non c’è il verde riservato ai consiglieri di opposizione”",
    "summary": "LECCE – Venti secondi per consentire ai pedoni di attraversare la strada in sicurezza, venti secondi in meno per smaltire le code delle automobili. È attorno a questo delicato equilibrio che si accen…",
-   "image": null,
+   "image": "https://www.corrieresalentino.it/wp-content/uploads/2026/12/1e17a565-0fdc-4251-9e96-091824aec9b7-250x300.jpeg",
    "url": "https://www.corrieresalentino.it/2026/12/lecce-scontro-sui-semafori-e-sul-traffico-capoccia-a-occhineri-non-ce-il-verde-riservato-ai-consiglieri-di-opposizione/",
    "source": "Corriere Salentino",
    "category": "Politica",
@@ -1903,28 +1925,6 @@
    "category": "Cronaca",
    "zone": "Lecce",
    "published_at": "2026-12-20T09:59:54+00:00"
-  },
-  {
-   "id": "d562273bbfbb",
-   "title": "Benevento, donna trovata senza vita in casa: ipotesi omicidio",
-   "summary": "La vittima, di nazionalità marocchina, è stata forse colpita alla testa da un corpo contundente",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/19/203216485-5d2de977-160a-4aae-a840-262dc861c436.jpg",
-   "url": "https://www.tgcom24.mediaset.it/cronaca/benevento-donna-morta-omicidio_120330914-202602k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-20T09:58:22+00:00"
-  },
-  {
-   "id": "8b3ac864e72d",
-   "title": "Nuovo sbarco a Lampedusa, soccorso gommone con 48 migranti",
-   "summary": "Sono stati portati all'hotspot di contrada Imbriacola dove al momento ci sono circa 400 persone",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/20/093055432-2c8b0aa6-35ae-4011-940e-1aa9940f5c84.jpg",
-   "url": "https://www.tgcom24.mediaset.it/cronaca/nuovo-sbarco-lampedusa-soccorso-gommone-con-48-migranti_120353866-202602k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-20T09:58:12+00:00"
   },
   {
    "id": "df9d899fd444",
@@ -4406,37 +4406,37 @@
   {
    "source": "Corriere Salentino",
    "ok": true,
-   "last_ok": "2026-12-20T22:01:37.378808+00:00",
+   "last_ok": "2026-12-21T01:23:05.373060+00:00",
    "error": null
   },
   {
    "source": "TeleRama News",
    "ok": true,
-   "last_ok": "2026-12-20T22:01:37.378808+00:00",
+   "last_ok": "2026-12-21T01:23:05.373060+00:00",
    "error": null
   },
   {
    "source": "LecceNews24",
    "ok": true,
-   "last_ok": "2026-12-20T22:01:37.378808+00:00",
+   "last_ok": "2026-12-21T01:23:05.373060+00:00",
    "error": null
   },
   {
    "source": "LeccePrima",
    "ok": true,
-   "last_ok": "2026-12-20T22:01:37.378808+00:00",
+   "last_ok": "2026-12-21T01:23:05.373060+00:00",
    "error": null
   },
   {
    "source": "LecceSette",
    "ok": true,
-   "last_ok": "2026-12-20T22:01:37.378808+00:00",
+   "last_ok": "2026-12-21T01:23:05.373060+00:00",
    "error": null
   },
   {
    "source": "BrindisiReport",
    "ok": true,
-   "last_ok": "2026-12-20T22:01:37.378808+00:00",
+   "last_ok": "2026-12-21T01:23:05.373060+00:00",
    "error": null
   },
   {
@@ -4448,43 +4448,43 @@
   {
    "source": "Valigia Blu",
    "ok": true,
-   "last_ok": "2026-12-20T22:01:37.378808+00:00",
+   "last_ok": "2026-12-21T01:23:05.373060+00:00",
    "error": null
   },
   {
    "source": "IrpiMedia",
    "ok": true,
-   "last_ok": "2026-12-20T22:01:37.378808+00:00",
+   "last_ok": "2026-12-21T01:23:05.373060+00:00",
    "error": null
   },
   {
    "source": "Altreconomia",
    "ok": true,
-   "last_ok": "2026-12-20T22:01:37.378808+00:00",
+   "last_ok": "2026-12-21T01:23:05.373060+00:00",
    "error": null
   },
   {
    "source": "Openpolis",
    "ok": true,
-   "last_ok": "2026-12-20T22:01:37.378808+00:00",
+   "last_ok": "2026-12-21T01:23:05.373060+00:00",
    "error": null
   },
   {
    "source": "Internazionale",
    "ok": true,
-   "last_ok": "2026-12-20T22:01:37.378808+00:00",
+   "last_ok": "2026-12-21T01:23:05.373060+00:00",
    "error": null
   },
   {
    "source": "TGCOM24",
    "ok": true,
-   "last_ok": "2026-12-20T22:01:37.378808+00:00",
+   "last_ok": "2026-12-21T01:23:05.373060+00:00",
    "error": null
   },
   {
    "source": "Il Fatto Quotidiano",
    "ok": true,
-   "last_ok": "2026-12-20T22:01:37.378808+00:00",
+   "last_ok": "2026-12-21T01:23:05.373060+00:00",
    "error": null
   }
  ]
