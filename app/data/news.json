@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T23:23:15.890661+00:00",
+ "updated_at": "2026-12-23T03:26:47.530700+00:00",
  "items": [
   {
    "id": "2525567823cf",
@@ -14,14 +14,14 @@
   },
   {
    "id": "fd77ba54fa73",
-   "title": "Trump vede Eisenkot a Mar-a-Lago: \"Credo che andremo molto d'accordo\" | \"Parleremo degli aiuti militari Usa a Israele\"",
+   "title": "Trump vede Eisenkot a Mar-a-Lago: \"Credo che andremo molto d'accordo\" | \"Parleremo degli aiuti militari americani a Israele\"",
    "summary": "Colloquio riservato tra i due presidenti in Florida: sul tavolo la situazione in Iran, a Gaza e in Libano",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/22/210437161-f6ee6e5e-3da3-43a5-bd26-7d4cc14de175.jpg",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/23/011122805-1167770c-6673-4970-a42c-3648ec69f0a0.jpg",
    "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-22-dicembre_120421281-202602k.shtml",
    "source": "TGCOM24",
    "category": "Altro",
    "zone": "Italia",
-   "published_at": "2026-12-22T22:20:06+00:00"
+   "published_at": "2026-12-22T22:37:00+00:00"
   },
   {
    "id": "2c02d46929e8",
@@ -77,6 +77,17 @@
    "category": "Altro",
    "zone": "Italia",
    "published_at": "2026-12-22T21:39:00+00:00"
+  },
+  {
+   "id": "19b9c23342ed",
+   "title": "Punta Palascia tornano ritrova le panchine installate al punto panoramico",
+   "summary": "Donate al Comune di Otranto due nuove sedute in WPC dopo che l’incendio della zona Orte aveva distrutto le precedenti",
+   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/84613998415/le-sedute.jpeg",
+   "url": "https://www.lecceprima.it/zone/otranto/punta-palascia-tornano-ritrova-le-panchine-installate-al-punto-panoramico.html",
+   "source": "LeccePrima",
+   "category": "Altro",
+   "zone": "Lecce",
+   "published_at": "2026-12-22T22:29:00+01:00"
   },
   {
    "id": "c79c5fc0d161",
@@ -189,6 +200,17 @@
    "published_at": "2026-12-22T20:42:22+00:00"
   },
   {
+   "id": "a9330d5fb6ab",
+   "title": "Tennistavolo, beffa sul filo di lana per la Martucci Carta Otranto",
+   "summary": "La squadra cede 3-4 dopo quasi quattro ore di battaglia. Lo stop casalingo interrompe una striscia positiva: in questa stagione, prima d’ora, aveva fatto meglio solo la capolista Pescara",
+   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/41379942994335/tennis-tavolo-4.jpg",
+   "url": "https://www.lecceprima.it/sport/altro/tennistavolo-beffa-sul-filo-di-lana-per-la-martucci-carta-otranto.html",
+   "source": "LeccePrima",
+   "category": "Altro",
+   "zone": "Lecce",
+   "published_at": "2026-12-22T21:33:00+01:00"
+  },
+  {
    "id": "81ec14ecb6cf",
    "title": "Furto a scuola: derubata una studentessa thailandese di 17 anni. “Le hanno tolto anche il sorriso”",
    "summary": "Una brutta esperienza per una giovane ospite di una famiglia del posto, che da settembre frequenta l’istituto tecnico ex Valzani. Rubati 250 euro e denaro thailandese dal suo zaino durante la manifes…",
@@ -223,14 +245,25 @@
   },
   {
    "id": "fc5d15f6241c",
-   "title": "Reagisce ai truffatori e viene malmenata in casa, anziana ferita a Pescara",
-   "summary": "Una o più persone si sarebbero introdotte in casa utilizzando la truffa del finto carabiniere. La donna ora è in ospedale con una ferita alla testa e lesioni in altre parti del corpo",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/22/201007043-9cca8454-4ea0-4f8c-ac23-d639abb48854.jpg",
+   "title": "Pescara, reagisce ai truffatori e viene malmenata in casa: anziana finisce in ospedale",
+   "summary": "Una o più persone si sarebbero introdotte nella sua abitazione mettendo in pratica la \"truffa del finto carabiniere\". La donna è stata trasportata al Pronto soccorso con una ferita alla testa e altre…",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/23/020232658-13be5d24-b835-4dc8-9206-384a77c30f3d.jpg",
    "url": "https://www.tgcom24.mediaset.it/cronaca/anziana-picchiata-pescara-truffatori_120448625-202602k.shtml",
    "source": "TGCOM24",
    "category": "Altro",
    "zone": "Italia",
-   "published_at": "2026-12-22T20:11:04+00:00"
+   "published_at": "2026-12-22T20:14:00+00:00"
+  },
+  {
+   "id": "a07e90815fbc",
+   "title": "Manovra 2027, via libera della Camera con 210 sì | Dal bollo auto a Quota 64, tutte le norme",
+   "summary": "Dopo l'ok di Montecitorio, il testo passa al Senato. Intanto il governo pensa già ad alcune modifiche, come sul condono 2003 in Campania, sulla nuova disciplina dell'idroelettrico e sulla rottamazion…",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/21/203453220-d07076c4-1c4a-44f0-85fa-a9d17a6910a9.jpg",
+   "url": "https://www.tgcom24.mediaset.it/politica/manovra-2027-via-libera-camera-misure_120415868-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-22T20:06:00+00:00"
   },
   {
    "id": "650ae146ff28",
@@ -387,6 +420,17 @@
    "published_at": "2026-12-22T18:53:43+00:00"
   },
   {
+   "id": "b69457688a9c",
+   "title": "L'intesa del campo largo scatena i social: Conte-Schlein protagonisti di un film di Verdone",
+   "summary": "\"Senti tesoro vediamo un po', tutto quello che dovevi fare l'hai fatto?\". \"Sì\". \"Le primarie le hai indette?\". \"Sì\". Questa è una semi-citazione da un film di Carlo Verdone con protagonisti Elly Schl…",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/23/012246431-ce55a1b9-88c9-439d-89a0-a2423f5384f6.jpg",
+   "url": "https://www.tgcom24.mediaset.it/2026/video/campo-largo-intesa-meme-social-schlein-conte-bonelli-fratoianni_120445107-02k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-22T18:49:00+00:00"
+  },
+  {
    "id": "b5c7f69cbedb",
    "title": "A Melendugno la pallavolo entra in classe: il progetto “3T” conquista i bambini della primaria",
    "summary": "Dopo l'esordio ad Altamura, la seconda tappa dell'iniziativa della Lega Volley Femminile fa scuola all'IC \"Rina Durante\" tra sport, regole e gioco di squadra. Ospite d'eccezione Aurora Morandini",
@@ -414,17 +458,6 @@
    "summary": "",
    "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/22/181403854-3b05cc29-3462-4a47-b2a4-6c599243c4e7.jpg",
    "url": "https://www.tgcom24.mediaset.it/2026/video/elly-schlein-annuncia-l-accordo-per-la-nascita-della-coalizione-di-centrosinistra_120443763-02k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-22T18:40:00+00:00"
-  },
-  {
-   "id": "b69457688a9c",
-   "title": "L'intesa del campo largo scatena i social: Conte-Schlein protagonisti di un film di Verdone",
-   "summary": "\"Senti tesoro vediamo un po', tutto quello che dovevi fare l'hai fatto?\". \"Si\". \"Le primarie le hai indette?\". \"Si\". Questa è una semi-citazione da un film di Carlo Verdone con protagonisti Elly Schl…",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/22/183213429-1c14f777-3154-4f8f-a811-e236ab3fabf2.jpg",
-   "url": "https://www.tgcom24.mediaset.it/2026/video/campo-largo-intesa-meme-social-schlein-conte-bonelli-fratoianni_120445107-02k.shtml",
    "source": "TGCOM24",
    "category": "Altro",
    "zone": "Italia",
@@ -519,6 +552,17 @@
    "published_at": "2026-12-22T18:16:28+00:00"
   },
   {
+   "id": "f68662547eab",
+   "title": "Campo largo, le singole posizioni sull'Ucraina",
+   "summary": "",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/23/011754113-84418b38-d346-47f9-9229-0f0bf54a16e5.jpg",
+   "url": "https://www.tgcom24.mediaset.it/mondo/infografica/campo-largo-le-singole-posizioni-sull-ucraina_120459367-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-22T18:15:00+00:00"
+  },
+  {
    "id": "44a59e1994c1",
    "title": "Abusi sessuali e riduzione in schiavitù, quattro condanne in appello per la “setta delle bestie”. Due psicologi interdetti dalla professione",
    "summary": "Quattro condanne tra i tre e gli otto anni di reclusione. Si è concluso così il processo d’appello alla “setta delle bestioline”, il gruppo che, secondo l’accusa, si riuniva in una villetta di Cerano…",
@@ -608,14 +652,25 @@
   },
   {
    "id": "6d3b54cddcfc",
-   "title": "Pamela Genini, l'ex fidanzato Francesco Dolci indagato per stalking e diffamazione: \"Io sono la vittima\"",
-   "summary": "L'uomo, già accusato di vilipendio di cadavere e profanazione di sepolcro, interviene in diretta a \"Dentro la Notizia\"",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/22/173355339-406f0bc6-a08b-4dbc-9731-6e1a726b7c76.png",
+   "title": "Pamela Genini, l'ex Francesco Dolci indagato per stalking e diffamazione: \"Io sono la vittima\"",
+   "summary": "L'uomo, già accusato di vilipendio di cadavere e profanazione di sepolcro, si difende a \"Dentro la Notizia\"",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/23/023139889-d57a4a5d-6834-4d30-ad04-6a9ccf7a1842.png",
    "url": "https://www.tgcom24.mediaset.it/cronaca/pamela-genini-francesco-dolci-stalking_120442656-202602k.shtml",
    "source": "TGCOM24",
    "category": "Altro",
    "zone": "Italia",
    "published_at": "2026-12-22T17:23:00+00:00"
+  },
+  {
+   "id": "c5e07f8f84a1",
+   "title": "L'Italia deve risarcire 134 famiglie di soldati internati in Germania con 2,7 milioni di euro",
+   "summary": "Lo ha stabilito il Tribunale civile di Roma in primo grado, riconoscendo 20mila euro a ciascun nucleo",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/22/171740069-9aefb4e4-c1be-444e-a19c-9c6ef6f87fa7.jpg",
+   "url": "https://www.tgcom24.mediaset.it/cronaca/italia-soldati-italiani-deportati-germania-risarcimenti-mef_120441197-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-22T17:19:00+00:00"
   },
   {
    "id": "81bfc7f83cff",
@@ -627,17 +682,6 @@
    "category": "Altro",
    "zone": "Salento",
    "published_at": "2026-12-22T18:18:40+01:00"
-  },
-  {
-   "id": "c5e07f8f84a1",
-   "title": "L'Italia deve risarcire 134 famiglie di soldati internati in Germania con 2,7 milioni di euro",
-   "summary": "Lo ha stabilito il Tribunale civile di Roma in primo grado riconoscendo a ognuno dei nuclei familiari il diritto di ricevere 20mila euro",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/22/171739925-d6caed9e-4ea7-4717-bc23-f53fdbfd684a.jpg",
-   "url": "https://www.tgcom24.mediaset.it/cronaca/italia-soldati-italiani-deportati-germania-risarcimenti-mef_120441197-202602k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-22T17:18:39+00:00"
   },
   {
    "id": "0904da2fb525",
@@ -816,6 +860,17 @@
    "published_at": "2026-12-22T16:24:26+00:00"
   },
   {
+   "id": "ab547948f87e",
+   "title": "Malore per la vicepresidente Anna Ascani durante i lavori sulla Manovra",
+   "summary": "Lieve malore in Aula alla Camera per la vicepresidente di turno, la dem Anna Ascani, che stava dirigendo i lavori sulla Manovra prima del via libera. Durante un intervento del deputato Enrico Cappell…",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/23/003055681-e958fbd4-0731-4abb-b6d0-6ca22fdff2d2.png",
+   "url": "https://www.tgcom24.mediaset.it/2026/video/malore-per-la-vice-presidente-anna-ascani-durante-i-lavori-sulla-manovra-video_120440669-02k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-22T16:24:00+00:00"
+  },
+  {
    "id": "3d61057bb0bc",
    "title": "Città messa a ferro e fuoco dal clan: in appello 14 pene riviste al ribasso",
    "summary": "Dopo il primo grado in abbreviato, le difese ricorrono all'istituto del concordato col pg. È il procedimento a carico di Cristian Tarantino, dei presunti sodali e dei fiancheggiatori: attentati, rich…",
@@ -847,17 +902,6 @@
    "category": "Politica",
    "zone": "Salento",
    "published_at": "2026-12-22T16:17:12+00:00"
-  },
-  {
-   "id": "ab547948f87e",
-   "title": "Malore per la vice presidente Anna Ascani durante i lavori sulla Manovra",
-   "summary": "Lieve malore in Aula alla Camera per la vice presidente di turno, la dem Anna Ascani, che stava dirigendo i lavori sulla manovra. Durante un intervento del deputato Enrico Cappelletti di M5s, Ascani…",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/22/165748964-1d05bd93-641c-4cca-91ba-fa9fd1ac650f.png",
-   "url": "https://www.tgcom24.mediaset.it/2026/video/malore-per-la-vice-presidente-anna-ascani-durante-i-lavori-sulla-manovra-video_120440669-02k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-22T16:17:00+00:00"
   },
   {
    "id": "1cb909d1e022",
@@ -2178,28 +2222,6 @@
    "category": "Altro",
    "zone": "Italia",
    "published_at": "2026-12-22T11:44:44+01:00"
-  },
-  {
-   "id": "4b18c66b3046",
-   "title": "Scorpione",
-   "summary": "Lo storico Will Durant, dello Scorpione, ha scritto:... Leggi",
-   "image": "https://static.internazionale.it/assets/img/internazionale-icon.png",
-   "url": "https://www.internazionale.it/oroscopo/2026/12/22/scorpione-22-28-dicembre-2026",
-   "source": "Internazionale",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-22T11:44:43+01:00"
-  },
-  {
-   "id": "d5ec3685ed20",
-   "title": "Sagittario",
-   "summary": "Oggi saresti più soddisfatto se avessi abbandonato... Leggi",
-   "image": "https://static.internazionale.it/assets/img/internazionale-icon.png",
-   "url": "https://www.internazionale.it/oroscopo/2026/12/22/sagittario-22-28-dicembre-2026",
-   "source": "Internazionale",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-22T11:44:43+01:00"
   },
   {
    "id": "a5c88e501ad5",
@@ -4378,65 +4400,43 @@
    "category": "Altro",
    "zone": "Brindisi",
    "published_at": "2026-12-21T08:09:31+01:00"
-  },
-  {
-   "id": "51f24d2e5fd1",
-   "title": "Maltempo in Puglia, scatta l'allerta gialla: chiusi parchi e cimitero a Lecce",
-   "summary": "Il Centro Funzionale Decentrato della Regione Puglia ha emesso un Bollettino di Criticità Regionale. Per la giornata di oggi, a partire dalla mezzanotte e fino alle 18, è stata diramata un'allerta...",
-   "image": "https://slyvi-tstorage.fra1.digitaloceanspaces.com/l100750213320_tml668590913281_180155077845_1764757704665453.jpg",
-   "url": "https://www.leccesette.it/news/98842349062/meteo-lecce-maltempo-in-puglia-scatta-lallerta-gialla",
-   "source": "LecceSette",
-   "category": "Altro",
-   "zone": "Lecce",
-   "published_at": "2026-12-21T08:00:00+01:00"
-  },
-  {
-   "id": "ba50999891d1",
-   "title": "Incendio di rovi in serata, spunta un’auto abbandonata tra le fiamme",
-   "summary": "Il rogo è stato domato dal personale del 115 poco prima delle 23, alla periferia di Cavallino. Sul posto, per i rilievi e gli accertamenti, anche i carabinieri della stazione locale",
-   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/18893131631203/image-1-158.jpg",
-   "url": "https://www.lecceprima.it/cronaca/incendio-auto-abbandonata-cavallino-21-dicembre-2026.html",
-   "source": "LeccePrima",
-   "category": "Cronaca",
-   "zone": "Lecce",
-   "published_at": "2026-12-21T07:59:54+01:00"
   }
  ],
  "sources_status": [
   {
    "source": "Corriere Salentino",
    "ok": true,
-   "last_ok": "2026-12-22T23:23:15.890661+00:00",
+   "last_ok": "2026-12-23T03:26:47.530700+00:00",
    "error": null
   },
   {
    "source": "TeleRama News",
    "ok": true,
-   "last_ok": "2026-12-22T23:23:15.890661+00:00",
+   "last_ok": "2026-12-23T03:26:47.530700+00:00",
    "error": null
   },
   {
    "source": "LecceNews24",
    "ok": true,
-   "last_ok": "2026-12-22T23:23:15.890661+00:00",
+   "last_ok": "2026-12-23T03:26:47.530700+00:00",
    "error": null
   },
   {
    "source": "LeccePrima",
    "ok": true,
-   "last_ok": "2026-12-22T23:23:15.890661+00:00",
+   "last_ok": "2026-12-23T03:26:47.530700+00:00",
    "error": null
   },
   {
    "source": "LecceSette",
    "ok": true,
-   "last_ok": "2026-12-22T23:23:15.890661+00:00",
+   "last_ok": "2026-12-23T03:26:47.530700+00:00",
    "error": null
   },
   {
    "source": "BrindisiReport",
    "ok": true,
-   "last_ok": "2026-12-22T23:23:15.890661+00:00",
+   "last_ok": "2026-12-23T03:26:47.530700+00:00",
    "error": null
   },
   {
@@ -4448,43 +4448,43 @@
   {
    "source": "Valigia Blu",
    "ok": true,
-   "last_ok": "2026-12-22T23:23:15.890661+00:00",
+   "last_ok": "2026-12-23T03:26:47.530700+00:00",
    "error": null
   },
   {
    "source": "IrpiMedia",
    "ok": true,
-   "last_ok": "2026-12-22T23:23:15.890661+00:00",
+   "last_ok": "2026-12-23T03:26:47.530700+00:00",
    "error": null
   },
   {
    "source": "Altreconomia",
    "ok": true,
-   "last_ok": "2026-12-22T23:23:15.890661+00:00",
+   "last_ok": "2026-12-23T03:26:47.530700+00:00",
    "error": null
   },
   {
    "source": "Openpolis",
    "ok": true,
-   "last_ok": "2026-12-22T23:23:15.890661+00:00",
+   "last_ok": "2026-12-23T03:26:47.530700+00:00",
    "error": null
   },
   {
    "source": "Internazionale",
    "ok": true,
-   "last_ok": "2026-12-22T23:23:15.890661+00:00",
+   "last_ok": "2026-12-23T03:26:47.530700+00:00",
    "error": null
   },
   {
    "source": "TGCOM24",
    "ok": true,
-   "last_ok": "2026-12-22T23:23:15.890661+00:00",
+   "last_ok": "2026-12-23T03:26:47.530700+00:00",
    "error": null
   },
   {
    "source": "Il Fatto Quotidiano",
    "ok": true,
-   "last_ok": "2026-12-22T23:23:15.890661+00:00",
+   "last_ok": "2026-12-23T03:26:47.530700+00:00",
    "error": null
   }
  ]
