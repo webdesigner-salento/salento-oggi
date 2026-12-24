@@ -1,6 +1,50 @@
 {
- "updated_at": "2026-12-23T22:20:28.868683+00:00",
+ "updated_at": "2026-12-24T02:48:57.324162+00:00",
  "items": [
+  {
+   "id": "88f0d6ddf835",
+   "title": "Dalle cabriolet all’Iron dome. Così Israele entra in una fabbrica Volkswagen",
+   "summary": "A Osnabrück stanno assemblando le ultime cabriolet . Poi nello stabilimento Volkswagen, in Bassa Sassonia, inizieranno a produrre i lanciatori dell' Iron dome , lo scudo antimissile israeliano. Con l…",
+   "image": "https://altreconomia.it/app/uploads/2026/12/DB2022IM00018_large-scaled.jpg",
+   "url": "https://altreconomia.it/dalle-cabriolet-alliron-dome-cosi-israele-entra-in-una-fabbrica-volkswagen/",
+   "source": "Altreconomia",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-24T00:00:56+00:00"
+  },
+  {
+   "id": "b5c2bf44cc8a",
+   "title": "Nel “cimitero industriale” lasciato dall’automotive alle porte di Torino",
+   "summary": "A Grugliasco i capannoni un tempo a marchio Bertone, Fiat, Comau, Lear, Pininfarina -quando non sono lasciati vuoti- sono riconvertiti per far posto a piattaforme logistiche, supermercati e concessio…",
+   "image": "https://altreconomia.it/app/uploads/2026/12/Grugliasco-Agnelli-plant-chiusa-scaled.jpg",
+   "url": "https://altreconomia.it/nel-cimitero-industriale-lasciato-dallautomotive-alle-porte-di-torino/",
+   "source": "Altreconomia",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-23T23:01:34+00:00"
+  },
+  {
+   "id": "2dd85cb4b50b",
+   "title": "Messico, autobus precipita in un burrone nel Chiapas: almeno 13 morti",
+   "summary": "Tra le vittime tre minorenni e ci sarebbero anche nove feriti gravi. Indagini in corso sulle cause, forse un guasto meccanico",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/23/224949317-cf6bf7cd-967e-4261-93ac-0c937dadf165.jpg",
+   "url": "https://www.tgcom24.mediaset.it/mondo/messico-autobus-morti_120487554-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-23T22:51:46+00:00"
+  },
+  {
+   "id": "a7de46fbb8a7",
+   "title": "Valtur Brindisi batte pure Ruvo",
+   "summary": "",
+   "image": "https://wp.trnews.it/wp-content/uploads/2026/12/IMG-20261223-WA0086-768x1024.jpg",
+   "url": "https://trnews.it/2026/12/23/valtur-brindisi-batte-pure-ruvo",
+   "source": "TeleRama News",
+   "category": "Sport",
+   "zone": "Brindisi",
+   "published_at": "2026-12-23T22:14:35+00:00"
+  },
   {
    "id": "d9b74bfa61f3",
    "title": "Morto in carcere il boss della 'ndrangheta Pino Piromalli",
@@ -10,7 +54,7 @@
    "source": "TGCOM24",
    "category": "Altro",
    "zone": "Italia",
-   "published_at": "2026-12-23T21:41:22+00:00"
+   "published_at": "2026-12-23T21:41:49+00:00"
   },
   {
    "id": "7e78a2045ae1",
@@ -154,6 +198,17 @@
    "category": "Cronaca",
    "zone": "Lecce",
    "published_at": "2026-12-23T20:48:19+01:00"
+  },
+  {
+   "id": "c0491353c2d6",
+   "title": "Ginosa e Tricase: si torna in campo per 25 secondi",
+   "summary": "",
+   "image": "https://wp.trnews.it/wp-content/uploads/2026/12/Screenshot_20261224-002802_Facebook-778x1024.jpg",
+   "url": "https://trnews.it/2026/12/23/ginosa-e-tricase-si-torna-in-campo-per-25-secondi",
+   "source": "TeleRama News",
+   "category": "Sport",
+   "zone": "Taranto",
+   "published_at": "2026-12-23T19:29:07+00:00"
   },
   {
    "id": "fc5950b42e3a",
@@ -409,6 +464,17 @@
    "published_at": "2026-12-23T18:12:00+00:00"
   },
   {
+   "id": "74924fc4899b",
+   "title": "Presentazione \"Che sapore ha la felicità?\" di Fabiana Salsi",
+   "summary": "La giornalista gastronomica Fabiana Salsi sarà al Chiostro dei Domenicani di Lecce, lunedì 28 dic…",
+   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/39312838165813/presentazione-che-sapore-ha-la-felicita-di-fabiana-salsi.jpg",
+   "url": "https://www.lecceprima.it/eventi/presentazione-che-sapore-ha-la-felicita-di-fabiana-salsi-15833603.html",
+   "source": "LeccePrima",
+   "category": "Eventi",
+   "zone": "Lecce",
+   "published_at": "2026-12-23T19:04:00+01:00"
+  },
+  {
    "id": "a733bb44a04d",
    "title": "Dalla manutenzione delle basole ai fondi per nuove imprese: i provvedimenti della giunta",
    "summary": "Via libera anche alla prosecuzione della collaborazione con il Touring Club per la cripta del Monumento al Marinaio e al documento sul portierato di comunità nelle case di quartiere",
@@ -440,6 +506,17 @@
    "category": "Altro",
    "zone": "Lecce",
    "published_at": "2026-12-23T17:56:07+00:00"
+  },
+  {
+   "id": "cae5d009d76b",
+   "title": "Una luce che non si spegne: l’augurio di monsignor Panzetta apre il Natale a Lecce",
+   "summary": "Dal prologo del Vangelo di Giovanni al calendario diocesano tra cattedrale, carcere e arte",
+   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/26569647237455/avassetexportpreset1280x720-249.jpg",
+   "url": "https://www.lecceprima.it/video/natale-panzetta-lecce.html",
+   "source": "LeccePrima",
+   "category": "Altro",
+   "zone": "Lecce",
+   "published_at": "2026-12-23T18:51:49+01:00"
   },
   {
    "id": "ef75c2bcc635",
@@ -1157,6 +1234,17 @@
    "published_at": "2026-12-23T14:07:29+00:00"
   },
   {
+   "id": "b577b5ea6b67",
+   "title": "“Francesco 1226 – 2026. il ciclo pittorico della chiesa del convento dei frati minori conventuali di Veglie”",
+   "summary": "“Un viaggio nella bellezza, nella fede e nella storia del nostro territorio”Il nuovo libro di C…",
+   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/36543153879815/presentazione-del-libro-francesco-1226-2026-il-ciclo-pittorico-della-chiesa-del-convento-dei-frati-minori-conventuali-di-veglie-di-cosimo-fai-e-antonio-de-benedittis.jpg",
+   "url": "https://www.lecceprima.it/eventi/presentazione-del-libro-francesco-1226-2026-il-ciclo-pittorico-della-chiesa-del-convento-dei-frati-minori-conventuali-di-veglie-di-cosimo-fai-e-antonio-de-benedittis-cosimo-fai-15830837.html",
+   "source": "LeccePrima",
+   "category": "Eventi",
+   "zone": "Lecce",
+   "published_at": "2026-12-23T15:02:00+01:00"
+  },
+  {
    "id": "9b36f320756b",
    "title": "Da venerdì 25 dicembre il Presepe Vivente nel Castello di Gallipoli",
    "summary": "GALLIPOLI (Lecce) – Una fortezza circondata dal mare, le antiche mura che raccontano secoli di storia e, tutt’intorno, il fascino del borgo antico. È il Castello della città bella a fare da cornice a…",
@@ -1718,6 +1806,17 @@
    "published_at": "2026-12-23T11:02:11+00:00"
   },
   {
+   "id": "8f7184675dcc",
+   "title": "Tamara e il demone",
+   "summary": "Cala il sipario alla Corte de’ Miracoli per il 2026 con 𝘛𝘢𝘮𝘢𝘳𝘢 𝘦 𝘪𝘭 �…",
+   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/27255429414981/_223a2443.jpg",
+   "url": "https://www.lecceprima.it/eventi/matteo-colazzo-15830153.html",
+   "source": "LeccePrima",
+   "category": "Eventi",
+   "zone": "Salento",
+   "published_at": "2026-12-23T11:59:00+01:00"
+  },
+  {
    "id": "81b3032b7691",
    "title": "Meteo di domani 24 dicembre nel Salento: previsioni, temperature e cosa aspettarsi",
    "summary": "Puglia – Tempo stabile nel corso della giornata su tutta la regione con cieli che saranno sereni o poco nuvolosi sia al mattino che al pomeriggio. In serata e nottata qualche addensamento in più in t…",
@@ -2224,17 +2323,6 @@
    "published_at": "2026-12-23T10:03:00+01:00"
   },
   {
-   "id": "98066c6a4a22",
-   "title": "Manovra, prorogato fino al 2029 il bonus di 1.500 euro per chi iscrive i figli alle scuole paritarie. I sindacati: “La statale sempre più debole”",
-   "summary": "Il governo va in soccorso delle paritarie: il “buono scuola”, che prevede un contributo fino a 1.500 euro a studente per le famiglie (con Isee massimo di 30mila euro) che iscrivono i figli alle scuol…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/23/bonus-scuole-paritarie-proroga-2029-notizie/8611380/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-23T08:53:07+00:00"
-  },
-  {
    "id": "bdb714c080fd",
    "title": "Lizzanello, Lego in dono ai ragazzi del centro “La Pellegrina”: iniziativa solidale di Brickout",
    "summary": "Una giornata all’insegna della solidarietà, della condivisione e del sorriso al centro polivalente per minori “La Pellegrina” di Lizzanello. La LEGO Fan Community Brickout, unica realtà del...",
@@ -2255,28 +2343,6 @@
    "category": "Altro",
    "zone": "Salento",
    "published_at": "2026-12-23T09:52:06+01:00"
-  },
-  {
-   "id": "e470d1f16c91",
-   "title": "“Vi fate scrivere la manovra da vor der Leyen, avete affossato l’Italia”: Ziello (FnV) attacca il governo in Aula",
-   "summary": "“Ministro Giorgetti, nel 2022 vi eravate presentati con la promessa di essere pronti a risollevare Italia ma dopo quattro finanziare – e questa è la quinta – l’economia in Italia sta male. Chi sta qu…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/23/manovra-2026-ziello-attacca-governo-notizie/8611375/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Politica",
-   "zone": "Italia",
-   "published_at": "2026-12-23T08:47:13+00:00"
-  },
-  {
-   "id": "c2ca57d4b5b9",
-   "title": "“Inaudito”. Scrive un romanzo horror su un serial killer che beve sangue, ora è accusato di aver ispirato un omicidio: arrestato lo scrittore Sergio Jesús Rodríguez",
-   "summary": "Oltre mille volumi portati via durante una perquisizione domiciliare e un processo aperto per legare una storia horror data alle stampe tredici anni fa a un delitto reale, nonostante nessun contatto…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/23/inaudito-scrive-un-romanzo-horror-su-un-serial-killer-che-beve-sangue-ora-e-accusato-di-aver-ispirato-un-omicidio-arrestato-lo-scrittore-sergio-jesus-rodriguez/8611373/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-23T08:45:13+00:00"
   },
   {
    "id": "ea7ec3199dfe",
@@ -2598,6 +2664,17 @@
    "published_at": "2026-12-22T19:55:44+00:00"
   },
   {
+   "id": "c601174335f4",
+   "title": "Lecce, Cannavaro no. Si lavora su un profilo top secret",
+   "summary": "",
+   "image": "https://wp.trnews.it/wp-content/uploads/2026/09/Trinchera-02.09.jpg",
+   "url": "https://trnews.it/2026/12/22/524937",
+   "source": "TeleRama News",
+   "category": "Sport",
+   "zone": "Lecce",
+   "published_at": "2026-12-22T19:53:43+00:00"
+  },
+  {
    "id": "4ce29385f7a0",
    "title": "Processo “Re Artù”, condanna a 7 anni per l’ex assessore regionale Totò Ruggeri",
    "summary": "Sentenza di primo grado per l'inchiesta Re Artù: 7 anni a Totò Ruggeri, 4 anni a Rodolfo Rollo e suor Margherita Bramato. Tutte le condanne e le assoluzioni.",
@@ -2651,17 +2728,6 @@
    "category": "Altro",
    "zone": "Salento",
    "published_at": "2026-12-22T19:55:00+01:00"
-  },
-  {
-   "id": "c601174335f4",
-   "title": "Lecce, Cannavaro no. Si lavora su un profilo top secret",
-   "summary": "",
-   "image": "https://wp.trnews.it/wp-content/uploads/2026/09/Trinchera-02.09.jpg",
-   "url": "https://trnews.it/2026/12/22/524937",
-   "source": "TeleRama News",
-   "category": "Sport",
-   "zone": "Lecce",
-   "published_at": "2026-12-22T18:53:43+00:00"
   },
   {
    "id": "b5c7f69cbedb",
@@ -4334,109 +4400,43 @@
    "category": "Altro",
    "zone": "Brindisi",
    "published_at": "2026-12-21T20:40:53+01:00"
-  },
-  {
-   "id": "dd198ae5b4a4",
-   "title": "Trasporto pubblico esteso all'hinterland, primo tavolo interistituzionale",
-   "summary": "",
-   "image": "https://wp.trnews.it/wp-content/uploads/2026/12/tavolo-trasporti-1024x546.jpeg",
-   "url": "https://trnews.it/2026/12/21/trasporto-pubblico-esteso-allhinterland-primo-tavolo-interistituzionale",
-   "source": "TeleRama News",
-   "category": "Altro",
-   "zone": "Lecce",
-   "published_at": "2026-12-21T19:32:02+00:00"
-  },
-  {
-   "id": "f0ee2cd04345",
-   "title": "Sticchi Damiani: “Daremo tutto per il club, i tifosi ci stiano accanto”",
-   "summary": "Scambio di auguri natalizi con la dirigenza dell’Unione Sportiva Lecce. In attesa dell’atteso annuncio del nuovo allenatore, ai nostri microfoni il Presidente del Lecce Saverio Sticchi Damiani ed il…",
-   "image": null,
-   "url": "https://www.corrieresalentino.it/2026/12/sticchi-damiani-daremo-tutto-per-il-club-i-tifosi-ci-stiano-accanto/",
-   "source": "Corriere Salentino",
-   "category": "Sport",
-   "zone": "Lecce",
-   "published_at": "2026-12-21T19:25:00+00:00"
-  },
-  {
-   "id": "0274f5ea9285",
-   "title": "Presunte intimidazioni ai danni dei titolari di alcuni lidi: assolto intero nucleo familiare",
-   "summary": "PORTO CESAREO (Lecce) – Sentenza di primo grado per i componenti della famiglia Emiliano che, secondo le indagini, avrebbe cercato di accaparrarsi la gestione di alcuni lidi della costa jonica e occu…",
-   "image": null,
-   "url": "https://www.corrieresalentino.it/2026/12/presunte-intimidazioni-ai-danni-dei-titolari-di-alcuni-lidi-assolto-intero-nucleo-familiare/",
-   "source": "Corriere Salentino",
-   "category": "Cronaca",
-   "zone": "Lecce",
-   "published_at": "2026-12-21T19:24:16+00:00"
-  },
-  {
-   "id": "13bb95efa2bc",
-   "title": "Droga e soldi in auto: dopo l’arresto, 40enne patteggia 2 anni di reclusione",
-   "summary": "Ha patteggiato 2 anni di reclusione A.L., 40enne di Parabita, arrestato a metà ottobre con 57 dosi di cocaina. La sentenza è stata emessa dalla giudice del tribunale di Lecce, Luana Loscanna, che ha…",
-   "image": null,
-   "url": "https://www.corrieresalentino.it/2026/12/droga-e-soldi-in-auto-dopo-larresto-40enne-patteggia-2-anni-di-reclusione/",
-   "source": "Corriere Salentino",
-   "category": "Cronaca",
-   "zone": "Lecce",
-   "published_at": "2026-12-21T19:22:34+00:00"
-  },
-  {
-   "id": "a1adb1ad99ae",
-   "title": "Un natale nel segno della tradizione: Torrepaduli si riunisce attorno ai presepi di rione e alla mostra artigianale",
-   "summary": "Un percorso diffuso tra i vicoli e le piazze del paese per riscoprire il senso più autentico del N…",
-   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/2715594189696/un-natale-nel-segno-della-tradizione-la-comunita-di-torrepaduli-si-riunisce-attorno-ai-presepi-di-rione-e-alla-mostra-artigianale.jpg",
-   "url": "https://www.lecceprima.it/eventi/un-natale-nel-segno-della-tradizione-la-comunita-di-torrepaduli-si-riunisce-attorno-ai-presepi-di-rione-e-alla-mostra-artigianale-15826373.html",
-   "source": "LeccePrima",
-   "category": "Eventi",
-   "zone": "Salento",
-   "published_at": "2026-12-21T20:18:00+01:00"
-  },
-  {
-   "id": "9da6c9f7c32d",
-   "title": "Presepe vivente di Tricase, 45esima edizione: otto appuntamenti dal 25 dicembre",
-   "summary": "Ingresso gratuito sulla collina di Monte Orco, con 35mila luci, cento figuranti e cinquanta ambientazioni. Quest’anno ricorrono anche i 50 anni dalla prima edizione del 1976 ed è previsto uno special…",
-   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/64463496666516/foto-davide-marra-p1160567.jpg",
-   "url": "https://www.lecceprima.it/eventi/presepe-vivente-tricase-45esima-edizione-monte-orco.html",
-   "source": "LeccePrima",
-   "category": "Eventi",
-   "zone": "Lecce",
-   "published_at": "2026-12-21T20:10:00+01:00"
   }
  ],
  "sources_status": [
   {
    "source": "Corriere Salentino",
    "ok": true,
-   "last_ok": "2026-12-23T22:20:28.868683+00:00",
+   "last_ok": "2026-12-24T02:48:57.324162+00:00",
    "error": null
   },
   {
    "source": "TeleRama News",
    "ok": true,
-   "last_ok": "2026-12-23T22:20:28.868683+00:00",
+   "last_ok": "2026-12-24T02:48:57.324162+00:00",
    "error": null
   },
   {
    "source": "LecceNews24",
    "ok": true,
-   "last_ok": "2026-12-23T22:20:28.868683+00:00",
+   "last_ok": "2026-12-24T02:48:57.324162+00:00",
    "error": null
   },
   {
    "source": "LeccePrima",
    "ok": true,
-   "last_ok": "2026-12-23T22:20:28.868683+00:00",
+   "last_ok": "2026-12-24T02:48:57.324162+00:00",
    "error": null
   },
   {
    "source": "LecceSette",
    "ok": true,
-   "last_ok": "2026-12-23T22:20:28.868683+00:00",
+   "last_ok": "2026-12-24T02:48:57.324162+00:00",
    "error": null
   },
   {
    "source": "BrindisiReport",
    "ok": true,
-   "last_ok": "2026-12-23T22:20:28.868683+00:00",
+   "last_ok": "2026-12-24T02:48:57.324162+00:00",
    "error": null
   },
   {
@@ -4448,43 +4448,43 @@
   {
    "source": "Valigia Blu",
    "ok": true,
-   "last_ok": "2026-12-23T22:20:28.868683+00:00",
+   "last_ok": "2026-12-24T02:48:57.324162+00:00",
    "error": null
   },
   {
    "source": "IrpiMedia",
-   "ok": false,
-   "last_ok": "2026-12-23T17:38:55.851584+00:00",
-   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "last_ok": "2026-12-24T02:48:57.324162+00:00",
+   "error": null
   },
   {
    "source": "Altreconomia",
    "ok": true,
-   "last_ok": "2026-12-23T22:20:28.868683+00:00",
+   "last_ok": "2026-12-24T02:48:57.324162+00:00",
    "error": null
   },
   {
    "source": "Openpolis",
    "ok": true,
-   "last_ok": "2026-12-23T22:20:28.868683+00:00",
+   "last_ok": "2026-12-24T02:48:57.324162+00:00",
    "error": null
   },
   {
    "source": "Internazionale",
    "ok": true,
-   "last_ok": "2026-12-23T22:20:28.868683+00:00",
+   "last_ok": "2026-12-24T02:48:57.324162+00:00",
    "error": null
   },
   {
    "source": "TGCOM24",
    "ok": true,
-   "last_ok": "2026-12-23T22:20:28.868683+00:00",
+   "last_ok": "2026-12-24T02:48:57.324162+00:00",
    "error": null
   },
   {
    "source": "Il Fatto Quotidiano",
    "ok": true,
-   "last_ok": "2026-12-23T22:20:28.868683+00:00",
+   "last_ok": "2026-12-24T02:48:57.324162+00:00",
    "error": null
   }
  ]
