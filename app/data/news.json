@@ -1,6 +1,424 @@
 {
- "updated_at": "2026-12-24T16:53:28.133844+00:00",
+ "updated_at": "2026-12-24T21:42:32.328695+00:00",
  "items": [
+  {
+   "id": "99b700e17111",
+   "title": "Papa Leone saluta i fedeli sul sagrato di San Pietro: \"Benvenuti!\"",
+   "summary": "\"Buonasera a tutti e buena noche! Welcome everyone!\". Così papa Leone XIV ha salutato la folla in piazza San Pietro in un'uscita a sorpresa prima di celebrare la messa della notte di Natale.",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/24/210105880-37b85d8c-cb02-4e60-9035-1afc1eead611.png",
+   "url": "https://www.tgcom24.mediaset.it/2026/video/papa-leone-saluta-i-fedeli-sul-sagrato-di-san-pietro-benvenuti-_120507764-02k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-24T21:00:00+00:00"
+  },
+  {
+   "id": "72e1aef355db",
+   "title": "Si aggrava il bilancio delle vittime in Perù: 64 morti per la frana di fango",
+   "summary": "Dal 21 dicembre le operazioni di ricerca e soccorso non si sono ancora fermate. Restano isolate circa 10mila persone di San Gabán",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/24/205308430-7bd02fb2-f63d-427f-b468-9239e66270b5.jpg",
+   "url": "https://www.tgcom24.mediaset.it/mondo/peru-64-morti-frana-strada-fango-bilancio-vittime_120507758-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-24T20:53:30+00:00"
+  },
+  {
+   "id": "d9077a2c5498",
+   "title": "Gerusalemme, scontri tra manifestanti di destra e polizia: bloccate diverse strade",
+   "summary": "Proteste contro il nuovo governo di Gadi Eisenkot",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/24/202234645-4018d086-c354-4b4a-a531-88f748b11012.png",
+   "url": "https://www.tgcom24.mediaset.it/mondo/gerusalemme-scontri-manifestanti-di-destra-e-polizia_120507566-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-24T20:31:38+00:00"
+  },
+  {
+   "id": "cbd6714898cb",
+   "title": "Russia-Ucraina, Putin: \"Salvo violazioni minori, la tregua è rispettata da entrambe le parti\"",
+   "summary": "Sul fronte diplomatico, il presidente russo ha messo in dubbio la legittimità di Zelensky di firmare l'accordo di pace",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/24/054848343-7bcc9ee7-223d-47a9-a366-df9a2db400b4.jpg",
+   "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-24-dicembre_120488495-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-24T20:11:52+00:00"
+  },
+  {
+   "id": "d7785f0e7198",
+   "title": "Cade l’amministrazione, Leverano al Centro si candida alla guida del paese: “Un motivo in più per brindare al 2027”",
+   "summary": "“Ci dispiace per i tempi, non certo per l’esito. Quest’anno abbiamo un motivo in più per brindare al 2027!”. Alla vigilia di Natale, con la fine anticipata dell’esperienza amministrativa di Leverano,…",
+   "image": null,
+   "url": "https://www.corrieresalentino.it/2026/12/cade-lamministrazione-leverano-al-centro-si-candida-alla-guida-del-paese-un-motivo-in-piu-per-brindare-al-2027/",
+   "source": "Corriere Salentino",
+   "category": "Politica",
+   "zone": "Lecce",
+   "published_at": "2026-12-24T20:05:49+00:00"
+  },
+  {
+   "id": "89418eedde59",
+   "title": "Vigilia di Natale di paura a Torre Pali: in fiamme un chiosco sulla marina, messe in sicurezza bombole di gas",
+   "summary": "TORRE PALI – Momenti di forte tensione nella serata di oggi, giovedì 24 dicembre, lungo la marina di Torre Pali, dove un incendio ha improvvisamente avvolto il chiosco del lido Tropical. L’allarme ha…",
+   "image": "https://www.corrieresalentino.it/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-20.40.10-560x420.jpeg",
+   "url": "https://www.corrieresalentino.it/2026/12/vigilia-di-natale-di-paura-a-torre-pali-in-fiamme-un-chiosco-sulla-marina-messe-in-sicurezza-bombole-di-gas/",
+   "source": "Corriere Salentino",
+   "category": "Cronaca",
+   "zone": "Salento",
+   "published_at": "2026-12-24T20:04:16+00:00"
+  },
+  {
+   "id": "6011c9856294",
+   "title": "Cuba, Trump: \"Valuteremo se agire nelle prossime settimane\"",
+   "summary": "Secondo alcune fonti, ci sono circa un milione di membri paramilitari cubani pronti a organizzare un'insurrezione guerrigliera dopo un'invasione",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/24/192918607-b58df1cf-922d-4b4d-84db-08ebd483c1c1.jpg",
+   "url": "https://www.tgcom24.mediaset.it/mondo/cuba-trump-agire-settimane_120506973-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-24T20:00:56+00:00"
+  },
+  {
+   "id": "978ee0c08ea7",
+   "title": "Castello Svevo, ripartono le visite guidate: ecco il calendario 2027",
+   "summary": "Siglato l’accordo tra Comune e Marina Militare. Il servizio sarà curato dall’Associazione Le Colonne. Previsti anche quattro appuntamenti serali",
+   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/20280172827438/castello-svevo_3.jpg",
+   "url": "https://www.brindisireport.it/attualita/ripresa-visite-guidate-castello-svevo-brindisi.html",
+   "source": "BrindisiReport",
+   "category": "Altro",
+   "zone": "Salento",
+   "published_at": "2026-12-24T20:48:00+01:00"
+  },
+  {
+   "id": "85fad8e90ae3",
+   "title": "L'acqua e l'armonia della natura: l'incontro con l'ingegnere Christian Lange",
+   "summary": "Domenica 27 dicembre a Mesagne una conferenza pubblica dedicata al legame tra fluidodinamica, sezione aurea e fisica teorica",
+   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/47928365400032/locandina-l-acqua-e-l-armonia-della-natura.jpeg",
+   "url": "https://www.brindisireport.it/attualita/mesagne-acqua-armonia-natura-incontro-ingegnere-christian-lange.html",
+   "source": "BrindisiReport",
+   "category": "Altro",
+   "zone": "Brindisi",
+   "published_at": "2026-12-24T19:45:00+01:00"
+  },
+  {
+   "id": "6a14b21abea6",
+   "title": "Natale al freddo in una palazzina popolare di Ascoli Piceno: mai installati i termosifoni",
+   "summary": "Natale ancora una volta al freddo a Venarotta, in provincia di Ascoli Piceno, per le decine di famiglie che vivono in questa palazzina di Erap, l'Ente regionale marchigiano per l'edilizia popolare. L…",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/24/184438533-7fd26520-8093-4a43-82a8-fdd8721950c5.png",
+   "url": "https://www.tgcom24.mediaset.it/2026/video/venarotta-natale-al-freddo-palazzo-senza-termosifoni-disagi_120506527-02k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-24T18:43:00+00:00"
+  },
+  {
+   "id": "50283ef21e88",
+   "title": "Francia, getta dalla finestra le gemelline di 3 mesi della sua ex: linciato dalla folla e fermato",
+   "summary": "Le bimbe non erano dell'uomo che ha compiuto il folle gesto. Ancora da chiarire il movente",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/24/183417437-2740f32a-58a0-4c98-97e5-e5ce0325106d.jpg",
+   "url": "https://www.tgcom24.mediaset.it/mondo/francia-getta-finestra-gemelline-morta_120506523-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-24T18:40:19+00:00"
+  },
+  {
+   "id": "7e6aa12c9238",
+   "title": "Cuba, l'ombra degli Stati Uniti incombe sull'isola: invasione in vista?",
+   "summary": "Gli elicotteri Black Hawk si alzano in volo nella base americana di Fort Bunchanan, a Puerto Rico, conosciuta come la \"Sentinella dei Caraibi\". Da giorni, i militari statunitensi stanno conducendo es…",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/24/183904958-d9fbe34e-4ad8-424c-ae95-11e35566a40c.jpg",
+   "url": "https://www.tgcom24.mediaset.it/2026/video/cuba-l-ombra-degli-stati-uniti-incombe-sull-isola-invasione-in-vista-_120506538-02k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-24T18:40:00+00:00"
+  },
+  {
+   "id": "df6ffac6cf2e",
+   "title": "Mazzette per saltare la fila all’Anagrafe di Palermo, 15 indagati: “Soldi consegnati nei bagni, penalizzati anche anziani e disabili”",
+   "summary": "Mazzette per saltare la fila agli sportelli dell’Anagrafe di Palermo. Con i soldi che passavano di mano, spesso dopo l’orario di chiusura degli uffici, nei bagni della struttura o in un locale poco d…",
+   "image": null,
+   "url": "https://www.ilfattoquotidiano.it/2026/12/24/corruzione-anagrafe-palermo-indagati-notizie/8612849/",
+   "source": "Il Fatto Quotidiano",
+   "category": "Cronaca",
+   "zone": "Italia",
+   "published_at": "2026-12-24T18:37:12+00:00"
+  },
+  {
+   "id": "b509bdb8f47b",
+   "title": "Trapani, Natale senz'acqua per 3 mila persone",
+   "summary": "Nove mesi senz’acqua. In alcuni quartieri di Trapani, circa 150 famiglie si preparano a trascorrere il Natale senza acqua corrente in casa. Per lavarsi, cucinare e affrontare le necessità quotidiane…",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/24/183355769-077d8c49-cc03-457a-954b-de9625d70ee4.png",
+   "url": "https://www.tgcom24.mediaset.it/2026/video/trapani-natale-senz-acqua-per-3-mila-persone_120506525-02k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-24T18:32:00+00:00"
+  },
+  {
+   "id": "28fd4276610b",
+   "title": "Venezia, entra nella sala parto e picchia la moglie: arrestato 30enne",
+   "summary": "",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/24/182518648-82d85fb8-4294-478f-91c4-cef047c982fc.jpg",
+   "url": "https://www.tgcom24.mediaset.it/2026/video/venezia-picchia-moglie-sala-parto-arrestato-30enne-violenza_120506522-02k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-24T18:32:00+00:00"
+  },
+  {
+   "id": "c29aabb15970",
+   "title": "Le inondazioni dilagano in Paraguay: già colpite 45mila famiglie, 26 morti",
+   "summary": "L’emergenza maltempo continua ad aggravarsi in Paraguay, dove il livello del fiume omonimo, che attraversa il Paese da nord a sud, sta salendo rapidamente, avvicinandosi ai valori record registrati n…",
+   "image": null,
+   "url": "https://www.ilfattoquotidiano.it/2026/12/24/alluvione-paraguay-famiglie-catastrofe-video/8612850/",
+   "source": "Il Fatto Quotidiano",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-24T18:31:51+00:00"
+  },
+  {
+   "id": "acb07203c143",
+   "title": "Pug, l’architetto Miglietta promuove la scelta di Fuksas e scuote Lecce: “Ha smarrito la sua anima, serve un piano coraggioso”",
+   "summary": "“Lecce ha smarrito la sua anima e rischia di compromettere il proprio futuro se non riuscirà a recuperare una visione unitaria del suo sviluppo urbanistico. L’incarico affidato a Massimiliano Fuksas…",
+   "image": null,
+   "url": "https://www.corrieresalentino.it/2026/12/pug-larchitetto-miglietta-promuove-la-scelta-di-fuksas-e-scuote-lecce-ha-smarrito-la-sua-anima-serve-un-piano-coraggioso/",
+   "source": "Corriere Salentino",
+   "category": "Politica",
+   "zone": "Lecce",
+   "published_at": "2026-12-24T18:08:22+00:00"
+  },
+  {
+   "id": "060e06548096",
+   "title": "Lecce, idea Ramadani: avviati i contatti per il ritorno del centrocampista. L’albanese vuole tornare in giallorosso",
+   "summary": "Il Lecce guarda al mercato e pensa anche a un ritorno che potrebbe fare al caso della squadra giallorossa. Tra le idee della dirigenza salentina c’è infatti quella di riportare in Italia Ylber Ramada…",
+   "image": null,
+   "url": "https://www.corrieresalentino.it/2026/12/lecce-idea-ramadani-avviati-i-contatti-per-il-ritorno-del-centrocampista-lalbanese-vuole-tornare-in-giallorosso/",
+   "source": "Corriere Salentino",
+   "category": "Sport",
+   "zone": "Lecce",
+   "published_at": "2026-12-24T18:04:34+00:00"
+  },
+  {
+   "id": "271b350402de",
+   "title": "Madre di cinque figli sotto sfratto tenta il suicidio dal ponte di Empoli, salvata in extremis da due poliziotti",
+   "summary": "Una sentenza di sfratto e il peso di una disperazione diventata insostenibile a pochi giorni dal Natale. È in questo contesto che una donna di 37 anni, madre di cinque figli minorenni, ha tentato di…",
+   "image": null,
+   "url": "https://www.ilfattoquotidiano.it/2026/12/24/tentato-suicidio-empoli-madre-sfratto-notizie/8612843/",
+   "source": "Il Fatto Quotidiano",
+   "category": "Cronaca",
+   "zone": "Italia",
+   "published_at": "2026-12-24T18:04:07+00:00"
+  },
+  {
+   "id": "7d995a6a6e7b",
+   "title": "Pizzaballa a Betlemme: \"Nessun arma può spegnere la voglia di vivere di Gaza\"",
+   "summary": "Betlemme vive il suo giorno più importante, come ogni 24 dicembre, cominciando dal mattino presto, nell’attesa del Natale, con la tradizionale sfilata degli scout. Tra di loro anche quelli di Taybeh,…",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/24/175256805-49ff7f8b-7b23-4b83-bcba-e341ba1b75f9.jpg",
+   "url": "https://www.tgcom24.mediaset.it/2026/video/pizzaballa-a-betlemme-nessun-arma-puo-spegnere-la-voglia-di-vivere-di-gaza-_120506511-02k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-24T18:00:31+00:00"
+  },
+  {
+   "id": "3267bf0e0f61",
+   "title": "Guerra Ucraina, Putin: \"Violazioni minori\": ma la tregua regge",
+   "summary": "",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/24/174305950-074e19be-d6b7-415d-9a4d-aa8097c03585.jpg",
+   "url": "https://www.tgcom24.mediaset.it/2026/video/ucraina-russia-guerra-violazioni-tregua-putin_120506509-02k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-24T17:58:00+00:00"
+  },
+  {
+   "id": "0f819657f4e1",
+   "title": "Pizzaballa da Betlemme: \"Nessun'arma può spegnere il desiderio di vita a Gaza\"",
+   "summary": "Il cardinale ha ricordato le condizioni dei palestinesi: \"Non hanno casa, né acqua, né cibo, né scuola, né cure mediche\"",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/24/155157032-469a9241-916b-4225-a8ee-ee4500f04b8c.jpg",
+   "url": "https://www.tgcom24.mediaset.it/mondo/pizzaballa-betlemme-su-striscia-di-gaza_120504332-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-24T17:57:53+00:00"
+  },
+  {
+   "id": "468cc102af60",
+   "title": "Milano, i City Angels portano il Natale tra i senzatetto",
+   "summary": "",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/24/175216670-4757cbdf-1371-4f0a-90ce-57d9cfc45f4b.jpg",
+   "url": "https://www.tgcom24.mediaset.it/2026/video/milano-i-city-angels-portano-il-natale-tra-i-senzatetto_120506516-02k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-24T17:57:00+00:00"
+  },
+  {
+   "id": "17565576e92d",
+   "title": "La collina s’illumina per la XIIIesima edizione del presepe vivente di Kalòs a Caprarica",
+   "summary": "Un programma innovativo quest’anno con scenografie straordinarie, tantissimi figuranti e le spettacolari performance della Legio X Fretensis",
+   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/31535484352110/img-20261223-wa0038.jpg",
+   "url": "https://www.lecceprima.it/eventi/la-collina-s-illumina-per-la-xiiiesima-edizione-del-presepe-vivente-di-kalos-a-caprarica.html",
+   "source": "LeccePrima",
+   "category": "Eventi",
+   "zone": "Salento",
+   "published_at": "2026-12-24T18:56:51+01:00"
+  },
+  {
+   "id": "63b66154a7c4",
+   "title": "Femminicidio di Pescara, Fatiha ripeteva: \"Voglio stare lontana da lui\" | La madre avrebbe rivelato al marito dove si nascondeva la figlia",
+   "summary": "Mohamed El Haouzi, 49 anni, ha usato lo stesso coltello per uccidere entrambe",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/24/135444049-ca30cbb3-98d1-44f1-a9c7-cc6d55946345.jpg",
+   "url": "https://www.tgcom24.mediaset.it/cronaca/femminicidio-pescara-figlia-voleva-stare-lontana-padre_120502137-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-24T17:55:37+00:00"
+  },
+  {
+   "id": "dab80a8ddad4",
+   "title": "Consorzi di bonifica, Regione rivede i criteri per i contributi: ok allo schema dei Piani di Classifica",
+   "summary": "La Giunta fissa regole uniformi per gli enti di Centro Sud Puglia, Gargano e Capitanata. L’assessore Paolicelli: \"Alle risorse richieste devono corrispondere servizi concreti e verificabili\"",
+   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/42843639284442/sede-regione-puglia.jpeg",
+   "url": "https://www.brindisireport.it/attualita/puglia-consorzi-bonifica-regione-criteri-contributi-ok-schema-piani-classifica.html",
+   "source": "BrindisiReport",
+   "category": "Altro",
+   "zone": "Salento",
+   "published_at": "2026-12-24T18:55:00+01:00"
+  },
+  {
+   "id": "dcab920967a8",
+   "title": "Ucraina, l'Opera di Kiev torna a cantare inni di resilienza",
+   "summary": "",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/24/175227527-b1bae258-9140-4093-b798-9f62e1a0648e.jpg",
+   "url": "https://www.tgcom24.mediaset.it/2026/video/ucraina-l-opera-di-kiev-torna-a-cantare-inni-di-resilienza_120506518-02k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-24T17:55:00+00:00"
+  },
+  {
+   "id": "ca6737bd8fbf",
+   "title": "Borghetto di Vara, madre e figlia uccise: \"Vivevano prigioniere in quella casa\"",
+   "summary": "",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/24/175102219-f3d432f2-b63e-4392-9603-093a86bcdd03.jpg",
+   "url": "https://www.tgcom24.mediaset.it/2026/video/borghetto-di-vara-madre-e-figlia-uccise-vivevano-prigioniere-in-quella-casa-_120506514-02k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-24T17:53:00+00:00"
+  },
+  {
+   "id": "14dc1934e43b",
+   "title": "Buon Natale 2026 dal Fatto Quotidiano",
+   "summary": "Cari amici, questa è la diciottesima volta che ci auguriamo buon Natale e buon anno da soci e complici del Fatto Quotidiano. Quindi stiamo per diventare maggiorenni. Ma possiamo già festeggiare, perc…",
+   "image": null,
+   "url": "https://www.ilfattoquotidiano.it/2026/12/24/fatto-quotidiano-auguri-natale-2026-travaglio-gomez-padellaro-monteverdi/8612757/",
+   "source": "Il Fatto Quotidiano",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-24T17:49:26+00:00"
+  },
+  {
+   "id": "56f15e1c17bc",
+   "title": "Brasile, Natale rovente: nove città verso temperature record. A Rio attesi 40 gradi",
+   "summary": "Sarà un Natale all’insegna del caldo eccezionale in Brasile, dove nove città rischiano di registrare il 25 dicembre le temperature più alte mai rilevate in questa giornata. Tra queste figurano Rio de…",
+   "image": null,
+   "url": "https://www.ilfattoquotidiano.it/2026/12/24/ondata-calore-brasile-natale-record-notizie/8612838/",
+   "source": "Il Fatto Quotidiano",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-24T17:45:43+00:00"
+  },
+  {
+   "id": "a4e93198df5a",
+   "title": "Assalti in serie in una sola notte: giudizio immediato per una coppia di fidanzati dopo interrogatori",
+   "summary": "COLLEPASSO/RUFFANO/CASARANO (Lecce) – Giudizio immediato per una coppia responsabile di una serie di furti, tra tentati e consumati, nella notte tra il 23 e il 24 ottobre nei comuni di Collepasso, Ru…",
+   "image": null,
+   "url": "https://www.corrieresalentino.it/2026/12/assalti-in-serie-in-una-sola-notte-giudizio-immediato-per-una-coppia-di-fidanzati-dopo-interrogatori/",
+   "source": "Corriere Salentino",
+   "category": "Cronaca",
+   "zone": "Lecce",
+   "published_at": "2026-12-24T17:40:39+00:00"
+  },
+  {
+   "id": "683a60ad9c43",
+   "title": "La scuola diviene un villaggio di elfi: il Natale \"lento\" dei bambini dell’istituto “Italo Calvino”",
+   "summary": "Biscotti, pane appena sfornato, giocattoli e letterine nella scuola dell’Infanzia di Melissano. Un percorso educativo nato da un progetto per riscoprire la bellezza dell’attesa e del fare insieme",
+   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/40277018956642/photo-2026-12-23-10-10-25.jpg",
+   "url": "https://www.lecceprima.it/scuola/scuola-infanzia-natale-elfi-24-dicembre-2026.html",
+   "source": "LeccePrima",
+   "category": "Altro",
+   "zone": "Lecce",
+   "published_at": "2026-12-24T18:36:49+01:00"
+  },
+  {
+   "id": "24b5c8182f72",
+   "title": "Influencer si opera per avere più pettorali, ma si risveglia con un seno da donna",
+   "summary": "L'influencer brasiliano Reciel Xarson voleva sembrare più muscoloso, ma qualcosa è andato storto",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/24/171243302-185d1d4d-29c3-4afa-85fe-2a4c9b22e7c8.jpg",
+   "url": "https://www.tgcom24.mediaset.it/mondo/influencer-pettorali-operazione-seno-donna_120505328-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-24T17:32:42+00:00"
+  },
+  {
+   "id": "774803f24f63",
+   "title": "\"L'Italia ha il dovere di contribuire alla difesa di un'area nevralgica\"",
+   "summary": "Bosnia, ma anche Arabia Saudita. La visita della premier Giorgia Meloni al contingente italiano in Europa non è stata l'unico omaggio delle istituzioni alle forze armate del nostro Paese in questi gi…",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/24/172603657-f08abbba-a343-4bb4-ab92-92040d5f8fdc.png",
+   "url": "https://www.tgcom24.mediaset.it/2026/video/-l-italia-ha-il-dovere-di-contribuire-alla-difesa-di-un-area-nevralgica-da-cui-dipendono-i-destini-del-mondo-_120504886-02k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-24T17:24:00+00:00"
+  },
+  {
+   "id": "0b8456022a56",
+   "title": "Tra arte e musica dal vivo: tre appuntamenti per salutare il 2026 al Santa Spazio Culturale",
+   "summary": "BRINDISI - Nessuna pausa per la cultura e la musica dal vivo nel centro storico di Brindisi. Tra Sa…",
+   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/12894036919587/concerto-all-ex-convento-di-santa-chiara.jpeg",
+   "url": "https://www.brindisireport.it/eventi/cultura/brindisi-arte-musica-tre-appuntamenti-salutare-2026-santa-spazio-culturale.html",
+   "source": "BrindisiReport",
+   "category": "Cultura",
+   "zone": "Brindisi",
+   "published_at": "2026-12-24T18:16:00+01:00"
+  },
+  {
+   "id": "35f0b59de50a",
+   "title": "Dopo l’esperienza Rolli, nuove liste scalpitano: “Leverano al Centro” annuncia la candidatura",
+   "summary": "Il laboratorio civico guidato da Antonio Valentino ha già annunciato la volontà di prendere parte alle prossime amministrative. “Da tempo lavoriamo su questioni urbanistiche, programmazione, opere pu…",
+   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/48652235117058/g1-2-2-2-2.jpg",
+   "url": "https://www.lecceprima.it/politica/dopo-l-esperienza-rolli-nuove-liste-scalpitano-leverano-al-centro-annuncia-la-candidatura.html",
+   "source": "LeccePrima",
+   "category": "Politica",
+   "zone": "Lecce",
+   "published_at": "2026-12-24T18:15:11+01:00"
+  },
+  {
+   "id": "c09512da3bb0",
+   "title": "“Lecce: traffico, più strisce blu e bus vuoti”. Siculella alla giunta: “Andate a casa. Prendendo l’autobus”",
+   "summary": "LECCE – “Cambiano le amministrazioni, passano gli anni, ma a Lecce il caos resta lo stesso. E sotto Natale, quando alle ordinarie difficoltà della circolazione si aggiungono la corsa ai regali e il r…",
+   "image": null,
+   "url": "https://www.corrieresalentino.it/2026/12/lecce-traffico-piu-strisce-blu-e-bus-vuoti-siculella-alla-giunta-andate-a-casa-prendendo-lautobus/",
+   "source": "Corriere Salentino",
+   "category": "Politica",
+   "zone": "Lecce",
+   "published_at": "2026-12-24T17:02:43+00:00"
+  },
+  {
+   "id": "280e2c9cf136",
+   "title": "Infezioni respiratorie in aumento, 835mila casi in una settimana (+22%). Pregliasco: “Cocktail di virus”. Quando è atteso il picco",
+   "summary": "A pochi giorni dal Natale, l’influenza sorpassa il Covid e accelera la diffusione delle infezioni respiratorie in Italia. Tra il 14 e il 20 dicembre si sono registrati circa 835mila nuovi casi, oltre…",
+   "image": null,
+   "url": "https://www.ilfattoquotidiano.it/2026/12/24/infezioni-respiratorie-in-aumento-835mila-casi-in-una-settimana-22-pregliasco-cocktail-di-virus-quando-e-atteso-il-picco/8612795/",
+   "source": "Il Fatto Quotidiano",
+   "category": "Cronaca",
+   "zone": "Italia",
+   "published_at": "2026-12-24T17:02:12+00:00"
+  },
   {
    "id": "e66404058dcb",
    "title": "Sinner fa gli auguri ai tifosi e poi lancia un segnale: “Ci vediamo molto presto”",
@@ -11,6 +429,17 @@
    "category": "Altro",
    "zone": "Italia",
    "published_at": "2026-12-24T16:48:41+00:00"
+  },
+  {
+   "id": "99b7958fbe6b",
+   "title": "Incidente sulla provinciale alla vigilia di Natale: auto perde il controllo e si ribalta",
+   "summary": "Il sinistro si è verificato all'altezza di Masseria Castelluzzo. Conducente affidato al 118. Sul posto vigili del fuoco, carabinieri e polizia locale",
+   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/27846263608485/la-fiat-freemont-ribaltata-sulla-sp-26.jpeg",
+   "url": "https://www.brindisireport.it/cronaca/incidente-stradale/ceglie-francavilla-incidente-provinciale-vigilia-natale-auto-perde-controllo-ribalta.html",
+   "source": "BrindisiReport",
+   "category": "Altro",
+   "zone": "Salento",
+   "published_at": "2026-12-24T17:44:00+01:00"
   },
   {
    "id": "8d12d0304a27",
@@ -25,7 +454,7 @@
   },
   {
    "id": "299ff25e53d4",
-   "title": "La Polizia di Stato augura Buone Feste... con un protagonista speciale",
+   "title": "La polizia augura Buone Feste... con un protagonista speciale",
    "summary": "Anche quest'anno, in occasione del Natale, la Polizia di Stato ha realizzato uno spot per esprimere vicinanza ai cittadini e per raccontare l'impegno quotidiano ed ininterrotto al servizio della coll…",
    "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/24/163332781-c98d55c6-5015-4439-8f1c-e898bbf5a2e6.jpg",
    "url": "https://www.tgcom24.mediaset.it/2026/video/la-polizia-di-stato-augura-buone-feste-con-un-protagonista-speciale_120504884-02k.shtml",
@@ -35,15 +464,15 @@
    "published_at": "2026-12-24T16:38:00+00:00"
   },
   {
-   "id": "cbd6714898cb",
-   "title": "Russia-Ucraina, Putin: \"Salvo violazioni minori, la tregua è rispettata da entrambe le parti\"",
-   "summary": "Sul fronte diplomatico, il presidente russo ha messo in dubbio la \"legittimità\" di Zelensky di firmare l'accordo di pace",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/24/054848343-7bcc9ee7-223d-47a9-a366-df9a2db400b4.jpg",
-   "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-24-dicembre_120488495-202602k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-24T16:37:24+00:00"
+   "id": "2352c7f8e764",
+   "title": "Chiusura Toys Center e Prénatal, Pd: \"Le vertenze sono tutte uguali, tavolo in Comune\"",
+   "summary": "Il consigliere comunale Francesco Cannalire interviene sul caso dei 14 dipendenti a rischio proprio alla vigilia di Natale. Chiesto un confronto con sindacati e amministrazione per tutelare i posti d…",
+   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/35885202149558/francesco-cannalire-11.jpg",
+   "url": "https://www.brindisireport.it/politica/brindisi-chiusura-toys-center-prenatal-pd-vertenze-tutte-uguali-tavolo-comune.html",
+   "source": "BrindisiReport",
+   "category": "Politica",
+   "zone": "Salento",
+   "published_at": "2026-12-24T17:27:00+01:00"
   },
   {
    "id": "2907763860f8",
@@ -124,7 +553,7 @@
   },
   {
    "id": "6125f74aef13",
-   "title": "L’ordine dei giornaliste archivia le accuse contro Sigfrido Ranucci di scorrettezza contro le stagiste. “Nessuna prova su una delle tante menzogne”",
+   "title": "L’ordine dei giornalisti archivia le accuse contro Sigfrido Ranucci di scorrettezza contro le stagiste. “Nessuna prova su una delle tante menzogne”",
    "summary": "Dopo un’estate trascorsa sulla graticola una campagna stampa che lo aveva dipinto anche come un predatore sessuale e molestatore di colleghe, Sigfrido Ranucci si è preso una delle sue tante rivincite…",
    "image": null,
    "url": "https://www.ilfattoquotidiano.it/2026/12/24/ranucci-odg-archiviazione-accuse-notizie/8612732/",
@@ -156,17 +585,6 @@
    "published_at": "2026-12-24T16:57:00+01:00"
   },
   {
-   "id": "0f819657f4e1",
-   "title": "Pizzaballa da Betlemme: \"Nessun'arma può spegnere il desiderio di vita a Gaza\"",
-   "summary": "Il cardinale ha ricordato le condizioni dei palestinesi: \"Non hanno casa, né acqua, né cibo, né scuola, né cure mediche\"",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/24/155157032-469a9241-916b-4225-a8ee-ee4500f04b8c.jpg",
-   "url": "https://www.tgcom24.mediaset.it/mondo/pizzaballa-betlemme-su-striscia-di-gaza_120504332-202602k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-24T15:56:25+00:00"
-  },
-  {
    "id": "12d49bca126d",
    "title": "Gli auguri di Mattarella ai ragazzi di PizzAut: \"Lietissimo di essere uno di voi\"",
    "summary": "",
@@ -176,6 +594,17 @@
    "category": "Altro",
    "zone": "Italia",
    "published_at": "2026-12-24T15:55:58+00:00"
+  },
+  {
+   "id": "9e4d31261017",
+   "title": "Si intrufolano di notte nella scuola e dalla segreteria portano via oggetti d’ufficio",
+   "summary": "Galatone (Lecce) – Si sono intrufolati, di notte, nella scuola e dalla segreteria dell’istituto hanno portato via materiale di cancelleria e altri oggetti d’ufficio. Un magro bottino, insomma, per un…",
+   "image": null,
+   "url": "https://www.corrieresalentino.it/2026/12/si-intrufolano-di-notte-nella-scuola-e-dalla-segreteria-portano-via-oggetti-dufficio/",
+   "source": "Corriere Salentino",
+   "category": "Cronaca",
+   "zone": "Lecce",
+   "published_at": "2026-12-24T15:55:20+00:00"
   },
   {
    "id": "1844e0ca42dc",
@@ -255,6 +684,17 @@
    "published_at": "2026-12-24T15:39:08+00:00"
   },
   {
+   "id": "57472f0c1bbe",
+   "title": "Furto notturno alla scuola dell'infanzia: rubati cancelleria e altri oggetti",
+   "summary": "Nella notte tra lunedì e martedì, ignoti hanno forzato una finestra al piano terra del Secondo Polo scolastico di Galatone, rubando materiale di cancelleria e altri oggetti dalla segreteria. I carabi…",
+   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/31483695576951/cc-88.jpg",
+   "url": "https://www.lecceprima.it/cronaca/furto-scuola-galatone-24-dicembre-2026.html",
+   "source": "LeccePrima",
+   "category": "Cronaca",
+   "zone": "Lecce",
+   "published_at": "2026-12-24T16:36:56+01:00"
+  },
+  {
    "id": "d180accab151",
    "title": "Lo spettacolo della Superluna che spunta dai palazzi",
    "summary": "",
@@ -264,17 +704,6 @@
    "category": "Altro",
    "zone": "Italia",
    "published_at": "2026-12-24T15:30:00+00:00"
-  },
-  {
-   "id": "63b66154a7c4",
-   "title": "Femminicidio di Pescara, Fatiha ripeteva: \"Voglio stare lontana da lui\" | La madre avrebbe rivelato al marito dove si nascondeva la figlia",
-   "summary": "Mohamed El Haouzi, 49 anni, ha usato lo stesso coltello per uccidere entrambe",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/24/135444049-ca30cbb3-98d1-44f1-a9c7-cc6d55946345.jpg",
-   "url": "https://www.tgcom24.mediaset.it/cronaca/femminicidio-pescara-figlia-voleva-stare-lontana-padre_120502137-202602k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-24T15:23:28+00:00"
   },
   {
    "id": "a330f77b8a8c",
@@ -322,8 +751,8 @@
   },
   {
    "id": "df3f21a7b080",
-   "title": "Garlasco – Il Riesame conferma le perquisizioni agli ex avvocati di Sempio: respinto il ricorso di Lovati, Soldani e Grassi",
-   "summary": "Perquisizioni e sequestri legittimi. Il Tribunale del Riesame di Pavia ha respinto i ricorsi presentati dagli ex legali di Andrea Sempio, Massimo Lovati, Federico Soldani e Simone Grassi, contro gli…",
+   "title": "Garlasco, il Riesame: “31mila euro al carabiniere Sapone”. Per i giudici i tre ex legali di Sempio smentiti dalle indagini",
+   "summary": "La versione concorde fornita dai tre ex legali di Andrea Sempio sull’importo complessivamente ricevuto per l’attività difensiva non trova riscontro nelle risultanze investigative. E, secondo il Tribu…",
    "image": null,
    "url": "https://www.ilfattoquotidiano.it/2026/12/24/caso-garlasco-riesame-perquisizioni-avvocati-notizie/8612724/",
    "source": "Il Fatto Quotidiano",
@@ -341,6 +770,17 @@
    "category": "Sport",
    "zone": "Italia",
    "published_at": "2026-12-24T15:03:24+00:00"
+  },
+  {
+   "id": "daefa623d88a",
+   "title": "Il Natale della Chiesa di Lecce: liturgie in Cattedrale, visita a Borgo San Nicola e arte",
+   "summary": "Entra nel vivo a Lecce il Tempo di Natale con il calendario di celebrazioni, incontri e momenti simbolici che accompagnano la comunità diocesana dalla vigilia fino all’Epifania. Il programma, reso no…",
+   "image": null,
+   "url": "https://www.corrieresalentino.it/2026/12/il-natale-della-chiesa-di-lecce-liturgie-in-cattedrale-visita-a-borgo-san-nicola-e-arte/",
+   "source": "Corriere Salentino",
+   "category": "Altro",
+   "zone": "Lecce",
+   "published_at": "2026-12-24T15:02:49+00:00"
   },
   {
    "id": "ccd60df0c007",
@@ -992,6 +1432,17 @@
    "published_at": "2026-12-24T12:09:15+01:00"
   },
   {
+   "id": "c73929399753",
+   "title": "Basket in carrozzina: Don Orione vince su Lupiae Team Salento",
+   "summary": "",
+   "image": "https://wp.trnews.it/wp-content/uploads/2026/12/0f87c8ad-86af-49fe-852f-815fbc7a5cc6-1024x768.jpg",
+   "url": "https://trnews.it/2026/12/24/basket-in-carrozzina-don-orione-vince-su-lupiae-team-salento",
+   "source": "TeleRama News",
+   "category": "Sport",
+   "zone": "Lecce",
+   "published_at": "2026-12-24T10:58:40+00:00"
+  },
+  {
    "id": "da1abb261061",
    "title": "Casa-vacanze affittata a prostitute? L’assoluzione per giudice ed ex poliziotta è diventata irrevocabile",
    "summary": "La Corte d’Appello di Lecce aveva riformato, nel luglio scorso, la sentenza di primo grado, con la quale i due erano stati condannati a 2 anni di reclusione. La sentenza è diventata definitiva.",
@@ -1067,17 +1518,6 @@
    "category": "Altro",
    "zone": "Lecce",
    "published_at": "2026-12-24T11:44:01+01:00"
-  },
-  {
-   "id": "a4e93198df5a",
-   "title": "Assalti in serie in una sola notte: giudizio immediato per una coppia di fidanzati dopo interrogatori",
-   "summary": "COLLEPASSO/RUFFANO/CASARANO (Lecce) – Giudizio immediato per una coppia responsabile di una serie di furti, tra tentati e consumati, nella notte tra il 23 e il 24 ottobre nei comuni di Collepasso, Ru…",
-   "image": null,
-   "url": "https://www.corrieresalentino.it/2026/12/assalti-in-serie-in-una-sola-notte-giudizio-immediato-per-una-coppia-di-fidanzati-dopo-interrogatori/",
-   "source": "Corriere Salentino",
-   "category": "Cronaca",
-   "zone": "Lecce",
-   "published_at": "2026-12-24T10:40:39+00:00"
   },
   {
    "id": "05f888aecca0",
@@ -1177,17 +1617,6 @@
    "category": "Altro",
    "zone": "Italia",
    "published_at": "2026-12-24T11:05:41+01:00"
-  },
-  {
-   "id": "c73929399753",
-   "title": "Basket in carrozzina: Don Orione vince su Lupiae Team Salento",
-   "summary": "",
-   "image": "https://wp.trnews.it/wp-content/uploads/2026/12/0f87c8ad-86af-49fe-852f-815fbc7a5cc6-1024x768.jpg",
-   "url": "https://trnews.it/2026/12/24/basket-in-carrozzina-don-orione-vince-su-lupiae-team-salento",
-   "source": "TeleRama News",
-   "category": "Sport",
-   "zone": "Lecce",
-   "published_at": "2026-12-24T09:58:40+00:00"
   },
   {
    "id": "31186182a643",
@@ -1784,39 +2213,6 @@
    "published_at": "2026-12-24T07:30:00+00:00"
   },
   {
-   "id": "d7cf36033c40",
-   "title": "Messico, autobus precipita tra le montagne del Chiapas: almeno 13 morti",
-   "summary": "Secondo i media locali, l'incidente, avvenuto in una strada in una zona rurale molto scoscesa, sarebbe stato causato da un problema ai freni",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/24/070812946-d991a0cf-d567-4810-be40-9aa1556fd195.png",
-   "url": "https://www.tgcom24.mediaset.it/mondo/messico-autobus-precipita-chiapas_120488966-202602k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-24T07:27:30+00:00"
-  },
-  {
-   "id": "ba494e0b9d2d",
-   "title": "Autobus precipita tra le montagne del Chiapas in Messico: almeno 11 morti",
-   "summary": "In Messico almeno undici persone sono morte e altre otto sono rimaste ferite in un incidente che ha coinvolto un autobus nel Chiapas, nel sud del Paese. I feriti sono stati ricoverati in gravi condiz…",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/24/072452435-4da9defe-6b8d-4bfb-8592-df8b2b7f9746.jpg",
-   "url": "https://www.tgcom24.mediaset.it/2026/video/autobus-precipita-tra-le-montagne-del-chiapas-in-messico-almeno-11-morti_120488969-02k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-24T07:24:00+00:00"
-  },
-  {
-   "id": "412adb1bb04a",
-   "title": "Austria, sveglia troppo rumorosa: multa da 150 euro a un autista",
-   "summary": "A Saalfelden, vicino a Salisburgo, un 37enne è stato sanzionato dopo la lamentela di un vicino. Lui si difende: \"Mi serve per andare al lavoro\"",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/23/153643803-230bcfc6-a8a4-4b7b-bcd1-1fa255e539f3.jpg",
-   "url": "https://www.tgcom24.mediaset.it/mondo/sveglia-rumorosa-multa-ad-autista-austria_120478908-202602k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-24T07:23:08+00:00"
-  },
-  {
    "id": "e7ded0faedfe",
    "title": "Basket, Serie B: la Virtus Rosssotono Mesagne si impone anche a Nardò",
    "summary": "ragazzi di coach Davide Olive espugnano il difficile campo della Pallacanestro A9 Nardò con il punteggio di 66 - 71",
@@ -1826,17 +2222,6 @@
    "category": "Altro",
    "zone": "Brindisi",
    "published_at": "2026-12-24T08:23:05+01:00"
-  },
-  {
-   "id": "daefa623d88a",
-   "title": "Il Natale della Chiesa di Lecce: liturgie in Cattedrale, visita a Borgo San Nicola e arte",
-   "summary": "Entra nel vivo a Lecce il Tempo di Natale con il calendario di celebrazioni, incontri e momenti simbolici che accompagnano la comunità diocesana dalla vigilia fino all’Epifania. Il programma, reso no…",
-   "image": null,
-   "url": "https://www.corrieresalentino.it/2026/12/il-natale-della-chiesa-di-lecce-liturgie-in-cattedrale-visita-a-borgo-san-nicola-e-arte/",
-   "source": "Corriere Salentino",
-   "category": "Altro",
-   "zone": "Lecce",
-   "published_at": "2026-12-24T07:22:49+00:00"
   },
   {
    "id": "15bbd8a3a17e",
@@ -1850,94 +2235,6 @@
    "published_at": "2026-12-24T07:21:03+00:00"
   },
   {
-   "id": "0e0e79d2a06e",
-   "title": "\"Cos'è la 'ndrangheta? Rispetto\", l'ex boss Piromalli rispondeva così a Tgcom24",
-   "summary": "\"Cos'è la 'ndrangheta per lei? Rispetto\". Così Pino Piromalli, l'ex boss dell'omonima cosca morto nel carcere di Opera a 81 anni, rispondeva ai microfoni di Tgcom24 e Klaus Davi. \"Se lei entra nel su…",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/24/071657996-54cfe45a-cae0-4237-a0a6-5a0b76b57c5c.png",
-   "url": "https://www.tgcom24.mediaset.it/2026/video/-cos-e-la--ndrangheta-rispetto-l-ex-boss-piromalli-rispondeva-cosi-a-tgcom24_120488971-02k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-24T07:16:00+00:00"
-  },
-  {
-   "id": "cc9e829050b5",
-   "title": "Il portiere va in tilt, si gira e tira una “fucilata” nella sua porta | Domeniche Bestiali",
-   "summary": "Sì, lo sappiamo, siete lì tra una zeppolina e un bicchiere di vino frizzante, o più verosimilmente visto che questa è Domeniche Bestiali con una manciata di zeppoline e un fiasco di vino frizzante, m…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/24/domeniche-bestiali-autogol-portiere-francia/8612083/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Sport",
-   "zone": "Italia",
-   "published_at": "2026-12-24T07:14:57+00:00"
-  },
-  {
-   "id": "01d4d0ff2504",
-   "title": "Niente mecenati e un basket sostenibile, così Trento è l’unica società di Serie A con il bilancio in attivo: “Abbiamo deciso di puntare sul modello americano”",
-   "summary": "C’è un’aquila che vola leggera sopra i tetti di Trento, terza città d’Italia per qualità della vita nella classifica de Il Sole 24 ore – era prima nel 2025, ora è preceduta da Lecco e Bolzano -, seco…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/24/aquila-trento-basket-bilancio-attivo-intervista-andrea-nardelli/8610992/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-24T07:10:01+00:00"
-  },
-  {
-   "id": "bbae579b2ce1",
-   "title": "La Nato rafforza il controllo dell’Artico: operativo in Norvegia il radar TPY-4, progetto da 1,5 miliardi di euro",
-   "summary": "Si chiama TPY-4 ed è stato costruito per essere il “grande occhio” della Norvegia, e della Nato, sul lato nord dell’Europa. Il nuovo radar serve a potenziare la sorveglianza aerea dell’Artico, area c…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/24/radar-tpy4-nato-norvegia-artico-notizie/8611608/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-24T07:09:44+00:00"
-  },
-  {
-   "id": "98a4e7650051",
-   "title": "La Germania rimanda i migranti, l’Italia li abbandona. Il racconto dei media tedeschi sul caso di Hussein: “Giorni senza letti né docce”",
-   "summary": "Dopo quattro anni, l’Italia sembra tornare ad accogliere richiedenti asilo provenienti dalla Germania: i cosiddetti “casi Dublino“. Tuttavia, l’odissea attraverso il Paese del trentenne siriano Husse…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/24/casi-dublino-migranti-germania-italia-notizie/8611713/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Politica",
-   "zone": "Italia",
-   "published_at": "2026-12-24T07:09:36+00:00"
-  },
-  {
-   "id": "16645f94452e",
-   "title": "Gesù accanto alla lanterna araba: il presepe premiato dalla Regione Lazio scatena la polemica in Fratelli d’Italia",
-   "summary": "A mandare in tilt il centrodestra ci pensa il presepe interreligioso dell’istituto comprensivo Via Fabiola di Roma. L’idea di mettere un Gesù Bambino accanto alla tradizionale lanterna araba, simbolo…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/24/presepe-interreligioso-lazio-kelany-fratelli-italia-notizie/8612048/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Politica",
-   "zone": "Italia",
-   "published_at": "2026-12-24T07:09:15+00:00"
-  },
-  {
-   "id": "c6752dc6d47d",
-   "title": "“Troppi stranieri in classe? Anche Gesù resta fuori”: il presepe del parrocco del Pisano contro Valditara",
-   "summary": "“Abbiamo scelto di fare un presepe alternativo perché oggi anche Gesù Bambino, in quanto straniero, rischierebbe di essere un fuori quota, senza cittadinanza e senza la possibilità di andare a scuola…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/24/troppi-stranieri-in-classe-anche-gesu-resta-fuori-il-presepe-del-parrocco-del-pisano-contro-valditara/8611873/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-24T07:09:07+00:00"
-  },
-  {
-   "id": "610cafd22637",
-   "title": "Treni, il nuovo orario europeo: Milano torna a collegarsi con l’Olanda, la Liguria resta senza diretti per Francia, Austria e Germania",
-   "summary": "Il 15 dicembre è arrivato alla stazione di Eindhoven, nei Paesi Bassi, il primo treno notturno diretto partito il pomeriggio prima da Milano. Con il nuovo orario ferroviario europeo, entrato in vigor…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/24/treni-il-nuovo-orario-europeo-milano-torna-a-collegarsi-con-lolanda-la-liguria-resta-senza-diretti-per-francia-austria-e-germania/8612058/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Cronaca",
-   "zone": "Italia",
-   "published_at": "2026-12-24T07:08:59+00:00"
-  },
-  {
    "id": "99b66d860fe9",
    "title": "Il Taranto insegue la Coppa per dare un senso alla stagione",
    "summary": "",
@@ -1949,28 +2246,6 @@
    "published_at": "2026-12-24T07:08:44+00:00"
   },
   {
-   "id": "9ed4c547e3bb",
-   "title": "Malattia a Natale, Santo Stefano e Capodanno: cosa c’è da sapere su obblighi di comunicazione, tempi di preavviso e visite fiscali",
-   "summary": "Ammalarsi durante le festività di fine anno impone il rispetto rigoroso degli obblighi di comunicazione e reperibilità. Natale, Santo Stefano e Capodanno non interrompono la malattia, ma richiedono a…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/24/malattia-natale-capodanno-visite-fiscali-notizie/8602374/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-24T07:08:36+00:00"
-  },
-  {
-   "id": "cae0928ddad7",
-   "title": "Manovra, spese militari finanziate a debito mentre la politica industriale scompare. L’analisi di Alessandro Volpi",
-   "summary": "Pubblichiamo l’analisi di Alessandro Volpi, docente di Storia contemporanea all’Università di Pisa e autore del recente volume La finanza è colpevole (Einaudi, 2026) La politica industriale sembra or…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/24/manovra-2027-spese-militari-politica-industriale-notizie/8611941/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Politica",
-   "zone": "Italia",
-   "published_at": "2026-12-24T07:08:26+00:00"
-  },
-  {
    "id": "4eeb8fb660cd",
    "title": "Classé premiato da L’Espresso con i Tre Cappelli e la Miglior Carta dei Vini 2027. «I leccesi non spendono in vino». Sbagliato. Simone De Mitri e la rivoluzione del fine wine nel Salento",
    "summary": "Tre Cappelli e Miglior Carta dei Vini d’Italia 2027. Che cosa significa per voi questo riconoscimento? È il riconoscimento di un lavoro di anni, e soprattutto dice una cosa: anche a Lecce si può cost…",
@@ -1980,28 +2255,6 @@
    "category": "Altro",
    "zone": "Lecce",
    "published_at": "2026-12-24T07:08:19+00:00"
-  },
-  {
-   "id": "73a5daf6a76b",
-   "title": "“La disabilità non va in vacanza. Non possiamo permetterci di riposare”: il Natale dei caregiver tra centri chiusi e servizi sospesi",
-   "summary": "Il Natale è tradizionalmente considerato un periodo di gioia, serenità e vicinanza familiare. Ma ci sono anche diverse migliaia di persone per le quali questo periodo non è necessariamente sinonimo d…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/24/la-disabilita-non-va-in-vacanza-non-possiamo-permetterci-di-riposare-il-natale-dei-caregiver-tra-centri-chiusi-e-servizi-sospesi/8610867/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-24T07:07:08+00:00"
-  },
-  {
-   "id": "ff6611ea3594",
-   "title": "Ozempic e Wegovy, attenzione agli eccessi a tavola: dal rischio di nausea e vomito alla tentazione di saltare un’iniezione per godersi le feste, l’endocrinologa spiega cosa non fare",
-   "summary": "Dopo settimane o mesi di assunzione di farmaci dimagranti, come Ozempic e Wegovy – della classe di medicinali GLP-1 – ecco che arriva l’ennesima grande sfida della tavola dei prossimi giorni: pranzi…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/24/ozempic-e-wegovy-attenzione-agli-eccessi-a-tavola-dal-rischio-di-nausea-e-vomito-alla-tentazione-di-saltare-uniniezione-per-godersi-le-feste-lendocrinologa-spiega-cosa-non-fare/8595531/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Salute",
-   "zone": "Italia",
-   "published_at": "2026-12-24T07:05:51+00:00"
   },
   {
    "id": "e9bf16202c4c",
@@ -2059,17 +2312,6 @@
    "published_at": "2026-12-24T06:20:18+00:00"
   },
   {
-   "id": "2bc5130c837c",
-   "title": "EssilorLuxottica acquisisce il gruppo canadese New Look Vision",
-   "summary": "L'operazione dovrebbe concludersi nella seconda metà del 2027 ed è subordinata alle consuete condizioni di mercato",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/24/061419008-6d81c13a-fccd-48ed-8a6e-3c4de4d18d76.jpg",
-   "url": "https://www.tgcom24.mediaset.it/economia/essilorluxottica-acquisisce-new-look-vision-group_120488741-202602k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-24T06:18:44+00:00"
-  },
-  {
    "id": "a5240b854d57",
    "title": "Serie C, Potenza a metà strada verso la Serie B",
    "summary": "",
@@ -2079,28 +2321,6 @@
    "category": "Sport",
    "zone": "Salento",
    "published_at": "2026-12-24T06:07:48+00:00"
-  },
-  {
-   "id": "4d86f063cf0c",
-   "title": "Usa, crolla magazzino in costruzione: tre morti e tre feriti",
-   "summary": "Le cause del crollo non sono ancora state rese note, le tre vittime sono morte sul colpo",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/24/052821317-57339df6-556f-4b6f-9cd5-78527bc1f366.png",
-   "url": "https://www.tgcom24.mediaset.it/mondo/texas-laredo-crolla-magazzino_120488487-202602k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-24T06:04:41+00:00"
-  },
-  {
-   "id": "72743f1cb387",
-   "title": "Tre persone muoiono a seguito del crollo di un magazzino in costruzione in Texas",
-   "summary": "Tragedia in Texas dove un magazzino in costruzione è crollato provocando la morte di tre persone e il ferimento di altre tre. Il crollo è avvenuto mercoledì, nei pressi di Laredo, al confine meridion…",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/24/060302787-a297faf6-081f-43a8-9bc3-0ccb456280db.jpg",
-   "url": "https://www.tgcom24.mediaset.it/2026/video/tre-persone-muoiono-a-seguito-del-crollo-di-un-magazzino-in-costruzione-in-texas_120488491-02k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-24T06:03:00+00:00"
   },
   {
    "id": "b6d258ebc9d5",
@@ -2114,39 +2334,6 @@
    "published_at": "2026-12-24T07:00:00+01:00"
   },
   {
-   "id": "8f5c52b49906",
-   "title": "Dazi, Usa e Cina prorogano la tregua commerciale fino al 10 luglio 2027",
-   "summary": "Il Segretario al Tesoro statunitense Scott Bessent ha annunciato l'estensione dell'Accordo di Busan, spostando la scadenza di sei mesi: \"Evitiamo problemi all'economia\"",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/23/221945517-6b53ae23-5d93-49bf-92e3-06161828da0a.jpg",
-   "url": "https://www.tgcom24.mediaset.it/mondo/dazi-usa-cina-tregua-commerciale_120487341-202602k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-24T05:00:00+00:00"
-  },
-  {
-   "id": "f87678e20afa",
-   "title": "Cosa celebriamo davvero a Natale",
-   "summary": "L’estrema destra francese usa la festa per alimentare polemiche e discriminazioni Leggi",
-   "image": "https://media.internazionale.it/images/2026/12/23/367041-hd.jpg",
-   "url": "https://www.internazionale.it/notizie/chouf/2026/12/24/natale-discriminazioni-islam",
-   "source": "Internazionale",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-24T05:56:02+01:00"
-  },
-  {
-   "id": "cc26b7a84b1d",
-   "title": "I giorni di Natale in un carcere italiano",
-   "summary": "Gli istituti penitenziari sono in condizioni disastrose. Durante le feste il tempo si ferma e la solitudine aumenta, per questo alcune persone detenute alla Dogaia di Prato hanno cominciato a raccont…",
-   "image": "https://media.internazionale.it/images/2026/12/22/366994-hd.jpg",
-   "url": "https://www.internazionale.it/reportage/annalisa-camilli/2026/12/24/carcere-prato-proteste-diario",
-   "source": "Internazionale",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-24T05:44:01+01:00"
-  },
-  {
    "id": "0bf5d0c8815f",
    "title": "La ricetta del giorno: Pandoro",
    "summary": "ingredienti : 610 g di farina 250 g di burro 175 g di zucchero 30 g di lievito di birra 8 uova 1 limone 1 dl di panna fresca un pizzico di vanillina 50 g di zucchero a velo Setacciate 75 g di farina…",
@@ -2156,17 +2343,6 @@
    "category": "Altro",
    "zone": "Salento",
    "published_at": "2026-12-24T04:41:41+00:00"
-  },
-  {
-   "id": "88f0d6ddf835",
-   "title": "Dalle cabriolet all’Iron dome. Così Israele entra in una fabbrica Volkswagen",
-   "summary": "A Osnabrück stanno assemblando le ultime cabriolet . Poi nello stabilimento Volkswagen, in Bassa Sassonia, inizieranno a produrre i lanciatori dell' Iron dome , lo scudo antimissile israeliano. Con l…",
-   "image": "https://altreconomia.it/app/uploads/2026/12/DB2022IM00018_large-scaled.jpg",
-   "url": "https://altreconomia.it/dalle-cabriolet-alliron-dome-cosi-israele-entra-in-una-fabbrica-volkswagen/",
-   "source": "Altreconomia",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-24T00:00:56+00:00"
   },
   {
    "id": "a46859da34a6",
@@ -4224,219 +4400,43 @@
    "category": "Altro",
    "zone": "Brindisi",
    "published_at": "2026-12-22T16:08:00+01:00"
-  },
-  {
-   "id": "1b0b209527b7",
-   "title": "Cambio al vertice della componente aeronavale delle Fiamme Gialle di Otranto: Dell’Anna subentra a Nicolardi",
-   "summary": "Cambio al vertice della componente aeronavale delle Fiamme Gialle idruntine. Il Capitano Lorenzo Dell’Anna ha assunto il Comando della Sezione Operativa Navale di Otranto, subentrando al Capitano Art…",
-   "image": null,
-   "url": "https://www.corrieresalentino.it/2026/12/cambio-al-vertice-della-componente-aeronavale-delle-fiamme-gialle-di-otranto-dellanna-subentra-a-nicolardi/",
-   "source": "Corriere Salentino",
-   "category": "Cronaca",
-   "zone": "Lecce",
-   "published_at": "2026-12-22T15:01:54+00:00"
-  },
-  {
-   "id": "1e5072d02ccf",
-   "title": "Il Salento conquista il cuore di Lucerna: la Pizzica brilla al Mercatino di Natale Internazionale “Venite”",
-   "summary": "La Pizzica salentina a Lucerna illumina il mercatino di Natale internazionale \"Venite\": l'esibizione di «I Pizzicati di Lucerna» e Biancarosa Urso in Kapellplatz.",
-   "image": "https://www.leccenews24.it/wp-content/uploads/2026/12/1001039897-576x1024.jpg",
-   "url": "https://www.leccenews24.it/attualita/pizzica-salentina-lucerna-mercatino-natale-venite.htm",
-   "source": "LecceNews24",
-   "category": "Altro",
-   "zone": "Salento",
-   "published_at": "2026-12-22T15:01:50+00:00"
-  },
-  {
-   "id": "56e3eafd47d3",
-   "title": "Trovato in possesso di cocaina e crack, la Polizia di Stato arresta un 28enne",
-   "summary": "Taurisano (Lecce) – Sorpreso nella flagranza del reato di spaccio di sostanze stupefacenti, ieri la Polizia di Stato ha proceduto all’arresto di un uomo di 28 anni, pregiudicato. Un quarto d’ora circ…",
-   "image": null,
-   "url": "https://www.corrieresalentino.it/2026/12/trovato-in-possesso-di-cocaina-e-crack-la-polizia-di-stato-arresta-un-28enne/",
-   "source": "Corriere Salentino",
-   "category": "Cronaca",
-   "zone": "Lecce",
-   "published_at": "2026-12-22T15:01:43+00:00"
-  },
-  {
-   "id": "22dbe9ed3d75",
-   "title": "Maltrattamenti sui bambini, condannata una maestra",
-   "summary": "",
-   "image": "https://wp.trnews.it/wp-content/uploads/2026/12/maxresdefault-20-1024x576.jpg",
-   "url": "https://trnews.it/2026/12/22/maltrattamenti-sui-bambini-condannata-una-maestra",
-   "source": "TeleRama News",
-   "category": "Altro",
-   "zone": "Brindisi",
-   "published_at": "2026-12-22T14:59:06+00:00"
-  },
-  {
-   "id": "bda807b2989b",
-   "title": "Acque reflue affinate in agricoltura, Minerva: “In bilancio 450 mila euro nel triennio per aiutare le microimprese contro la siccità”",
-   "summary": "Sostenere chi lavora la terra e dare una risposta concreta alla siccità attraverso il risparmio e il riutilizzo idrico. È questo l’obiettivo del provvedimento in legge di bilancio che istituisce un p…",
-   "image": null,
-   "url": "https://www.corrieresalentino.it/2026/12/acque-reflue-affinate-in-agricoltura-minerva-in-bilancio-450-mila-euro-nel-triennio-per-aiutare-le-microimprese-contro-la-siccita/",
-   "source": "Corriere Salentino",
-   "category": "Politica",
-   "zone": "Salento",
-   "published_at": "2026-12-22T14:57:41+00:00"
-  },
-  {
-   "id": "14e89175ca78",
-   "title": "Scovato laboratorio per lo stoccaggio della droga: in due finiscono ai domiciliari",
-   "summary": "I carabinieri sono intervenuti nel pomeriggio di ieri ad Alliste e hanno sequestrato circa 210 grammi di sostanza stupefacente, materiale per il confezionamento e circa ottocento euro in contanti",
-   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/18191270279301/foto1-1-1.jpg",
-   "url": "https://www.lecceprima.it/cronaca/arresto-sequestro-droga-alliste-22-dicembre-2026.html",
-   "source": "LeccePrima",
-   "category": "Cronaca",
-   "zone": "Lecce",
-   "published_at": "2026-12-22T15:54:07+01:00"
-  },
-  {
-   "id": "4d9ac587b9d5",
-   "title": "Incrocio pericoloso a Oria, chiesti interventi urgenti",
-   "summary": "",
-   "image": "https://wp.trnews.it/wp-content/uploads/2026/12/maxresdefault-19-1024x576.jpg",
-   "url": "https://trnews.it/2026/12/22/incrocio-pericoloso-a-oria-chiesti-interventi-urgenti",
-   "source": "TeleRama News",
-   "category": "Altro",
-   "zone": "Brindisi",
-   "published_at": "2026-12-22T14:54:02+00:00"
-  },
-  {
-   "id": "83eff085311c",
-   "title": "Aggredivano i coetanei tra calci, pugni e insulti: cinque denunce",
-   "summary": "Aggressioni improvvise a gruppi di giovani. La Polizia ha notificato a cinque giovani, tra i 19 e i 23 anni, l'avviso di conclusione delle indagini preliminari per presunte lesioni personali...",
-   "image": "https://slyvi-tstorage.fra1.digitaloceanspaces.com/l100750213320_tml668590913281_269342758101_1796551646955732.jpg",
-   "url": "https://www.leccesette.it/news/467135794694/nard-aggredivano-gruppi-di-giovani-cinque-denunce",
-   "source": "LecceSette",
-   "category": "Cronaca",
-   "zone": "Salento",
-   "published_at": "2026-12-22T15:49:00+01:00"
-  },
-  {
-   "id": "d779f12d08e2",
-   "title": "Aggredivano all’improvviso gruppi di coetanei, cinque giovani denunciati per lesioni aggravate",
-   "summary": "Nardò (Lecce) – Avrebbero aggredito all’improvviso gruppi di giovani e per questo sono finiti nei guai. La Polizia di Stato ha notificato l’avviso di conclusione delle indagini preliminari a cinque g…",
-   "image": null,
-   "url": "https://www.corrieresalentino.it/2026/12/aggredivano-allimprovviso-gruppi-di-coetanei-cinque-giovani-denunciati-per-lesioni-aggravate/",
-   "source": "Corriere Salentino",
-   "category": "Cronaca",
-   "zone": "Lecce",
-   "published_at": "2026-12-22T14:46:46+00:00"
-  },
-  {
-   "id": "e869cd7431f9",
-   "title": "Donazioni di sangue e torneo benefico di burraco: una giornata nel segno della solidarietà",
-   "summary": "Una doppia iniziativa promossa da Avis Carovigno per l’ultima domenica del 2026. Al mattino la raccolta sangue al Palazzetto Tensostatico, nel pomeriggio il torneo di carte all’Arena3040 a sostegno d…",
-   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/3334952776077/palazzetto-dello-sport-di-carovigno.jpeg",
-   "url": "https://www.brindisireport.it/attualita/carovigno-donazioni-sangue-torneo-benefico-burraco-27-dicembre-2026.html",
-   "source": "BrindisiReport",
-   "category": "Altro",
-   "zone": "Brindisi",
-   "published_at": "2026-12-22T15:45:00+01:00"
-  },
-  {
-   "id": "b241d0f8920f",
-   "title": "ITS Puglia Next: gran finale tra orientamento e musica",
-   "summary": "",
-   "image": "https://wp.trnews.it/wp-content/uploads/2026/12/ITS-NEXT.jpg",
-   "url": "https://trnews.it/2026/12/22/its-puglia-next-gran-finale-tra-orientamento-e-musica",
-   "source": "TeleRama News",
-   "category": "Altro",
-   "zone": "Lecce",
-   "published_at": "2026-12-22T14:32:54+00:00"
-  },
-  {
-   "id": "3eee3ea51d62",
-   "title": "Cuore pulsante della sicurezza urbana, ecco la nuova sala operativa della Polizia locale",
-   "summary": "",
-   "image": "https://wp.trnews.it/wp-content/uploads/2026/12/sala-operativa-1024x566.jpeg",
-   "url": "https://trnews.it/2026/12/22/cuore-pulsante-della-sicurezza-urbana-ecco-la-nuova-sala-operativa-della-polizia-locale",
-   "source": "TeleRama News",
-   "category": "Altro",
-   "zone": "Lecce",
-   "published_at": "2026-12-22T14:26:05+00:00"
-  },
-  {
-   "id": "968bd82093fb",
-   "title": "Laurea negata a Bebe Vio, gli studenti: “Il nostro voto non è stato decisivo. Contestiamo il racconto della disabilità, non l’atleta”",
-   "summary": "“Anche con il voto della rappresentanza studentesca, la proposta non avrebbe raggiunto i due terzi dei voti necessari”. Nel pieno della polemica sul mancato conferimento della laurea honoris causa a…",
-   "image": null,
-   "url": "https://www.corrieresalentino.it/2026/12/laurea-negata-a-bebe-vio-gli-studenti-il-nostro-voto-non-e-stato-decisivo-contestiamo-il-racconto-della-disabilita-non-latleta/",
-   "source": "Corriere Salentino",
-   "category": "Politica",
-   "zone": "Salento",
-   "published_at": "2026-12-22T14:24:50+00:00"
-  },
-  {
-   "id": "bc7199eb719e",
-   "title": "Piano sosta: discussione davanti al Tar, domani la sentenza",
-   "summary": "",
-   "image": "https://wp.trnews.it/wp-content/uploads/2026/04/tar-lecce1.jpg",
-   "url": "https://trnews.it/2026/12/22/piano-sosta-discussione-davanti-al-tar-domani-la-sentenza",
-   "source": "TeleRama News",
-   "category": "Altro",
-   "zone": "Lecce",
-   "published_at": "2026-12-22T14:22:08+00:00"
-  },
-  {
-   "id": "f93d63cb5613",
-   "title": "Leuca accoglie il nuovo anno nel suo luogo simbolo, tra musica e spiritualità",
-   "summary": "Il 2 gennaio la Basilica di Santa Maria de Finibus Terrae ospita “Happy Melodies”, con Giorgia…",
-   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/54678226310620/leuca-accoglie-il-nuovo-anno-nel-suo-luogo-simbolo-tra-musica-e-spiritualita.jpg",
-   "url": "https://www.lecceprima.it/eventi/concerti/leuca-accoglie-il-nuovo-anno-nel-suo-luogo-simbolo-tra-musica-e-spiritualita-giorgia-brandi-trio-15825278.html",
-   "source": "LeccePrima",
-   "category": "Altro",
-   "zone": "Lecce",
-   "published_at": "2026-12-22T15:14:00+01:00"
-  },
-  {
-   "id": "bcf4cf726f42",
-   "title": "Fondi speculativi senza intermediari autorizzati: stop alle esecuzioni",
-   "summary": "Il tribunale di Brindisi accoglie l’opposizione di un consumatore, sulla base di una rigorosa applicazione delle norme sulla gestione dei crediti deteriorati",
-   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/16621087745300/tribunale-di-brindisi-5.jpg",
-   "url": "https://www.brindisireport.it/cronaca/fondi-speculativi-esecuzioni-sentenza-tribunale-brindisi.html",
-   "source": "BrindisiReport",
-   "category": "Cronaca",
-   "zone": "Brindisi",
-   "published_at": "2026-12-22T15:11:00+01:00"
   }
  ],
  "sources_status": [
   {
    "source": "Corriere Salentino",
    "ok": true,
-   "last_ok": "2026-12-24T16:53:28.133844+00:00",
+   "last_ok": "2026-12-24T21:42:32.328695+00:00",
    "error": null
   },
   {
    "source": "TeleRama News",
    "ok": true,
-   "last_ok": "2026-12-24T16:53:28.133844+00:00",
+   "last_ok": "2026-12-24T21:42:32.328695+00:00",
    "error": null
   },
   {
    "source": "LecceNews24",
    "ok": true,
-   "last_ok": "2026-12-24T16:53:28.133844+00:00",
+   "last_ok": "2026-12-24T21:42:32.328695+00:00",
    "error": null
   },
   {
    "source": "LeccePrima",
    "ok": true,
-   "last_ok": "2026-12-24T16:53:28.133844+00:00",
+   "last_ok": "2026-12-24T21:42:32.328695+00:00",
    "error": null
   },
   {
    "source": "LecceSette",
    "ok": true,
-   "last_ok": "2026-12-24T16:53:28.133844+00:00",
+   "last_ok": "2026-12-24T21:42:32.328695+00:00",
    "error": null
   },
   {
    "source": "BrindisiReport",
    "ok": true,
-   "last_ok": "2026-12-24T16:53:28.133844+00:00",
+   "last_ok": "2026-12-24T21:42:32.328695+00:00",
    "error": null
   },
   {
@@ -4448,43 +4448,43 @@
   {
    "source": "Valigia Blu",
    "ok": true,
-   "last_ok": "2026-12-24T16:53:28.133844+00:00",
+   "last_ok": "2026-12-24T21:42:32.328695+00:00",
    "error": null
   },
   {
    "source": "IrpiMedia",
    "ok": true,
-   "last_ok": "2026-12-24T16:53:28.133844+00:00",
+   "last_ok": "2026-12-24T21:42:32.328695+00:00",
    "error": null
   },
   {
    "source": "Altreconomia",
    "ok": true,
-   "last_ok": "2026-12-24T16:53:28.133844+00:00",
+   "last_ok": "2026-12-24T21:42:32.328695+00:00",
    "error": null
   },
   {
    "source": "Openpolis",
    "ok": true,
-   "last_ok": "2026-12-24T16:53:28.133844+00:00",
+   "last_ok": "2026-12-24T21:42:32.328695+00:00",
    "error": null
   },
   {
    "source": "Internazionale",
    "ok": true,
-   "last_ok": "2026-12-24T16:53:28.133844+00:00",
+   "last_ok": "2026-12-24T21:42:32.328695+00:00",
    "error": null
   },
   {
    "source": "TGCOM24",
    "ok": true,
-   "last_ok": "2026-12-24T16:53:28.133844+00:00",
+   "last_ok": "2026-12-24T21:42:32.328695+00:00",
    "error": null
   },
   {
    "source": "Il Fatto Quotidiano",
    "ok": true,
-   "last_ok": "2026-12-24T16:53:28.133844+00:00",
+   "last_ok": "2026-12-24T21:42:32.328695+00:00",
    "error": null
   }
  ]
