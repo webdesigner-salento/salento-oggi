@@ -1,6 +1,17 @@
 {
- "updated_at": "2026-12-24T21:42:32.328695+00:00",
+ "updated_at": "2026-12-25T01:57:02.485463+00:00",
  "items": [
+  {
+   "id": "6799da5351c7",
+   "title": "Papa Leone XIV: \"In ogni persona, di qualunque provenienza, un dono da accogliere\"",
+   "summary": "Il Pontefice, nella Basilica di San Pietro, celebra la messa della notte di Natale. Poco prima si è recato a sorpresa sul sagrato della basilica per salutare i fedeli",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/24/215523769-534ca292-d9c5-4762-8a38-4b901482ba2c.jpg",
+   "url": "https://www.tgcom24.mediaset.it/cronaca/papa-leone-xiv-omelia-messa-natale-san-pietro-roma_120508321-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-24T22:03:22+00:00"
+  },
   {
    "id": "99b700e17111",
    "title": "Papa Leone saluta i fedeli sul sagrato di San Pietro: \"Benvenuti!\"",
@@ -88,6 +99,17 @@
    "category": "Altro",
    "zone": "Salento",
    "published_at": "2026-12-24T20:48:00+01:00"
+  },
+  {
+   "id": "3cbc104e48af",
+   "title": "Vasto incendio la sera della Vigilia: devastato uno stabilimento sul litorale ionico",
+   "summary": "Un rogo è divampato intorno presso il Lido Tropical di Torre Pali, nella marina di Salve. Sul posto sono intervenute le squadre dei vigili del fuoco dei distaccamenti di Tricase e Gallipoli per domar…",
+   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/43515760435200/whatsapp-image-2026-12-24-at-20-52-32.jpeg",
+   "url": "https://www.lecceprima.it/cronaca/incendio-lido-torre-pali-24-dicembre-2026.html",
+   "source": "LeccePrima",
+   "category": "Cronaca",
+   "zone": "Lecce",
+   "published_at": "2026-12-24T20:19:01+01:00"
   },
   {
    "id": "85fad8e90ae3",
@@ -432,7 +454,7 @@
   },
   {
    "id": "99b7958fbe6b",
-   "title": "Incidente sulla provinciale alla vigilia di Natale: auto perde il controllo e si ribalta",
+   "title": "Incidente stradale alla vigilia di Natale: auto si ribalta sulla provinciale",
    "summary": "Il sinistro si è verificato all'altezza di Masseria Castelluzzo. Conducente affidato al 118. Sul posto vigili del fuoco, carabinieri e polizia locale",
    "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/27846263608485/la-fiat-freemont-ribaltata-sulla-sp-26.jpeg",
    "url": "https://www.brindisireport.it/cronaca/incidente-stradale/ceglie-francavilla-incidente-provinciale-vigilia-natale-auto-perde-controllo-ribalta.html",
@@ -2189,17 +2211,6 @@
    "category": "Altro",
    "zone": "Italia",
    "published_at": "2026-12-24T07:37:26+00:00"
-  },
-  {
-   "id": "79e5127d4be2",
-   "title": "L’America dell’auto rallenta, primo calo delle vendite dal 2022. E Toyota insidia General Motors",
-   "summary": "Duecentocinquantamila auto in meno rispetto al 2025 non sono molte per un mercato delle dimensioni di quello americano. Ma il calo delle vendite atteso per il 2026, il primo in quattro anni, merita q…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/24/lamerica-dellauto-rallenta-primo-calo-delle-vendite-dal-2022-e-toyota-insidia-general-motors/8612088/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-24T07:30:08+00:00"
   },
   {
    "id": "7214e2d14487",
@@ -4389,54 +4400,43 @@
    "category": "Cronaca",
    "zone": "Lecce",
    "published_at": "2026-12-22T15:10:40+00:00"
-  },
-  {
-   "id": "ddfb2cd4f155",
-   "title": "A Fasano torna Mimmo Capozzi Show: \"Quasi replica\"",
-   "summary": "FASANO - Dopo il successo datato 2014, torna a teatro “Mimmo Capozzi Show”, con una nuova serie…",
-   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/21573465380723/mimmo-capozzi-show.jpg",
-   "url": "https://www.brindisireport.it/eventi/teatro/fasano-mimmo-capozzi-show-quasi-replica-28-29-dicembre-2026.html",
-   "source": "BrindisiReport",
-   "category": "Altro",
-   "zone": "Brindisi",
-   "published_at": "2026-12-22T16:08:00+01:00"
   }
  ],
  "sources_status": [
   {
    "source": "Corriere Salentino",
    "ok": true,
-   "last_ok": "2026-12-24T21:42:32.328695+00:00",
+   "last_ok": "2026-12-25T01:57:02.485463+00:00",
    "error": null
   },
   {
    "source": "TeleRama News",
    "ok": true,
-   "last_ok": "2026-12-24T21:42:32.328695+00:00",
+   "last_ok": "2026-12-25T01:57:02.485463+00:00",
    "error": null
   },
   {
    "source": "LecceNews24",
    "ok": true,
-   "last_ok": "2026-12-24T21:42:32.328695+00:00",
+   "last_ok": "2026-12-25T01:57:02.485463+00:00",
    "error": null
   },
   {
    "source": "LeccePrima",
    "ok": true,
-   "last_ok": "2026-12-24T21:42:32.328695+00:00",
+   "last_ok": "2026-12-25T01:57:02.485463+00:00",
    "error": null
   },
   {
    "source": "LecceSette",
    "ok": true,
-   "last_ok": "2026-12-24T21:42:32.328695+00:00",
+   "last_ok": "2026-12-25T01:57:02.485463+00:00",
    "error": null
   },
   {
    "source": "BrindisiReport",
    "ok": true,
-   "last_ok": "2026-12-24T21:42:32.328695+00:00",
+   "last_ok": "2026-12-25T01:57:02.485463+00:00",
    "error": null
   },
   {
@@ -4448,43 +4448,43 @@
   {
    "source": "Valigia Blu",
    "ok": true,
-   "last_ok": "2026-12-24T21:42:32.328695+00:00",
+   "last_ok": "2026-12-25T01:57:02.485463+00:00",
    "error": null
   },
   {
    "source": "IrpiMedia",
    "ok": true,
-   "last_ok": "2026-12-24T21:42:32.328695+00:00",
+   "last_ok": "2026-12-25T01:57:02.485463+00:00",
    "error": null
   },
   {
    "source": "Altreconomia",
    "ok": true,
-   "last_ok": "2026-12-24T21:42:32.328695+00:00",
+   "last_ok": "2026-12-25T01:57:02.485463+00:00",
    "error": null
   },
   {
    "source": "Openpolis",
    "ok": true,
-   "last_ok": "2026-12-24T21:42:32.328695+00:00",
+   "last_ok": "2026-12-25T01:57:02.485463+00:00",
    "error": null
   },
   {
    "source": "Internazionale",
    "ok": true,
-   "last_ok": "2026-12-24T21:42:32.328695+00:00",
+   "last_ok": "2026-12-25T01:57:02.485463+00:00",
    "error": null
   },
   {
    "source": "TGCOM24",
    "ok": true,
-   "last_ok": "2026-12-24T21:42:32.328695+00:00",
+   "last_ok": "2026-12-25T01:57:02.485463+00:00",
    "error": null
   },
   {
    "source": "Il Fatto Quotidiano",
    "ok": true,
-   "last_ok": "2026-12-24T21:42:32.328695+00:00",
+   "last_ok": "2026-12-25T01:57:02.485463+00:00",
    "error": null
   }
  ]
