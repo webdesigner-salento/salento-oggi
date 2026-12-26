@@ -1,6 +1,50 @@
 {
- "updated_at": "2026-12-25T20:57:36.787773+00:00",
+ "updated_at": "2026-12-26T00:48:16.166128+00:00",
  "items": [
+  {
+   "id": "4567be3c952c",
+   "title": "Svizzera, cede il ghiaccio del lago di St. Mortiz: feriti alcuni italiani",
+   "summary": "Tutte le persone coinvolte sono state portate a riva e assistite sul posto dai soccorritori",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/25/223950758-cbdf11d7-387d-4c3c-b63e-c194926cbc10.jpg",
+   "url": "https://www.tgcom24.mediaset.it/mondo/svizzera-cede-ghiaccio-sankt-moritz-feriti-italiani_120534520-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-25T22:45:07+00:00"
+  },
+  {
+   "id": "ea67b6896f14",
+   "title": "Finlandia: \"Aereo militare russo sospettato di aver violato spazio aereo\" | Allarme missilistico ed esplosioni a Kiev poco dopo la fine della tregua",
+   "summary": "Dalla Russia: \"Sventato attentato con autobomba contro un nostro alto ufficiale\". Poi l'accusa all'Ucraina: \"oltre 3mila violazioni\" nelle ultime ore",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/25/124108528-3d38b211-7a3d-4acc-adeb-2c797b8bd744.jpg",
+   "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-25-dicembre_120509456-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-25T22:33:33+00:00"
+  },
+  {
+   "id": "efe962aab177",
+   "title": "Natale di sangue sulle strade: tre morti nel Centro-Nord, grave un bambino di 4 anni nell'Astigiano",
+   "summary": "Un 73enne è deceduto dopo essere stato investito da un'auto nel Torinese, un 67enne vittima di un incidente nel Fiorentino. Una persona è morta e altre tre sono rimaste ferite in uno scontro frontale…",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/25/211003844-4d4bfe15-7a21-4868-8f88-5ac5a375eea8.jpg",
+   "url": "https://www.tgcom24.mediaset.it/cronaca/natale-incidenti-stradali-morti-feriti_120530002-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-25T22:19:53+00:00"
+  },
+  {
+   "id": "e4a3626c0b78",
+   "title": "Medio Oriente, Eisenkot vede Netanyahu: colloquio sulla visita del premier negli Usa",
+   "summary": "Media: \"Coloni israeliani hanno bruciato auto e imbrattato muri con scritte razziste in Cisgiordania\"",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/25/131602733-a428bc61-ad21-4087-8e1f-bf933071292d.jpg",
+   "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-25-dicembre_120518899-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-25T21:33:36+00:00"
+  },
   {
    "id": "2228f6474824",
    "title": "Niente Lecce per Leonardo Bonucci: l’ex difensore rifiuta la proposta di Sticchi Damiani",
@@ -66,17 +110,6 @@
    "category": "Altro",
    "zone": "Lecce",
    "published_at": "2026-12-25T19:30:21+00:00"
-  },
-  {
-   "id": "ea67b6896f14",
-   "title": "Nato: \"Il drone russo abbattuto dalla Finlandia ennesimo pericoloso incidente\" | Kiev e Mosca confermano il rispetto della tregua natalizia",
-   "summary": "Dalla Russia: \"Sventato attentato con autobomba contro un nostro alto ufficiale\". Poi l'accusa all'Ucraina: \"oltre 3mila violazioni\" nelle ultime ore",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/25/124108528-3d38b211-7a3d-4acc-adeb-2c797b8bd744.jpg",
-   "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-25-dicembre_120509456-202602k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-25T19:15:09+00:00"
   },
   {
    "id": "5e2a7a26ae30",
@@ -231,17 +264,6 @@
    "category": "Altro",
    "zone": "Italia",
    "published_at": "2026-12-25T18:23:00+00:00"
-  },
-  {
-   "id": "e4a3626c0b78",
-   "title": "Medio Oriente, Eisenkot vede Netanyahu: colloquio sulla visita del premier negli Usa",
-   "summary": "Media: \"Coloni israeliani hanno bruciato auto e imbrattato muri con scritte razziste in Cisgiordania\"",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/25/131602733-a428bc61-ad21-4087-8e1f-bf933071292d.jpg",
-   "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-25-dicembre_120518899-202602k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-25T18:21:18+00:00"
   },
   {
    "id": "c520bef288b8",
@@ -1672,28 +1694,6 @@
    "category": "Politica",
    "zone": "Salento",
    "published_at": "2026-12-25T08:20:00+01:00"
-  },
-  {
-   "id": "c02544d25ae1",
-   "title": "“Tagliatelle condite con un sugo senza carne, seguite da seppie allo zimino e panettone senza burro”: ecco cosa mangia a Natale di Valter Longo, il prof della longevità",
-   "summary": "Che cosa porta in tavola a Natale uno dei più noti studiosi della longevità? Il professor Valter Longo non rinuncia alla tradizione, ma la rilegge alla luce dei principi alimentari che da anni sono a…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/25/tagliatelle-condite-con-un-sugo-senza-carne-seguite-da-seppie-allo-zimino-e-panettone-senza-burro-ecco-cosa-mangia-a-natale-di-valter-longo-il-prof-della-longevita/8603665/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Salute",
-   "zone": "Italia",
-   "published_at": "2026-12-25T07:13:28+00:00"
-  },
-  {
-   "id": "34802b6acb35",
-   "title": "Ti ricordi… Igor Simutenkov, il “piccolo zar” russo che cambiò le regole del calcio con una sentenza",
-   "summary": "È la giornata dell’esordio di un giovane Rino e non ancora Ringhio in Serie A, ma quello che 10 anni dopo sarebbe diventato l’uomo del momento come calciatore e 30 come allenatore all’epoca era un an…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/25/igor-simutenkov-ti-ricordi-zar-russo-sentenza-calcio-europeo-chi-era-carriera/8612796/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Sport",
-   "zone": "Italia",
-   "published_at": "2026-12-25T07:13:13+00:00"
   },
   {
    "id": "77e5e0662d5a",
@@ -4406,37 +4406,37 @@
   {
    "source": "Corriere Salentino",
    "ok": true,
-   "last_ok": "2026-12-25T20:57:36.787773+00:00",
+   "last_ok": "2026-12-26T00:48:16.166128+00:00",
    "error": null
   },
   {
    "source": "TeleRama News",
    "ok": true,
-   "last_ok": "2026-12-25T20:57:36.787773+00:00",
+   "last_ok": "2026-12-26T00:48:16.166128+00:00",
    "error": null
   },
   {
    "source": "LecceNews24",
    "ok": true,
-   "last_ok": "2026-12-25T20:57:36.787773+00:00",
+   "last_ok": "2026-12-26T00:48:16.166128+00:00",
    "error": null
   },
   {
    "source": "LeccePrima",
    "ok": true,
-   "last_ok": "2026-12-25T20:57:36.787773+00:00",
+   "last_ok": "2026-12-26T00:48:16.166128+00:00",
    "error": null
   },
   {
    "source": "LecceSette",
    "ok": true,
-   "last_ok": "2026-12-25T20:57:36.787773+00:00",
+   "last_ok": "2026-12-26T00:48:16.166128+00:00",
    "error": null
   },
   {
    "source": "BrindisiReport",
    "ok": true,
-   "last_ok": "2026-12-25T20:57:36.787773+00:00",
+   "last_ok": "2026-12-26T00:48:16.166128+00:00",
    "error": null
   },
   {
@@ -4448,43 +4448,43 @@
   {
    "source": "Valigia Blu",
    "ok": true,
-   "last_ok": "2026-12-25T20:57:36.787773+00:00",
+   "last_ok": "2026-12-26T00:48:16.166128+00:00",
    "error": null
   },
   {
    "source": "IrpiMedia",
    "ok": true,
-   "last_ok": "2026-12-25T20:57:36.787773+00:00",
+   "last_ok": "2026-12-26T00:48:16.166128+00:00",
    "error": null
   },
   {
    "source": "Altreconomia",
    "ok": true,
-   "last_ok": "2026-12-25T20:57:36.787773+00:00",
+   "last_ok": "2026-12-26T00:48:16.166128+00:00",
    "error": null
   },
   {
    "source": "Openpolis",
    "ok": true,
-   "last_ok": "2026-12-25T20:57:36.787773+00:00",
+   "last_ok": "2026-12-26T00:48:16.166128+00:00",
    "error": null
   },
   {
    "source": "Internazionale",
    "ok": true,
-   "last_ok": "2026-12-25T20:57:36.787773+00:00",
+   "last_ok": "2026-12-26T00:48:16.166128+00:00",
    "error": null
   },
   {
    "source": "TGCOM24",
    "ok": true,
-   "last_ok": "2026-12-25T20:57:36.787773+00:00",
+   "last_ok": "2026-12-26T00:48:16.166128+00:00",
    "error": null
   },
   {
    "source": "Il Fatto Quotidiano",
    "ok": true,
-   "last_ok": "2026-12-25T20:57:36.787773+00:00",
+   "last_ok": "2026-12-26T00:48:16.166128+00:00",
    "error": null
   }
  ]
