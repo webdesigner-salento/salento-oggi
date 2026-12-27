@@ -1,6 +1,39 @@
 {
- "updated_at": "2026-12-26T22:15:09.756727+00:00",
+ "updated_at": "2026-12-27T01:43:40.523398+00:00",
  "items": [
+  {
+   "id": "f3a889682776",
+   "title": "Brasile, incendio in una casa di riposo: 14 morti e 8 feriti",
+   "summary": "Le fiamme divampate la notte di Natale: in salvo altri sette anziani",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/26/213554688-586ea670-b271-4155-bff9-458494c17628.jpg",
+   "url": "https://www.tgcom24.mediaset.it/mondo/brasile-incendio-casa-di-riposo-morti_120563249-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-26T22:53:39+00:00"
+  },
+  {
+   "id": "a3207e0595e0",
+   "title": "Usa, tragedia familiare in Florida: donna e tre bambini uccisi a coltellate",
+   "summary": "L'aggressossore, un uomo di 38 anni, avrebbe anche tentato di togliersi la vita prima di chiamare i soccorsi: è ricoverato in ospedale",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/26/225316569-76c55633-c857-4b2d-99bd-ef1986c9789c.jpg",
+   "url": "https://www.tgcom24.mediaset.it/mondo/usa-tragedia-florida-donna-bambini-uccisi_120564581-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-26T22:53:27+00:00"
+  },
+  {
+   "id": "97c3af9fb356",
+   "title": "L'aeroporto di Beirut bloccato dagli Hezbollah: voli sospesi | Israele, proteste contro il nuovo governo: arresti e feriti",
+   "summary": "Se gli obiettivi non venissero raggiunti, le Forze di difesa israeliane sono pronte a riprendere le operazioni di combattimento nella Striscia di Gaza",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/26/210319658-10dc6b72-1299-4115-8bac-49e6ca288369.jpg",
+   "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-26-dicembre_120545725-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-26T22:25:11+00:00"
+  },
   {
    "id": "1dc9e6a4543d",
    "title": "Venezia, incidente nautico in laguna: muore un 30enne",
@@ -10,18 +43,7 @@
    "source": "TGCOM24",
    "category": "Altro",
    "zone": "Italia",
-   "published_at": "2026-12-26T22:05:44+00:00"
-  },
-  {
-   "id": "97c3af9fb356",
-   "title": "L'aeroporto di Beirut bloccato dagli Hezbollah: voli sospesi | Israele fissa al 15 aprile la scadenza per il disarmo di Hamas",
-   "summary": "Se gli obiettivi non venissero raggiunti, le Forze di difesa israeliane sono pronte a riprendere le operazioni di combattimento nella Striscia di Gaza",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/26/210319658-10dc6b72-1299-4115-8bac-49e6ca288369.jpg",
-   "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-26-dicembre_120545725-202602k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-26T21:03:40+00:00"
+   "published_at": "2026-12-26T22:20:11+00:00"
   },
   {
    "id": "be0322ee0d00",
@@ -1289,6 +1311,17 @@
    "published_at": "2026-12-26T11:34:14+00:00"
   },
   {
+   "id": "27b66b58058d",
+   "title": "Dai primi calci a Melendugno alla panchina del Lecce: il sindaco Cisternino fa festa per Antonio Calabro",
+   "summary": "I primi calci al pallone sul campo sportivo di Melendugno, sotto la guida del compianto mister Enzo Marra, e oggi la panchina del Lecce. La nomina di Antonio Calabro ad allenatore della squadra giall…",
+   "image": null,
+   "url": "https://www.corrieresalentino.it/2026/12/dai-primi-calci-a-melendugno-alla-panchina-del-lecce-il-sindaco-cisternino-fa-festa-per-antonio-calabro/",
+   "source": "Corriere Salentino",
+   "category": "Altro",
+   "zone": "Lecce",
+   "published_at": "2026-12-26T11:33:28+00:00"
+  },
+  {
    "id": "32b6561f3dc8",
    "title": "Papa Leone all'Angelus: \"Quante volte si chiede pace ma si vuole guerra\"",
    "summary": "\"Le parole di Gesù ci pongono davanti a un contrasto molto forte con la serenità del Natale. Egli dice infatti ai suoi discepoli: Il fratello farà morire il fratello e il padre il figlio. Ancora oggi…",
@@ -1993,17 +2026,6 @@
    "published_at": "2026-12-26T06:40:08+00:00"
   },
   {
-   "id": "ce605c4af861",
-   "title": "Cuba: quanta corrente serve per lavare a mano una maglietta?",
-   "summary": "di Fabio Mora “Per favore, oggi non lavate niente, stiamo finendo l’acqua. Starò sveglio per vedere se entra e attivare la pompa, ma… Puoi tradurre in francese?”, mi chiede Luisy, il nostro padrone d…",
-   "image": "https://st.ilfattoquotidiano.it/wp-content/uploads/2026/12/23/4-photo-4-630x420.jpg",
-   "url": "https://www.ilfattoquotidiano.it/2026/12/26/cuba-crisi-energetica-blackout-apagones-commento/8611837/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-26T06:25:56+00:00"
-  },
-  {
    "id": "222a71ccf3d4",
    "title": "Maltempo, allerta gialla in Puglia per Santo Stefano: le chiusure a Lecce",
    "summary": "Il Centro Funzionale Decentrato della Regione Puglia ha emesso un Bollettino di Criticità Regionale. A partire dalle ore 20 di ieri, 25 dicembre, è in atto un'allerta gialla per vento valida per le...",
@@ -2013,17 +2035,6 @@
    "category": "Altro",
    "zone": "Lecce",
    "published_at": "2026-12-26T07:00:00+01:00"
-  },
-  {
-   "id": "b9c197f065ea",
-   "title": "Trent'anni dopo il sasso dal cavalcavia che uccise Maria Letizia Berdini, la sorella: \"Non perdonerò mai\"",
-   "summary": "La trentunenne di Civitanova Marche viaggiava in direzione Parigi assieme al neomarito quando all'altezza di Tortona fu colpita da un gruppo di giovani che volevano \"scacciare la noia\"",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/25/105941490-dc689291-0012-4cbf-b79e-ae8cb64a68b3.jpg",
-   "url": "https://www.tgcom24.mediaset.it/cronaca/tortona-sassi-cavalcavia-morte-omicidio-maria-letizia-berdini-30-anni_120515945-202602k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-26T06:00:00+00:00"
   },
   {
    "id": "355965fb9b8c",
@@ -4092,54 +4103,43 @@
    "category": "Altro",
    "zone": "Salento",
    "published_at": "2026-12-24T04:41:41+00:00"
-  },
-  {
-   "id": "a46859da34a6",
-   "title": "Abusi su bimba di 10 anni sul divano mentre vedono la tv: condanna a 9 anni per compagno della nonna",
-   "summary": "SALENTO – Avrebbe abusato della nipotina acquisita, all’epoca dei fatti di soli 10 anni, quando la bambina veniva in Salento per trascorrere le vacanze estive. Il presunto molestatore è il compagno d…",
-   "image": null,
-   "url": "https://www.corrieresalentino.it/2026/12/abusi-su-bimba-di-10-anni-sul-divano-mentre-vedono-la-tv-condanna-a-9-anni-per-compagno-della-nonna/",
-   "source": "Corriere Salentino",
-   "category": "Cronaca",
-   "zone": "Salento",
-   "published_at": "2026-12-23T22:59:13+00:00"
   }
  ],
  "sources_status": [
   {
    "source": "Corriere Salentino",
    "ok": true,
-   "last_ok": "2026-12-26T22:15:09.756727+00:00",
+   "last_ok": "2026-12-27T01:43:40.523398+00:00",
    "error": null
   },
   {
    "source": "TeleRama News",
    "ok": true,
-   "last_ok": "2026-12-26T22:15:09.756727+00:00",
+   "last_ok": "2026-12-27T01:43:40.523398+00:00",
    "error": null
   },
   {
    "source": "LecceNews24",
    "ok": true,
-   "last_ok": "2026-12-26T22:15:09.756727+00:00",
+   "last_ok": "2026-12-27T01:43:40.523398+00:00",
    "error": null
   },
   {
    "source": "LeccePrima",
    "ok": true,
-   "last_ok": "2026-12-26T22:15:09.756727+00:00",
+   "last_ok": "2026-12-27T01:43:40.523398+00:00",
    "error": null
   },
   {
    "source": "LecceSette",
    "ok": true,
-   "last_ok": "2026-12-26T22:15:09.756727+00:00",
+   "last_ok": "2026-12-27T01:43:40.523398+00:00",
    "error": null
   },
   {
    "source": "BrindisiReport",
    "ok": true,
-   "last_ok": "2026-12-26T22:15:09.756727+00:00",
+   "last_ok": "2026-12-27T01:43:40.523398+00:00",
    "error": null
   },
   {
@@ -4151,43 +4151,43 @@
   {
    "source": "Valigia Blu",
    "ok": true,
-   "last_ok": "2026-12-26T22:15:09.756727+00:00",
+   "last_ok": "2026-12-27T01:43:40.523398+00:00",
    "error": null
   },
   {
    "source": "IrpiMedia",
    "ok": true,
-   "last_ok": "2026-12-26T22:15:09.756727+00:00",
+   "last_ok": "2026-12-27T01:43:40.523398+00:00",
    "error": null
   },
   {
    "source": "Altreconomia",
    "ok": true,
-   "last_ok": "2026-12-26T22:15:09.756727+00:00",
+   "last_ok": "2026-12-27T01:43:40.523398+00:00",
    "error": null
   },
   {
    "source": "Openpolis",
    "ok": true,
-   "last_ok": "2026-12-26T22:15:09.756727+00:00",
+   "last_ok": "2026-12-27T01:43:40.523398+00:00",
    "error": null
   },
   {
    "source": "Internazionale",
    "ok": true,
-   "last_ok": "2026-12-26T22:15:09.756727+00:00",
+   "last_ok": "2026-12-27T01:43:40.523398+00:00",
    "error": null
   },
   {
    "source": "TGCOM24",
    "ok": true,
-   "last_ok": "2026-12-26T22:15:09.756727+00:00",
+   "last_ok": "2026-12-27T01:43:40.523398+00:00",
    "error": null
   },
   {
    "source": "Il Fatto Quotidiano",
    "ok": true,
-   "last_ok": "2026-12-26T22:15:09.756727+00:00",
+   "last_ok": "2026-12-27T01:43:40.523398+00:00",
    "error": null
   }
  ]
