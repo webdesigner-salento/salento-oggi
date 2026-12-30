@@ -1,16 +1,225 @@
 {
- "updated_at": "2026-12-29T19:16:51.257880+00:00",
+ "updated_at": "2026-12-30T00:51:51.299332+00:00",
  "items": [
   {
+   "id": "38f199fd87c9",
+   "title": "Olio e denominazioni protette. Un marchio da solo non garantisce la tutela della qualità",
+   "summary": "Cercando olio extravergine di oliva tra gli scaffali del supermercato o sui banchi di un mercato ci si imbatte con una certa frequenza in denominazioni protette dai prezzi più vari, chiedendosi spess…",
+   "image": "https://altreconomia.it/app/uploads/2026/12/4-1-scaled.jpg",
+   "url": "https://altreconomia.it/olio-e-denominazioni-protette-un-marchio-da-solo-non-garantisce-la-tutela-della-qualita/",
+   "source": "Altreconomia",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-29T23:10:57+00:00"
+  },
+  {
+   "id": "dd52adc73691",
+   "title": "Nel campo profughi di Shatila, in Libano, dove lo sport è uno strumento di emancipazione",
+   "summary": "“Con lo sport le ragazze del campo di Shatila possono rompere i confini che vivono dentro casa. È il nostro modo per dar loro nuove opportunità”. Majidi Majzoub, 54 anni, allenatore del campo profugh…",
+   "image": "https://altreconomia.it/app/uploads/2026/12/13-scaled.jpg",
+   "url": "https://altreconomia.it/nel-campo-profughi-di-shatila-in-libano-dove-lo-sport-e-uno-strumento-di-emancipazione/",
+   "source": "Altreconomia",
+   "category": "Sport",
+   "zone": "Italia",
+   "published_at": "2026-12-29T23:02:55+00:00"
+  },
+  {
+   "id": "31ea375e1f20",
+   "title": "“Il sionismo è razzismo”: la mozione del Green Party e il dibattito generato nel Regno Unito",
+   "summary": "Il Regno Unito ha responsabilità storiche nell'impropriamente detto \"conflitto israelo-palestinese\", radicate ad esempio nella Dichiarazione Balfour del 1917 (si rimanda per completezza al film \" Pa…",
+   "image": "https://altreconomia.it/app/uploads/2026/12/dixit-dhinakaran-krdtf_r1R3M-unsplash-scaled.jpg",
+   "url": "https://altreconomia.it/il-sionismo-e-razzismo-la-mozione-del-green-party-e-il-dibattito-generato-nel-regno-unito/",
+   "source": "Altreconomia",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-29T23:01:49+00:00"
+  },
+  {
+   "id": "6a2b74b9f87d",
+   "title": "Gli Usa riaprono lo spazio aereo su Cuba alle compagnie americane | Guterres: \"La forza del diritto deve prevalere sul diritto alla forza\"",
+   "summary": "L'Avana si difende dalle accuse di Donald Trump (\"Non abbiamo mai sviluppato né costruito armi che potessero minacciare Washington\") e intanto rafforza la stretta su oppositori e giornalisti indipend…",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/29/050817934-f094ec6f-b40a-4aea-8b96-e7d400a269ca.jpg",
+   "url": "https://www.tgcom24.mediaset.it/mondo/crisi-usa-cuba-29-dicembre_120640349-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-29T22:58:00+00:00"
+  },
+  {
    "id": "59ed074546cd",
-   "title": "Ragazza trovata morta in casa a Bologna, ipotesi omicidio",
-   "summary": "Il volto era tumefatto e il corpo, parzialmente svestito, era carbonizzato",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/29/183101447-f378290b-97c6-4475-a84f-56d877ee9300.jpg",
+   "title": "Bologna, giovane trovata morta in casa semicarbonizzata | Si teme sia la 22enne brasiliana Lethicia, scomparsa da giorni",
+   "summary": "La pista più accreditata dagli investigatori è quella dell'omicidio. La giovane era arrivata in Italia 7 mesi fa",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/29/234054816-01eeb140-8f81-4fa5-b40e-096633793f66.jpg",
    "url": "https://www.tgcom24.mediaset.it/cronaca/bologna-ragazza-trovata-morta-casa-ipotesi-omicidio_120667921-202602k.shtml",
    "source": "TGCOM24",
    "category": "Altro",
    "zone": "Italia",
-   "published_at": "2026-12-29T19:09:04+00:00"
+   "published_at": "2026-12-29T22:55:00+00:00"
+  },
+  {
+   "id": "8dc41c19c8fb",
+   "title": "Garlasco, il giudice Vitelli: \"Su Stasi vi erano degli indizi, ma non superavano la regola dell'oltre ogni ragionevole dubbio\"",
+   "summary": "Il magistrato che assolse l'allora fidanzato di Chiara Poggi è stato intervistato in prima serata a \"Verità Nascoste\", programma condotto da Milo Infante, approdato eccezionalmente su Canale 5 per le…",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/29/104808947-71e31ef3-c454-4970-ae75-f08778a08284.jpg",
+   "url": "https://www.tgcom24.mediaset.it/cronaca/verita-nascoste-milo-infante-intervista-vitelli_120650896-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-29T22:54:00+00:00"
+  },
+  {
+   "id": "7903fad5de23",
+   "title": "Medio Oriente, media israeliani: \"Trump valuta di riprendere seriamente la guerra | Netanyahu si rifiuta di lasciare la residenza del premier\"",
+   "summary": "Eisenkot vivrebbe ancora in hotel. Sale il bilancio dei morti a Gaza: \"Sono circa 75mila dal 7 ottobre 2023\"",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/29/234610968-e00e00f7-d0c3-4a08-9d2d-c844cf149c9a.jpg",
+   "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-29-dicembre_120650892-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-29T22:43:00+00:00"
+  },
+  {
+   "id": "13bc93091ff2",
+   "title": "Guerra Ucraina, l'allarme di Zelensky: \"Mosca prepara una nuova offensiva\" | Almeno cinque morti a Zaporizhzhia per i raid russi",
+   "summary": "Atteso atteso tra il 30 e il 31 dicembre uno scambio di 700 prigionieri tra i due Paesi belligeranti",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/29/232641123-1314ceed-33cf-4f46-9f85-561e35434e55.jpg",
+   "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-29-dicembre_120641120-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-29T22:32:00+00:00"
+  },
+  {
+   "id": "1627159923eb",
+   "title": "Germania, edificio crollato a Leverkusen: sospettato l'ex compagno di una vittima | Il bilancio sale a 4 morti",
+   "summary": "Un 56enne, inquilino dell'edificio, avrebbe piazzato l'esplosivo: è gravemente ferito. Proseguono le ricerche dei quattro dispersi",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/29/212903639-63a6e6eb-3be1-45a1-b66f-7f0af19d0b27.jpg",
+   "url": "https://www.tgcom24.mediaset.it/mondo/germania-leverkusen-crollo-ex-compagno-vittima_120675562-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-29T21:36:14+00:00"
+  },
+  {
+   "id": "dc05a86e9536",
+   "title": "Auto a fuoco in un cortile condominiale al Sant'Elia: intervengono i pompieri",
+   "summary": "L'incendio si è sviluppato nella serata di oggi (29 dicembre) in via Benvenuto Cellini",
+   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/45171893282147/l-auto-in-fiamme-spenta-dai-vigili-del-fuoco.jpeg",
+   "url": "https://www.brindisireport.it/cronaca/incendio-auto-via-cellini-vigili-fuoco-brindisi.html",
+   "source": "BrindisiReport",
+   "category": "Cronaca",
+   "zone": "Salento",
+   "published_at": "2026-12-29T22:17:39+01:00"
+  },
+  {
+   "id": "da9e9d25c9b2",
+   "title": "Al Teatro Sociale va in scena “La buona novella” di Fabrizio De André",
+   "summary": "FASANO – Un viaggio tra musica, parole e danza alla riscoperta della dimensione più umana del sa…",
+   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/36755078399572/la-buona-novella-teatro-sociale-fasano.jpg",
+   "url": "https://www.brindisireport.it/eventi/al-teatro-sociale-va-in-scena-la-buona-novella-di-fabrizio-de-andre.html",
+   "source": "BrindisiReport",
+   "category": "Eventi",
+   "zone": "Brindisi",
+   "published_at": "2026-12-29T21:46:00+01:00"
+  },
+  {
+   "id": "2534de6bba34",
+   "title": "Vicenza, tensione al corteo pro-Cuba: fuochi d'artificio sparati sulla base Usa di Ederle | Video",
+   "summary": "Tensione al corteo pro-Cuba organizzato a Vicenza, durante il quale alcuni manifestanti hanno iniziato a lanciare e far esplodere fuochi d'artificio oltre il muro di cinta della base militare america…",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/29/203452807-4cdae4df-8287-48d7-bbb1-e97200cf3391.jpg",
+   "url": "https://www.tgcom24.mediaset.it/2026/video/vicenza-corteo-pro-cuba-base-usa-fuochi-video_120674009-02k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-29T20:34:00+00:00"
+  },
+  {
+   "id": "72ca5c75cfa9",
+   "title": "Due studenti hackerano un'antenna Starlink e accedono alla galassia SpaceX: Elon Musk li premia con 100mila dollari",
+   "summary": "Una volta informato della falla nel sistema di sicurezza, il magnate ha contattato i giovani dell'Università di Vienna ringranziandoli con una lauta ricompensa e invitandoli a presentare la scoperta…",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/30/000346043-998f7a12-1fd4-401b-ae40-f7a4e196c812.jpg",
+   "url": "https://www.tgcom24.mediaset.it/mondo/hackerano-antenna-starlink-azienda-premia_120669230-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-29T20:23:00+00:00"
+  },
+  {
+   "id": "8b064b50c671",
+   "title": "Dall'Età del Bronzo alle battaglie civili del '900: esce \"Universo Salento 2026\"",
+   "summary": "Pubblicato da I Quaderni del Bardo Edizioni di Stefano Donno e diretto da Angelo Sconosciuto con i soci dell'Istituto culturale \"Storia e territorio\" di Mesagne",
+   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/46938519939380/universo-salento.jpg",
+   "url": "https://www.brindisireport.it/attualita/universo-salento-2026-mesagne.html",
+   "source": "BrindisiReport",
+   "category": "Altro",
+   "zone": "Brindisi",
+   "published_at": "2026-12-29T21:14:00+01:00"
+  },
+  {
+   "id": "9796075f3bd8",
+   "title": "Idranti contro la manifestazione per Cuba davanti alla base Usa di Vicenza. Fuochi d’artificio sulla Ederle",
+   "summary": "Momenti di tensione nella fase finale del corteo promosso a Vicenza contro l’attacco Usa a Cuba. Il continuo lancio di fuochi d’artificio, petardi e botti in direzione dell’ingresso e all’interno del…",
+   "image": null,
+   "url": "https://www.ilfattoquotidiano.it/2026/12/29/manifestazione-cuba-vicenza-base-ederle-notizie/8615652/",
+   "source": "Il Fatto Quotidiano",
+   "category": "Cronaca",
+   "zone": "Italia",
+   "published_at": "2026-12-29T20:13:19+00:00"
+  },
+  {
+   "id": "aa0ff026f576",
+   "title": "Appalto rifiuti, corsa per il nuovo bando. “Commissione di gara affidata alla Prefettura”",
+   "summary": "La gestione commissariale e l’Aro 11 alla stretta finale per la pubblicazione della procedura per l’assegnazione del nuovo servizio per l'igiene urbana in scadenza a fine anno. Fasano e Coppola aveva…",
+   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/56785790325387/img_20230628_095408-2.jpg",
+   "url": "https://www.lecceprima.it/attualita/appalto-rifiuti-corsa-per-il-nuovo-bando-commissione-di-gara-affidata-alla-prefettura.html",
+   "source": "LeccePrima",
+   "category": "Altro",
+   "zone": "Brindisi",
+   "published_at": "2026-12-29T21:11:06+01:00"
+  },
+  {
+   "id": "bd3d112690bb",
+   "title": "Bologna, giovane trovata morta in casa: si indaga per omicidio",
+   "summary": "",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/29/194933859-d0c5cae6-ef36-45dd-b1bd-24d6f8bb5284.jpg",
+   "url": "https://www.tgcom24.mediaset.it/cronaca/foto/bologna-giovane-trovata-morta-in-casa-si-indaga-per-omicidio_120672669-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-29T19:49:39+00:00"
+  },
+  {
+   "id": "63212c6e901b",
+   "title": "La maggioranza difende Antonino: \"Ha applicato il regolamento, nessuna violazione\"",
+   "summary": "I gruppi di maggioranza del Comune di Brindisi replicano alle accuse delle minoranze dopo la bagarre in consiglio comunale",
+   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/5817060632336/maggioranza-marchionna.jpg",
+   "url": "https://www.brindisireport.it/politica/replica-maggioranza-polemica-consiglio-comunale-brindisi.html",
+   "source": "BrindisiReport",
+   "category": "Politica",
+   "zone": "Brindisi",
+   "published_at": "2026-12-29T20:37:00+01:00"
+  },
+  {
+   "id": "5f2483f8312a",
+   "title": "Federico Petroni, uno dei massimi esperti di geopolitica in Italia presenta il suo libro a Mesagne",
+   "summary": "MESAGNE - All’associazione “G. Di Vittorio” di Mesagne il 2027 inizia incontrando uno dei mas…",
+   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/16322998551987/federico-petroni.jpeg",
+   "url": "https://www.brindisireport.it/eventi/cultura/federico-petroni-redattore-limes-rivista-italiana-geopolitica-mesagne.html",
+   "source": "BrindisiReport",
+   "category": "Cultura",
+   "zone": "Brindisi",
+   "published_at": "2026-12-29T20:13:00+01:00"
+  },
+  {
+   "id": "f703f9c5e838",
+   "title": "Nigeria, jet precipita in fase di atterraggio: 4 morti | Pochi minuti dopo avrebbe dovuto imbarcarsi l'ex campione Jay-Jay Okocha",
+   "summary": "Coinvolto un Embraer Eej-145: tra le vittime il pilota ucraino, gravissimo invece il copilota. Salvi per un soffio la leggenda del calcio africano, ex Psg e Bolton, e il magnate petrolifero Olufemi S…",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/29/183329851-545f31f5-7749-489f-9a1a-7c7353a7495c.jpg",
+   "url": "https://www.tgcom24.mediaset.it/mondo/nigeria-jet-precipita-morti-salvo-jay-jay-okocha_120667520-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-29T19:12:00+00:00"
   },
   {
    "id": "cbac9455e773",
@@ -33,17 +242,6 @@
    "category": "Sport",
    "zone": "Brindisi",
    "published_at": "2026-12-29T19:01:45+00:00"
-  },
-  {
-   "id": "f703f9c5e838",
-   "title": "Nigeria, jet precipita e prende fuoco poco prima di atterrare: 4 morti | Lo schianto poco prima che salisse a bordo l'ex campione Jay-Jay Okocha",
-   "summary": "Coinvolto un Embraer Eej-145: tra le vittime il pilota ucraino, gravissimo il copilota. Salvi per pochi minuti Okocha e un magnate petrolifero",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/29/183139329-b592d610-5c4f-4711-9aa2-7e6387b2a55c.jpg",
-   "url": "https://www.tgcom24.mediaset.it/mondo/nigeria-jet-precipita-morti-salvo-jay-jay-okocha_120667520-202602k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-29T18:58:25+00:00"
   },
   {
    "id": "ff75afb500da",
@@ -88,17 +286,6 @@
    "category": "Altro",
    "zone": "Italia",
    "published_at": "2026-12-29T18:51:28+00:00"
-  },
-  {
-   "id": "72ca5c75cfa9",
-   "title": "Due studenti hackerano un'antenna Starlink e accedono alla galassia SpaceX: Elon Musk li premia",
-   "summary": "Una volta informato della falla nel sistema di sicurezza, il magnate ha contattato i giovani dell'Università di Vienna invitandoli a presentare la loro scoperta agli ingegneri",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/29/184837798-5112cdee-47f5-4b88-95bb-aa7f9c68696a.jpg",
-   "url": "https://www.tgcom24.mediaset.it/mondo/hackerano-antenna-starlink-azienda-premia_120669230-202602k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-29T18:50:27+00:00"
   },
   {
    "id": "2bcd849e248f",
@@ -233,15 +420,15 @@
    "published_at": "2026-12-29T18:13:00+00:00"
   },
   {
-   "id": "13bc93091ff2",
-   "title": "Ucraina e Russia annunciano uno scambio di 700 prigionieri entro Capodanno",
-   "summary": "A Sumy un raid russo ha provocato la morte di tre persone",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/29/062942451-9edb96f8-57ee-4eed-a4d5-cfd92f610feb.jpg",
-   "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-29-dicembre_120641120-202602k.shtml",
+   "id": "149332c23850",
+   "title": "Verona, si schianta in auto con un tasso alcolemico di nove volte oltre il limite | Denuncia e ritiro della patente",
+   "summary": "L'assurdo valore fatto registrare dal 43enne italiano è un'assoluta novità per gli agenti della città scaligera",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/29/235928715-fe3f4284-f1ec-44b0-80b8-ea87ad35179f.jpg",
+   "url": "https://www.tgcom24.mediaset.it/cronaca/verona-incidente-tasso-alcolemico-coma-denunciato_120664515-202602k.shtml",
    "source": "TGCOM24",
    "category": "Altro",
    "zone": "Italia",
-   "published_at": "2026-12-29T18:09:04+00:00"
+   "published_at": "2026-12-29T18:11:00+00:00"
   },
   {
    "id": "686800d202d9",
@@ -277,17 +464,6 @@
    "published_at": "2026-12-29T18:06:00+00:00"
   },
   {
-   "id": "6a2b74b9f87d",
-   "title": "Guterres all'Onu: \"La forza del diritto deve prevalere sul diritto alla forza\" | Cuba: \"Mai sviluppate né acquisite armi per colpire Usa\"",
-   "summary": "Le autorità cubane hanno rafforzato la stretta su oppositori e giornalisti indipendenti. Arrestato il dissidente Manuel Cuesta Morua",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/29/050817934-f094ec6f-b40a-4aea-8b96-e7d400a269ca.jpg",
-   "url": "https://www.tgcom24.mediaset.it/mondo/crisi-usa-cuba-29-dicembre_120640349-202602k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-29T18:05:28+00:00"
-  },
-  {
    "id": "55a33a1a3676",
    "title": "Il mondo scout piange Rino Barbuto, storico capo del gruppo Agesci Brindisi 2 e referente Caritas",
    "summary": "Con lui se ne va un uomo che ha fatto della solidarietà, dell'attenzione verso gli altri e dell'amore per i giovani la ragione profonda della propria vita",
@@ -310,6 +486,17 @@
    "published_at": "2026-12-29T18:04:00+00:00"
   },
   {
+   "id": "1f2a17837b3c",
+   "title": "Covid-19 in risalita anche in Puglia: la Regione richiama le procedure ordinarie",
+   "summary": "Dal 17 al 23 dicembre si registrano 71 casi, con un tasso al 9,7 per cento contro il 24,4 nazionale: ribadite sorveglianza e tutela dei fragili, ma senza promuovere nuove misure emergenziali",
+   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/64715705921355/covid-8-4.jpg",
+   "url": "https://www.lecceprima.it/salute/covid-19-puglia.html",
+   "source": "LeccePrima",
+   "category": "Salute",
+   "zone": "Salento",
+   "published_at": "2026-12-29T19:00:03+01:00"
+  },
+  {
    "id": "6b4c3bf5f487",
    "title": "Porto Cesareo, incendio in abitazione: famiglia salvata dai pompieri",
    "summary": "",
@@ -322,7 +509,7 @@
   },
   {
    "id": "6981572a59a0",
-   "title": "Torino, uccide la moglie a coltellate. La Procura conferma: “Ipotesi omicidio aggravato”",
+   "title": "Torino, uccide la moglie a coltellate: Davide Pompa resta in carcere. “Liti sulla gestione familiare”",
    "summary": "“Non ci ho più visto. L’ho uccisa”. È la frase che Davide Pompa ha pronunciato davanti agli investigatori per spiegare l’omicidio della moglie, Graziella Carena, 58 anni, uccisa nell’appartamento di…",
    "image": null,
    "url": "https://www.ilfattoquotidiano.it/2026/12/29/omicidio-torino-moglie-coltellate-notizie/8615573/",
@@ -352,6 +539,17 @@
    "category": "Altro",
    "zone": "Salento",
    "published_at": "2026-12-29T18:39:10+01:00"
+  },
+  {
+   "id": "bd794cf1c6b7",
+   "title": "Precipita per 500 metri sul Gran Sasso: morta l'escursionista 27enne Eleonora Lanini",
+   "summary": "La giovane, originaria di Mestre, è caduta sul versante teramano della montagna, nella zona della Conca degli Invalidi. A dare l'allarme sono stati tre alpinisti che hanno assistito alla scena, anche…",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/30/002215563-15999f4c-71a4-498d-b1d7-c7cfecf4998c.jpg",
+   "url": "https://www.tgcom24.mediaset.it/cronaca/gran-sasso-escursionista-morto_120663698-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-29T17:34:00+00:00"
   },
   {
    "id": "40a303aeced9",
@@ -429,17 +627,6 @@
    "category": "Politica",
    "zone": "Lecce",
    "published_at": "2026-12-29T17:58:00+01:00"
-  },
-  {
-   "id": "149332c23850",
-   "title": "Verona, si schianta in auto con un tasso alcolemico da coma etilico: era 9 volte superiore al limite | Denunciato",
-   "summary": "Un 43enne italiano denunciato dopo lo schianto: il valore non era mai stato registrato prima nei controlli della città scaligera",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/29/164948374-24894b99-2726-46f6-94c0-4cddc2d8f618.jpg",
-   "url": "https://www.tgcom24.mediaset.it/cronaca/verona-incidente-tasso-alcolemico-coma-denunciato_120664515-202602k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-29T16:53:13+00:00"
   },
   {
    "id": "605664a88063",
@@ -649,17 +836,6 @@
    "category": "Altro",
    "zone": "Brindisi",
    "published_at": "2026-12-29T16:56:00+01:00"
-  },
-  {
-   "id": "bd794cf1c6b7",
-   "title": "Precipita per 500 metri sul Gran Sasso, muore una escursionista",
-   "summary": "L'allarme, lanciato da un'altra che si trovava con lei, ha fatto scattare immediatamente la macchina dei soccorsi",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/29/153704740-bff83da6-e700-4251-8a72-885602478ebf.jpg",
-   "url": "https://www.tgcom24.mediaset.it/cronaca/gran-sasso-escursionista-morto_120663698-202602k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-29T15:55:45+00:00"
   },
   {
    "id": "58c1bca40252",
@@ -948,6 +1124,17 @@
    "published_at": "2026-12-29T14:55:18+00:00"
   },
   {
+   "id": "0ed7adc45b33",
+   "title": "Successo di emozioni con “Nitecity for children 2026”",
+   "summary": "",
+   "image": "https://wp.trnews.it/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-14.34.03-1024x576.jpeg",
+   "url": "https://trnews.it/2026/12/29/successo-di-emozioni-con-nitecity-for-children-2026",
+   "source": "TeleRama News",
+   "category": "Eventi",
+   "zone": "Lecce",
+   "published_at": "2026-12-29T14:53:22+00:00"
+  },
+  {
    "id": "9731c322a6a7",
    "title": "È morto Piero Castiglioni, il maestro della luce che ha illuminato dal Musée d’Orsay al Centre Pompidou: “Prima che essere un architetto sono un elettricista”",
    "summary": "È morto Piero Castiglioni, architetto e lighting designer che per oltre mezzo secolo ha segnato la storia della luce applicata all’architettura contemporanea. Il decesso è avvenuto il 28 dicembre 202…",
@@ -1111,17 +1298,6 @@
    "category": "Politica",
    "zone": "Lecce",
    "published_at": "2026-12-29T14:57:24+01:00"
-  },
-  {
-   "id": "0ed7adc45b33",
-   "title": "Successo di emozioni con “Nitecity for children 2026”",
-   "summary": "",
-   "image": "https://wp.trnews.it/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-14.34.03-1024x576.jpeg",
-   "url": "https://trnews.it/2026/12/29/successo-di-emozioni-con-nitecity-for-children-2026",
-   "source": "TeleRama News",
-   "category": "Eventi",
-   "zone": "Lecce",
-   "published_at": "2026-12-29T13:53:22+00:00"
   },
   {
    "id": "160058dc37b2",
@@ -1520,17 +1696,6 @@
    "published_at": "2026-12-29T11:23:03+00:00"
   },
   {
-   "id": "7903fad5de23",
-   "title": "Medio Oriente, fonti mediche: \"A Gaza oltre 75mila morti negli attacchi di Israele\"",
-   "summary": "In Yemen è di 28 morti e 12 feriti, tra cui tre bambini, il bilancio del raid aereo dell'aviazione saudita contro la costa di Mokha",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/29/103102054-c4d0d344-2f4e-41cf-99fc-137be9ae142e.jpg",
-   "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-29-dicembre_120650892-202602k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-29T11:20:07+00:00"
-  },
-  {
    "id": "c27b2adfc840",
    "title": "Manovra, Renzi al governo: “Un fallimento, siete incapaci”. E a Giorgetti: “Il Pil non cresce perché avete fatto un’infinità di marchette”",
    "summary": "“Giorgia Meloni aveva promesso che avrebbe portato la pressione fiscale sotto il 40%, l’avete aumentata oltre il 43%” e intanto “non avete fatto crescere il Pil perché non siete capaci: avete messo f…",
@@ -1674,6 +1839,17 @@
    "published_at": "2026-12-29T10:50:33+00:00"
   },
   {
+   "id": "96e38a5beaa9",
+   "title": "COVID-19: diramata circolare alle Aziende sanitarie su sorveglianza e monitoraggio dei casi",
+   "summary": "Nelle ultime settimane si è registrato un incremento della circolazione del SARS-CoV-2, in un periodo dell’anno caratterizzato da una maggiore diffusione dei virus respiratori. Secondo gli ultimi dat…",
+   "image": null,
+   "url": "https://www.corrieresalentino.it/2026/12/covid-19-diramata-circolare-alle-aziende-sanitarie-su-sorveglianza-e-monitoraggio-dei-casi/",
+   "source": "Corriere Salentino",
+   "category": "Salute",
+   "zone": "Salento",
+   "published_at": "2026-12-29T10:50:31+00:00"
+  },
+  {
    "id": "1cce6f5ea8da",
    "title": "Costretto a vendere in spiaggia, picchiato se incassava poco: minore allontanato dal padre",
    "summary": "",
@@ -1683,17 +1859,6 @@
    "category": "Cronaca",
    "zone": "Lecce",
    "published_at": "2026-12-29T10:48:43+00:00"
-  },
-  {
-   "id": "8dc41c19c8fb",
-   "title": "Delitto di Garlasco, l’intervista al giudice Stefano Vitelli: \"Su Alberto Stasi vi erano degli indizi, ma non superavano quella fondamentale regola dell’oltre ogni ragionevole dubbio\"",
-   "summary": "Martedì 29 dicembre, in prima serata, \"Verità Nascoste\", il programma condotto da Milo Infante, approda eccezionalmente su Canale 5 per il periodo delle festività natalizie",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/29/104808947-71e31ef3-c454-4970-ae75-f08778a08284.jpg",
-   "url": "https://www.tgcom24.mediaset.it/cronaca/verita-nascoste-milo-infante-intervista-vitelli_120650896-202602k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-29T10:48:18+00:00"
   },
   {
    "id": "2867406bff8a",
@@ -2191,28 +2356,6 @@
    "published_at": "2026-12-29T09:24:44+00:00"
   },
   {
-   "id": "471bd089e008",
-   "title": "Scommesse sospette su Polymarket poco prima dell'attacco a Cuba",
-   "summary": "Pare che 43 account abbiano piazzato le scommesse entro un'ora dalla loro creazione e molti di essi non hanno mai effettuato una seconda giocata",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/29/090240479-b270102a-7b91-4567-8513-a9a06b59c0b2.jpg",
-   "url": "https://www.tgcom24.mediaset.it/mondo/crisi-cuba-usa-scommesse-polymarket_120647075-202602k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-29T09:24:39+00:00"
-  },
-  {
-   "id": "ef636a344c7b",
-   "title": "Meloni su Cuba",
-   "summary": "Meloni su Cuba – la mia vignetta per Il Fatto Quotidiano in edicola oggi #cuba #usa #trump #meloni #satira #natangelo L'articolo Meloni su Cuba proviene da Il Fatto Quotidiano .",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/29/meloni-cuba-vignetta-natangelo-29-dicembre/8615081/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Politica",
-   "zone": "Italia",
-   "published_at": "2026-12-29T09:17:58+00:00"
-  },
-  {
    "id": "fcecca42d001",
    "title": "«Basta strutture vuote, servono professionisti nei reparti»: l’allarme della CISL Medici sulla sanità nel Salento",
    "summary": "​La sanità salentina torna al centro del dibattito politico e istituzionale con una presa di posizione netta da parte della CISL Medici. A lanciare l’allarme è il Segretario Provinciale, il dottor Fe…",
@@ -2279,28 +2422,6 @@
    "published_at": "2026-12-29T10:04:00+01:00"
   },
   {
-   "id": "0662cf62968b",
-   "title": "A Gaza la guerra non spegne la speranza: i matrimoni si celebrano anche sullo sfondo delle macerie",
-   "summary": "",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/29/090359833-cfe4df3e-ff9d-4cfe-8ca9-81de22fb62ee.jpg",
-   "url": "https://www.tgcom24.mediaset.it/2026/video/a-gaza-la-guerra-non-spegne-la-speranza-i-matrimoni-si-celebrano-anche-sullo-sfondo-delle-macerie-_120646851-02k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-29T09:04:00+00:00"
-  },
-  {
-   "id": "2475cb1baff8",
-   "title": "“È colpa di Cuba”. Vista da destra, fenomenologia dell’aggressione | il commento",
-   "summary": "Nella stupefacente versione di destra l’aggressione degli Usa a Cuba è giustificata dal colore rosso del regime. È del tutto evidente, leggendo la prima pagina di Libero (“I comunisti peggio di Trump…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/29/cuba-sanzioni-usa-destra-italiana-notizie/8615050/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Politica",
-   "zone": "Italia",
-   "published_at": "2026-12-29T09:02:58+00:00"
-  },
-  {
    "id": "114cf083626b",
    "title": "Sulle terrazze del Castello De’ Monti il MaPà Duo in concerto da Nuvole",
    "summary": "CORIGLIANO D’OTRANTO - Proseguono gli appuntamenti musicali al Castello De’ Monti di Corigliano…",
@@ -2321,28 +2442,6 @@
    "category": "Altro",
    "zone": "Brindisi",
    "published_at": "2026-12-29T09:56:00+01:00"
-  },
-  {
-   "id": "f91748578088",
-   "title": "Djokovic è preoccupato per Sinner: “Tornare per lui sarà molto difficile, è una situazione molto delicata”",
-   "summary": "“È un’assenza piuttosto lunga, quasi un anno. Non sono sicuro di quale sia realmente la gravità dell’infortunio e questa è un’informazione che conoscono solo loro”. Anche Novak Djokovic è preoccupato…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2026/12/29/sinner-infortunio-ginocchio-djokovic-tornare-per-lui-sara-molto-difficile-e-una-situazione-molto-delicata/8615047/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-29T08:54:08+00:00"
-  },
-  {
-   "id": "27c664352526",
-   "title": "Migliaia di cubani marciano all'Avana contro l'attacco Usa | Díaz-Canel: \"Non siamo una minaccia per Washington, ma se serve difenderemo la nostra patria\"",
-   "summary": "Migliaia di cubani sono scesi nelle strade de L’Avana dopo che, durante la notte tra domenica e lunedì, aerei da guerra statunitensi avevano bombardato alcune strutture militari della città; i manife…",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/29/085137750-31a3feb6-0b3a-4f6b-8ced-3d3c749eb14e.jpg",
-   "url": "https://www.tgcom24.mediaset.it/2026/video/migliaia-di-cubani-marciano-all-avana-contro-l-attacco-usa-diaz-canel-non-siamo-una-minaccia-per-washington-ma-se-serve_120646226-02k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-29T08:53:00+00:00"
   },
   {
    "id": "95970c5edfe4",
@@ -2376,17 +2475,6 @@
    "category": "Cronaca",
    "zone": "Lecce",
    "published_at": "2026-12-29T08:36:48+00:00"
-  },
-  {
-   "id": "a30df8dfbad1",
-   "title": "Attacco a Cuba, i medici cubani in Italia: \"Aggressione senza senso\"",
-   "summary": "L’inviata di \"Zona Bianca\" raccoglie la testimonianza di alcuni professionisti, andati in Calabria per lavoro",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/29/085441351-4e8b66f4-e164-46f4-a52c-2fa6fd940a1f.png",
-   "url": "https://www.tgcom24.mediaset.it/mondo/attacco-cuba-opinione-medici-cubani_120645211-202602k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-29T08:35:43+00:00"
   },
   {
    "id": "00d280b1b1d4",
@@ -4312,131 +4400,43 @@
    "category": "Altro",
    "zone": "Brindisi",
    "published_at": "2026-12-27T15:05:05+00:00"
-  },
-  {
-   "id": "4b2cacec07af",
-   "title": "Rolli rompe il silenzio dopo la sfiducia e lancia un messaggio: “Noi siamo ancora in piedi”",
-   "summary": "Nel messaggio dell’ex sindaco di Leverano, al di là dei toni garbati, affiorano considerazioni sulle ragioni della crisi sfociata nelle dimissioni di nove consiglieri, sugli interessi personali e sul…",
-   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/19325388322197/whatsapp-image-2026-12-27-at-13-51-17.jpeg",
-   "url": "https://www.lecceprima.it/politica/leverano-rolli-fine-mandato-crisi-amministrazione-futuro-politico.html",
-   "source": "LeccePrima",
-   "category": "Politica",
-   "zone": "Lecce",
-   "published_at": "2026-12-27T15:50:37+01:00"
-  },
-  {
-   "id": "c6d2417aa92c",
-   "title": "Nel Porto di Siracusa un \"Hot-Port\" di biodiversità: ricercatori UniSalento descrivono una nuova specie di Mollusco",
-   "summary": "Nelle acque del porto di Siracusa vive una popolazione di molluschi eterobranchi molto più ricca e sorprendente del previsto. Lo dimostra uno studio dell’Università del Salento pubblicato sulla...",
-   "image": "https://slyvi-tstorage.fra1.digitaloceanspaces.com/l100750213320_tml668590913281_125763343573_1798380772171454.jpg",
-   "url": "https://www.leccesette.it/news/7574294022/nel-porto-di-siracusa-un-hot-port-di-biodiversita",
-   "source": "LecceSette",
-   "category": "Altro",
-   "zone": "Salento",
-   "published_at": "2026-12-27T15:14:41+01:00"
-  },
-  {
-   "id": "e195a5f251c1",
-   "title": "Giro di spaccio a Lecce, concluse le indagini preliminari",
-   "summary": "Le indagini della Squadra Mobile, coordinate dalla Procura, hanno ricostruito i ruoli di cinque persone, raggiunte da un avviso di conclusione delle indagini preliminari",
-   "image": null,
-   "url": "https://www.leccenews24.it/cronaca/chiuse-indagini-giro-spaccio-lecce.htm",
-   "source": "LecceNews24",
-   "category": "Cronaca",
-   "zone": "Lecce",
-   "published_at": "2026-12-27T13:46:52+00:00"
-  },
-  {
-   "id": "8a47d65efac5",
-   "title": "Fabio, nove anni e una straordinaria voglia di vivere",
-   "summary": "",
-   "image": "https://wp.trnews.it/wp-content/uploads/2026/12/fabio-cuoreamico.jpg",
-   "url": "https://trnews.it/2026/12/27/fabio-nove-anni-e-una-straordinaria-voglia-di-vivere",
-   "source": "TeleRama News",
-   "category": "Altro",
-   "zone": "Lecce",
-   "published_at": "2026-12-27T13:41:00+00:00"
-  },
-  {
-   "id": "7ff9621ef096",
-   "title": "Studentessa sospesa, FdI: “Al fianco della famiglia nel ricorso al Tar”",
-   "summary": "",
-   "image": "https://wp.trnews.it/wp-content/uploads/2026/12/giustizia.jpg",
-   "url": "https://trnews.it/2026/12/27/studentessa-sospesa-fdi-al-fianco-della-famiglia-nel-ricorso-al-tar",
-   "source": "TeleRama News",
-   "category": "Politica",
-   "zone": "Salento",
-   "published_at": "2026-12-27T13:33:18+00:00"
-  },
-  {
-   "id": "afb68d0ea8ab",
-   "title": "Concerto di Capodanno: Mesagne apre il 2027 con la Petite Messe Solennelle di Gioachino Rossini",
-   "summary": "MESAGNE - Sarà un'edizione dal profondo valore storico e istituzionale quella che inaugurerà il n…",
-   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/49362915896157/chiesa-madre-di-mesagne.jpg",
-   "url": "https://www.brindisireport.it/eventi/concerti/concerto-capodanno-mesagne-apre-2027-petite-messe-solennelle-gioachino-rossini.html",
-   "source": "BrindisiReport",
-   "category": "Altro",
-   "zone": "Brindisi",
-   "published_at": "2026-12-27T14:30:00+01:00"
-  },
-  {
-   "id": "0a344a2bad18",
-   "title": "Verbum Caro Factum Est, il Natale raccontato con le piu' belle immagini dei presepi artistici allestiti a Lecce",
-   "summary": "Sulle note del canto natalizio di Marco Frisina, \"Verbum Caro Factum Est\", una suggestiva rappresentazione dei sacri Presepi allestiti a Lecce nell'anfiteatro romano, nella Chiesa Santa Maria delle...",
-   "image": "https://slyvi-tstorage.fra1.digitaloceanspaces.com/l100750213320_tml668590913281_160123081941_1798377417158419.jpg",
-   "url": "https://www.leccesette.it/news/265272331782/verbum-caro-factum-est-il-natale-a-lecce",
-   "source": "LecceSette",
-   "category": "Altro",
-   "zone": "Lecce",
-   "published_at": "2026-12-27T14:17:00+01:00"
-  },
-  {
-   "id": "05a941f91986",
-   "title": "“Nessuno mi ha mai minacciato”. Dopo la devastazione del lido Tropical e 100mila euro di danni, la voglia di ripartire",
-   "summary": "SALVE – Del piccolo chiosco con cui nel 2008 era cominciata la sua avventura imprenditoriale e dello stabilimento balneare cresciuto in quasi vent’anni di lavoro resta solo cenere. Ma il fuoco che la…",
-   "image": "https://www.corrieresalentino.it/wp-content/uploads/2026/12/32213ee1-d925-40c7-9b27-9ebad47ec559-225x300.jpeg",
-   "url": "https://www.corrieresalentino.it/2026/12/nessuno-mi-ha-mai-minacciato-dopo-la-devastazione-del-lido-tropical-e-100mila-euro-di-danni-la-voglia-di-ripartire/",
-   "source": "Corriere Salentino",
-   "category": "Altro",
-   "zone": "Salento",
-   "published_at": "2026-12-27T12:24:19+00:00"
   }
  ],
  "sources_status": [
   {
    "source": "Corriere Salentino",
    "ok": true,
-   "last_ok": "2026-12-29T19:16:51.257880+00:00",
+   "last_ok": "2026-12-30T00:51:51.299332+00:00",
    "error": null
   },
   {
    "source": "TeleRama News",
    "ok": true,
-   "last_ok": "2026-12-29T19:16:51.257880+00:00",
+   "last_ok": "2026-12-30T00:51:51.299332+00:00",
    "error": null
   },
   {
    "source": "LecceNews24",
    "ok": true,
-   "last_ok": "2026-12-29T19:16:51.257880+00:00",
+   "last_ok": "2026-12-30T00:51:51.299332+00:00",
    "error": null
   },
   {
    "source": "LeccePrima",
    "ok": true,
-   "last_ok": "2026-12-29T19:16:51.257880+00:00",
+   "last_ok": "2026-12-30T00:51:51.299332+00:00",
    "error": null
   },
   {
    "source": "LecceSette",
    "ok": true,
-   "last_ok": "2026-12-29T19:16:51.257880+00:00",
+   "last_ok": "2026-12-30T00:51:51.299332+00:00",
    "error": null
   },
   {
    "source": "BrindisiReport",
    "ok": true,
-   "last_ok": "2026-12-29T19:16:51.257880+00:00",
+   "last_ok": "2026-12-30T00:51:51.299332+00:00",
    "error": null
   },
   {
@@ -4448,43 +4448,43 @@
   {
    "source": "Valigia Blu",
    "ok": true,
-   "last_ok": "2026-12-29T19:16:51.257880+00:00",
+   "last_ok": "2026-12-30T00:51:51.299332+00:00",
    "error": null
   },
   {
    "source": "IrpiMedia",
    "ok": true,
-   "last_ok": "2026-12-29T19:16:51.257880+00:00",
+   "last_ok": "2026-12-30T00:51:51.299332+00:00",
    "error": null
   },
   {
    "source": "Altreconomia",
    "ok": true,
-   "last_ok": "2026-12-29T19:16:51.257880+00:00",
+   "last_ok": "2026-12-30T00:51:51.299332+00:00",
    "error": null
   },
   {
    "source": "Openpolis",
    "ok": true,
-   "last_ok": "2026-12-29T19:16:51.257880+00:00",
+   "last_ok": "2026-12-30T00:51:51.299332+00:00",
    "error": null
   },
   {
    "source": "Internazionale",
    "ok": true,
-   "last_ok": "2026-12-29T19:16:51.257880+00:00",
+   "last_ok": "2026-12-30T00:51:51.299332+00:00",
    "error": null
   },
   {
    "source": "TGCOM24",
    "ok": true,
-   "last_ok": "2026-12-29T19:16:51.257880+00:00",
+   "last_ok": "2026-12-30T00:51:51.299332+00:00",
    "error": null
   },
   {
    "source": "Il Fatto Quotidiano",
    "ok": true,
-   "last_ok": "2026-12-29T19:16:51.257880+00:00",
+   "last_ok": "2026-12-30T00:51:51.299332+00:00",
    "error": null
   }
  ]
