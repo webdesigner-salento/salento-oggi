@@ -1,6 +1,138 @@
 {
- "updated_at": "2026-12-31T22:21:41.245619+00:00",
+ "updated_at": "2027-01-01T02:56:30.556261+00:00",
  "items": [
+  {
+   "id": "cf43019ff2b7",
+   "title": "Dubai accende il Burj Khalifa",
+   "summary": "",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2027/01/01/011418870-58a7041e-d73d-48f5-98e1-668009fb4d01.jpg",
+   "url": "https://www.tgcom24.mediaset.it/2027/video/dubai-accende-il-burj-khalifa_120738690-02k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2027-01-01T01:19:55+00:00"
+  },
+  {
+   "id": "712a316a60f4",
+   "title": "L’urbanistica dei forti e il caso “Sisma bonus” per le “Park Towers” di Crescenzago, a Milano",
+   "summary": "Non è vero che le inchieste sull’urbanistica milanese sono state un “buco nell’acqua”. Ne è la prova l’indagine sull’intervento di via Crescenzago, che fa capo al costruttore Andrea Bezziccheri, e il…",
+   "image": "https://altreconomia.it/app/uploads/2026/12/Editoriale_299_ParkTower.jpg",
+   "url": "https://altreconomia.it/lurbanistica-dei-forti-e-il-caso-sisma-bonus-per-le-park-towers-di-crescenzago-a-milano/",
+   "source": "Altreconomia",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-31T23:29:49+00:00"
+  },
+  {
+   "id": "9e3a782a8912",
+   "title": "Siamo in ritardo sull’antibiotico resistenza",
+   "summary": "Sempre più batteri e altri microganismi non rispondono più ai famraci usati per trattarli. Tardare ulteriormente gli interventi per contenere la resistenza antimicrobica porterebbe a un costo medio a…",
+   "image": "https://altreconomia.it/app/uploads/2026/12/Nitida_299_Apertura.jpg",
+   "url": "https://altreconomia.it/siamo-in-ritardo-sullantibiotico-resistenza/",
+   "source": "Altreconomia",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-31T23:28:56+00:00"
+  },
+  {
+   "id": "c6d2081fd4ab",
+   "title": "Monitor, osservatorio sul mondo (gennaio 2027)",
+   "summary": "Il piano di Mamdani per una New York a misura di bici e la perdita d'acqua nei bacini dell'Amazzonia. E poi il processo in Francia contro Apple per obsolescenza programmata e l'acqua in bottiglia con…",
+   "image": "https://altreconomia.it/app/uploads/2026/12/Monitor_Africa_299_AdobeStock_343149625.jpg",
+   "url": "https://altreconomia.it/monitor-osservatorio-sul-mondo-gennaio-2027/",
+   "source": "Altreconomia",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-31T23:27:10+00:00"
+  },
+  {
+   "id": "95d1adf16bc7",
+   "title": "La lotta dei Sami per una “transizione giusta” ci riguarda",
+   "summary": "Dopo decenni di discriminazioni, il popolo del Nord della Norvegia si oppone a una miniera di rame emblema di un modello neocoloniale. Le politiche climatiche non possono schiacciare i diritti umani…",
+   "image": "https://altreconomia.it/app/uploads/2026/12/Norvegia_54672558029_f84a0d1b73_o.jpg",
+   "url": "https://altreconomia.it/la-lotta-dei-sami-per-una-transizione-giusta-ci-riguarda/",
+   "source": "Altreconomia",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-31T23:26:26+00:00"
+  },
+  {
+   "id": "a52203a1b017",
+   "title": "La neolingua orwelliana ad Atreju",
+   "summary": "Estrarre i fossili all’estero sarebbe “indipendenza energetica” e l’esempio da seguire quello degli Usa in Sudamerica. Le parole però non cambiano i fatti. La rubrica di Stefano Caserini L'articolo L…",
+   "image": "https://altreconomia.it/app/uploads/2027/01/IPA92430521-scaled.jpg",
+   "url": "https://altreconomia.it/la-neolingua-orwelliana-ad-atreju/",
+   "source": "Altreconomia",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-31T23:25:06+00:00"
+  },
+  {
+   "id": "9e69f5768143",
+   "title": "Ritorno nel Delta del Niger, dove il governo punta ancora sul petrolio",
+   "summary": "Nell’Ogoniland la produzione di greggio è ferma dal 1993 grazie alla rivolta popolare guidata da Ken Saro Wiwa, poi giustiziato dal regime. Oggi però le cose stanno cambiando e l’obiettivo dichiarato…",
+   "image": "https://altreconomia.it/app/uploads/2026/12/Delta_commemorazione-KSWgiorno.jpg",
+   "url": "https://altreconomia.it/ritorno-nel-delta-del-niger-dove-il-governo-punta-ancora-sul-petrolio/",
+   "source": "Altreconomia",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-31T23:24:40+00:00"
+  },
+  {
+   "id": "7dc3e516ab00",
+   "title": "Dieci anni senza il Corpo forestale. Il bilancio di una “riforma” sbagliata",
+   "summary": "In nome del “risparmio” il Governo Renzi militarizzò dal primo gennaio 2017 quasi tutto l’organico. Oltre settemila “guardiani dei boschi” finirono così nei carabinieri. Un trauma per gli agenti con…",
+   "image": "https://altreconomia.it/app/uploads/2026/12/Forestali_Apertura_altreconomia_20261211090426926_e23e04d4a484857e5ff5f213157cf00e.jpg",
+   "url": "https://altreconomia.it/dieci-anni-senza-il-corpo-forestale-il-bilancio-di-una-riforma-sbagliata/",
+   "source": "Altreconomia",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-31T23:23:44+00:00"
+  },
+  {
+   "id": "affdf1a8ec83",
+   "title": "Consumo di suolo forestale “Made in Italy”",
+   "summary": "Un rapporto svela le responsabilità italiane nella deforestazione legata a sette materie prime. Dall’olio di palma al cacao, il quadro è impietoso. La rubrica di Paolo Pileri L'articolo Consumo di su…",
+   "image": "https://altreconomia.it/app/uploads/2027/01/bence-balla-schottner-CZbQsygr1k0-unsplash-scaled.jpg",
+   "url": "https://altreconomia.it/consumo-di-suolo-forestale-made-in-italy/",
+   "source": "Altreconomia",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-31T23:22:53+00:00"
+  },
+  {
+   "id": "0eb13ec6cc1f",
+   "title": "Isole minori rifugio dei ricchi. Le “regole” della svendita di Venezia",
+   "summary": "Accanto all’oasi naturale che sorge a Ca’ Roman incombe la costruzione di un villaggio turistico di lusso. L’ultimo episodio di un processo di privatizzazione della Laguna che va avanti nonostante l’…",
+   "image": "https://altreconomia.it/app/uploads/2026/12/Venezia_ISOLADICAROMAN.jpg",
+   "url": "https://altreconomia.it/isole-minori-rifugio-dei-ricchi-le-regole-della-svendita-di-venezia/",
+   "source": "Altreconomia",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-31T23:21:37+00:00"
+  },
+  {
+   "id": "a662325316fa",
+   "title": "Così il Pakistan fa il lavoro sporco della moda green. Anche italiana",
+   "summary": "Gli abiti dismessi in Europa finiscono nel Paese dove vengono selezionati a costi stracciati da manodopera sfruttata. I tessuti migliori tornano poi in Ue per il riciclo, anche nel distretto di Prato…",
+   "image": "https://altreconomia.it/app/uploads/2026/12/PAKISTAN_1_KEPZEntrance.jpg",
+   "url": "https://altreconomia.it/cosi-il-pakistan-fa-il-lavoro-sporco-della-moda-green-anche-italiana/",
+   "source": "Altreconomia",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-31T23:20:56+00:00"
+  },
+  {
+   "id": "1547611d1bdb",
+   "title": "Crans-Montana, un anno dopo: 1 gennaio giornata di commemorazioni",
+   "summary": "Mediaset e Rai, nella notte, omaggiano le vittime del rogo scoppiato a Le Constellation con un minuto di silenzio simultaneo durante gli eventi trasmessi a Capodanno",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/31/214457773-d642743d-f26a-4402-89fe-28b35ad1379b.jpg",
+   "url": "https://www.tgcom24.mediaset.it/mondo/crans-montana-un-anno-dopo-commemorazioni-2027_120738184-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2026-12-31T23:05:00+00:00"
+  },
   {
    "id": "fe66fc37f2f1",
    "title": "Meloni a Mattarella: \"Lavoriamo a un ordine mondiale basato su pace e diritto\" | Schlein: \"Il presidente come una bussola\"",
@@ -1729,39 +1861,6 @@
    "published_at": "2026-12-31T11:05:11+01:00"
   },
   {
-   "id": "73c5ef1b61f1",
-   "title": "Capricorno",
-   "summary": "T’invito a contemplare la morte non come la fine... Leggi",
-   "image": "https://static.internazionale.it/assets/img/internazionale-icon.png",
-   "url": "https://www.internazionale.it/oroscopo/2026/12/31/capricorno-31-dicembre-2026-6-gennaio-2027",
-   "source": "Internazionale",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-31T11:04:53+01:00"
-  },
-  {
-   "id": "f35a2d88877d",
-   "title": "Sagittario",
-   "summary": "Nel 2027 sarai particolarmente abile nell’espandere... Leggi",
-   "image": "https://static.internazionale.it/assets/img/internazionale-icon.png",
-   "url": "https://www.internazionale.it/oroscopo/2026/12/31/sagittario-31-dicembre-2026-6-gennaio-2027",
-   "source": "Internazionale",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-31T11:04:35+01:00"
-  },
-  {
-   "id": "2e3186fbaa74",
-   "title": "Scorpione",
-   "summary": "Se fossi vissuto cinque secoli fa, forse non avresti... Leggi",
-   "image": "https://static.internazionale.it/assets/img/internazionale-icon.png",
-   "url": "https://www.internazionale.it/oroscopo/2026/12/31/scorpione-31-dicembre-2026-6-gennaio-2027",
-   "source": "Internazionale",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-31T11:04:16+01:00"
-  },
-  {
    "id": "8771abc22a8e",
    "title": "Ugento-Trani, trasferta vietata ai tifosi ospiti: pesa la rivalità con lo Squinzano",
    "summary": "La prefettura ha disposto il divieto di vendita dei biglietti ai residenti nella provincia Bat per la partita del 3 gennaio. A destare preoccupazione è il rischio di scontri durante gli spostamenti d…",
@@ -1771,83 +1870,6 @@
    "category": "Cronaca",
    "zone": "Lecce",
    "published_at": "2026-12-31T11:03:49+01:00"
-  },
-  {
-   "id": "5add8ee86190",
-   "title": "Bilancia",
-   "summary": "La salute del microbiota intestinale dipende dalla... Leggi",
-   "image": "https://static.internazionale.it/assets/img/internazionale-icon.png",
-   "url": "https://www.internazionale.it/oroscopo/2026/12/31/bilancia-31-dicembre-2026-6-gennaio-2027",
-   "source": "Internazionale",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-31T11:03:27+01:00"
-  },
-  {
-   "id": "eb167e652fc2",
-   "title": "Vergine",
-   "summary": "Penso che le persone dovrebbero essere pagate secondo... Leggi",
-   "image": "https://static.internazionale.it/assets/img/internazionale-icon.png",
-   "url": "https://www.internazionale.it/oroscopo/2026/12/31/vergine-31-dicembre-2026-6-gennaio-2027",
-   "source": "Internazionale",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-31T11:03:10+01:00"
-  },
-  {
-   "id": "f2ff648fe744",
-   "title": "Leone",
-   "summary": "I girasoli giovani sono eliotropi: nel corso della... Leggi",
-   "image": "https://static.internazionale.it/assets/img/internazionale-icon.png",
-   "url": "https://www.internazionale.it/oroscopo/2026/12/31/leone-31-dicembre-2026-6-gennaio-2027",
-   "source": "Internazionale",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-31T11:02:49+01:00"
-  },
-  {
-   "id": "0d65ec778816",
-   "title": "Cancro",
-   "summary": "Il dono di sostenere e incoraggiare gli altri è uno... Leggi",
-   "image": "https://static.internazionale.it/assets/img/internazionale-icon.png",
-   "url": "https://www.internazionale.it/oroscopo/2026/12/31/cancro-31-dicembre-2026-6-gennaio-2027",
-   "source": "Internazionale",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-31T11:02:22+01:00"
-  },
-  {
-   "id": "4a91d16be891",
-   "title": "Gemelli",
-   "summary": "Prevedo che, in un momento imprecisato del 2027, un... Leggi",
-   "image": "https://static.internazionale.it/assets/img/internazionale-icon.png",
-   "url": "https://www.internazionale.it/oroscopo/2026/12/31/gemelli-31-dicembre-2026-6-gennaio-2027",
-   "source": "Internazionale",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-31T11:02:02+01:00"
-  },
-  {
-   "id": "6dc76575bd44",
-   "title": "Toro",
-   "summary": "Dopo aver sperimentato le abitudini moderne della civiltà... Leggi",
-   "image": "https://static.internazionale.it/assets/img/internazionale-icon.png",
-   "url": "https://www.internazionale.it/oroscopo/2026/12/31/toro-31-dicembre-2026-6-gennaio-2027",
-   "source": "Internazionale",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-31T11:01:35+01:00"
-  },
-  {
-   "id": "2a1b7f02c09f",
-   "title": "Ariete",
-   "summary": "I pioppi tremuli più grandi del mondo non sono alberi... Leggi",
-   "image": "https://static.internazionale.it/assets/img/internazionale-icon.png",
-   "url": "https://www.internazionale.it/oroscopo/2026/12/31/ariete-31-dicembre-2026-6-gennaio-2027",
-   "source": "Internazionale",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-31T11:00:55+01:00"
   },
   {
    "id": "10b07b7e5c01",
@@ -2092,17 +2114,6 @@
    "published_at": "2026-12-31T08:44:00+00:00"
   },
   {
-   "id": "8a3c07aaa831",
-   "title": "L’escalation russa in Europa: Putin più debole e più pericoloso",
-   "summary": "Missili, droni, sabotaggi e minacce nucleari: a che punto è l'escalation russa in Europa, come reagiscono NATO e governi europei e cosa vuole Putin.",
-   "image": "https://www.valigiablu.it/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-10.15.56-525x1024.jpeg",
-   "url": "https://www.valigiablu.it/escalation-russa-europa-putin-debole-pericoloso/",
-   "source": "Valigia Blu",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-31T08:41:34+00:00"
-  },
-  {
    "id": "5b1587cb564b",
    "title": "Agricoltura, Confeuro e Labor rafforzano presenza in Puglia",
    "summary": "Le parole del presidente nazionale di Confeuro, Andrea Tiso, e della presidente nazionale del patronato Labor, Carmela Tiso",
@@ -2112,17 +2123,6 @@
    "category": "Economia",
    "zone": "Salento",
    "published_at": "2026-12-31T09:35:00+01:00"
-  },
-  {
-   "id": "7f6dcc9223e6",
-   "title": "Ecuador, jet militare esce di pista e si schianta su una casa: almeno 2 morti",
-   "summary": "Due militari sono morti e altre tre persone sono rimaste ferite dopo che un jet dell'Aeronautica militare ecuadoriana si è schiantato nei pressi dell'aeroporto di Mariscal La Mar, a Cuenca. Secondo q…",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/31/082615186-b3c91250-e57c-4f2d-b130-5998fa76173f.jpg",
-   "url": "https://www.tgcom24.mediaset.it/2026/video/ecuador-jet-militare-incidente-feriti_120718591-02k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2026-12-31T08:24:00+00:00"
   },
   {
    "id": "957660319984",
@@ -4406,37 +4406,37 @@
   {
    "source": "Corriere Salentino",
    "ok": true,
-   "last_ok": "2026-12-31T22:21:41.245619+00:00",
+   "last_ok": "2027-01-01T02:56:30.556261+00:00",
    "error": null
   },
   {
    "source": "TeleRama News",
    "ok": true,
-   "last_ok": "2026-12-31T22:21:41.245619+00:00",
+   "last_ok": "2027-01-01T02:56:30.556261+00:00",
    "error": null
   },
   {
    "source": "LecceNews24",
    "ok": true,
-   "last_ok": "2026-12-31T22:21:41.245619+00:00",
+   "last_ok": "2027-01-01T02:56:30.556261+00:00",
    "error": null
   },
   {
    "source": "LeccePrima",
    "ok": true,
-   "last_ok": "2026-12-31T22:21:41.245619+00:00",
+   "last_ok": "2027-01-01T02:56:30.556261+00:00",
    "error": null
   },
   {
    "source": "LecceSette",
    "ok": true,
-   "last_ok": "2026-12-31T22:21:41.245619+00:00",
+   "last_ok": "2027-01-01T02:56:30.556261+00:00",
    "error": null
   },
   {
    "source": "BrindisiReport",
    "ok": true,
-   "last_ok": "2026-12-31T22:21:41.245619+00:00",
+   "last_ok": "2027-01-01T02:56:30.556261+00:00",
    "error": null
   },
   {
@@ -4448,43 +4448,43 @@
   {
    "source": "Valigia Blu",
    "ok": true,
-   "last_ok": "2026-12-31T22:21:41.245619+00:00",
+   "last_ok": "2027-01-01T02:56:30.556261+00:00",
    "error": null
   },
   {
    "source": "IrpiMedia",
    "ok": true,
-   "last_ok": "2026-12-31T22:21:41.245619+00:00",
+   "last_ok": "2027-01-01T02:56:30.556261+00:00",
    "error": null
   },
   {
    "source": "Altreconomia",
    "ok": true,
-   "last_ok": "2026-12-31T22:21:41.245619+00:00",
+   "last_ok": "2027-01-01T02:56:30.556261+00:00",
    "error": null
   },
   {
    "source": "Openpolis",
    "ok": true,
-   "last_ok": "2026-12-31T22:21:41.245619+00:00",
+   "last_ok": "2027-01-01T02:56:30.556261+00:00",
    "error": null
   },
   {
    "source": "Internazionale",
    "ok": true,
-   "last_ok": "2026-12-31T22:21:41.245619+00:00",
+   "last_ok": "2027-01-01T02:56:30.556261+00:00",
    "error": null
   },
   {
    "source": "TGCOM24",
    "ok": true,
-   "last_ok": "2026-12-31T22:21:41.245619+00:00",
+   "last_ok": "2027-01-01T02:56:30.556261+00:00",
    "error": null
   },
   {
    "source": "Il Fatto Quotidiano",
    "ok": true,
-   "last_ok": "2026-12-31T22:21:41.245619+00:00",
+   "last_ok": "2027-01-01T02:56:30.556261+00:00",
    "error": null
   }
  ]
