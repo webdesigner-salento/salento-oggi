@@ -1,6 +1,512 @@
 {
- "updated_at": "2027-01-02T03:48:59.352932+00:00",
+ "updated_at": "2027-01-02T10:55:57.032490+00:00",
  "items": [
+  {
+   "id": "0da76d34f768",
+   "title": "Presicce-Acquarica, blitz antidroga dei Carabinieri: due arresti per spaccio",
+   "summary": "Due arresti per droga nel Basso Salento, dove i Carabinieri hanno intensificato i controlli contro lo spaccio di sostanze stupefacenti. L'intervento è stato eseguito a Presicce-Acquarica dai...",
+   "image": "https://slyvi-tstorage.fra1.digitaloceanspaces.com/l100750213320_tml668590913281_482245629141_1798886699461979.jpg",
+   "url": "https://www.leccesette.it/news/104211058182/presicce-acquarica-blitz-antidroga-dei-carabinieri-due-arresti-per-spaccio",
+   "source": "LecceSette",
+   "category": "Cronaca",
+   "zone": "Lecce",
+   "published_at": "2027-01-02T11:45:46+01:00"
+  },
+  {
+   "id": "5cec0269bc1e",
+   "title": "Ci risiamo. Trump ricomincia la guerra in Iran senza prove e senza un obiettivo chiaro",
+   "summary": "Trump ricomincia la guerra in Iran con Israele. La sorte di Khamenei, le prove che mancano sulla minaccia imminente e le critiche all'attacco.",
+   "image": "https://www.valigiablu.it/wp-content/uploads/2027/01/attacco-usa-israele-iran-819x1024.jpeg",
+   "url": "https://www.valigiablu.it/trump-guerra-iran-senza-prove-cosa-sappiamo/",
+   "source": "Valigia Blu",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2027-01-02T10:45:17+00:00"
+  },
+  {
+   "id": "ff541b3a3390",
+   "title": "Usa-Israele attaccano l'Iran e mandano in tilt i voli nel Golfo Persico: a rischio rientro 35mila italiani",
+   "summary": "Se ci fosse una escalation del conflitto, lo stop degli aeroporti sarebbe così grande a tal punto da bloccare quasi del tutto i flussi. Le prossime ore saranno decisive",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2027/01/02/092115726-a7f2bc50-5fb0-4b06-8612-9e9c797a3b3c.jpg",
+   "url": "https://www.tgcom24.mediaset.it/mondo/attacchi-usa-iran-voli-italiani-rientro-a-rischio_120773893-202702k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2027-01-02T10:43:56+00:00"
+  },
+  {
+   "id": "8f8e335e20c6",
+   "title": "“A.R.T. – Arte. Rispetto. Trasformazione.”: altri due appuntamenti per le donne domani a Palazzo Turrisi",
+   "summary": "LECCE – Due appuntamenti domani, domenica 3 gennaio, per “A.R.T. – Arte. Rispetto. Trasformazione.”, rassegna a ingresso libero che utilizza musica, teatro, mostre, laboratori e performance contro la…",
+   "image": null,
+   "url": "https://www.corrieresalentino.it/2027/01/a-r-t-arte-rispetto-trasformazione-altri-due-appuntamenti-per-le-donne-domani-a-palazzo-turrisi/",
+   "source": "Corriere Salentino",
+   "category": "Cultura",
+   "zone": "Lecce",
+   "published_at": "2027-01-02T10:43:55+00:00"
+  },
+  {
+   "id": "43fa6ad9f93c",
+   "title": "Usa e Israele attaccano l'Iran, colpito anche l'impianto nucleare di Fordow | Teheran assicura: \"Mojtaba Khamenei è vivo\" | E minaccia: \"Nostra risposta sarà schiacciante\" | Droni sulle ambasciate americane a Riad e Baghdad",
+   "summary": "Il presidente americano Donald Trump ha spiegato che Teheran \"voleva colpire funzionari Usa e spargere fentanyl sui grandi centri abitati\". A Dubai morto un cittadino indiano per detriti proiettile i…",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2027/01/02/001402921-7980f12a-e9c9-4a13-b939-07e1e6373f19.jpg",
+   "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-1-gennaio_120738693-202702k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2027-01-02T10:35:38+00:00"
+  },
+  {
+   "id": "948ebbedd08e",
+   "title": "Fede e tradizione, successo per la quinta edizione del Presepe Vivente",
+   "summary": "",
+   "image": "https://wp.trnews.it/wp-content/uploads/2027/01/989965975_3228382820699382_4551546629135509126_n-e1798885380478-1024x727.jpg",
+   "url": "https://trnews.it/2027/01/02/fede-e-tradizione-successo-per-la-quinta-edizione-del-presepe-vivente",
+   "source": "TeleRama News",
+   "category": "Eventi",
+   "zone": "Lecce",
+   "published_at": "2027-01-02T10:23:47+00:00"
+  },
+  {
+   "id": "66a83c1bc6c5",
+   "title": "La provincia di Brindisi compie cento anni: al via un 2027 di celebrazioni ed eventi culturali",
+   "summary": "Sarà un anno dedicato alla memoria, alla cultura e alla partecipazione nel quale coinvolgere cittadini, istituzioni, associazioni, scuole e nuove generazioni affinché questa ricorrenza diventi un pat…",
+   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/65208389870845/provincia-di-brindisi.jpeg",
+   "url": "https://www.brindisireport.it/attualita/provincia-brindisi-compie-cento-anni-2027-celebrazioni-eventi-culturali.html",
+   "source": "BrindisiReport",
+   "category": "Altro",
+   "zone": "Brindisi",
+   "published_at": "2027-01-02T11:22:00+01:00"
+  },
+  {
+   "id": "2f645cb3c943",
+   "title": "Guerra Iran, petrolio verso i 100 dollari | Perché questa volta la guerra rischia di costarci ancora di più",
+   "summary": "Le riserve strategiche degli Stati Uniti sono ai minimi storici e i depositi europei di gas sono pieni poco più della metà. Quanto siamo preparati a un nuovo shock energetico?",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2027/01/02/084149915-36116bce-ad81-453c-b49b-c8e13f2f4950.jpg",
+   "url": "https://www.tgcom24.mediaset.it/tgcomlab/focus/guerra-iran-petrolio-rialzi-gas-economia_120773679-202702k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2027-01-02T10:18:02+00:00"
+  },
+  {
+   "id": "f046b0fc72c1",
+   "title": "Trasporti, previsti dieci nuovi bus elettrici a Lecce: investimento da oltre 7 milioni di euro",
+   "summary": "La Regione Puglia completa tramite Consip l’acquisto di 112 nuovi mezzi: 96 autobus a metano per i collegamenti extraurbani e sedici dotati di dispositivo di ricarica, i più destinati al capoluogo sa…",
+   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/46320393893957/3-196.jpg",
+   "url": "https://www.lecceprima.it/green/mobilita/dieci-nuovi-bus-elettrici-lecce.html",
+   "source": "LeccePrima",
+   "category": "Altro",
+   "zone": "Lecce",
+   "published_at": "2027-01-02T11:17:58+01:00"
+  },
+  {
+   "id": "d0ce280fe139",
+   "title": "Attacchi Usa-Iran, la difesa aerea si attiva nei cieli di Dubai",
+   "summary": "A Dubai, negli Emirati Arabi Uniti, nella notte sono andate in scena attività di difesa aerea nell'ambito degli attacchi condotti verso l'Iran. Secondo le informazioni locali, una persona è morta e c…",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2027/01/02/095956003-d3e1955b-4fc8-4471-8471-ae3b0db76997.jpg",
+   "url": "https://www.tgcom24.mediaset.it/2027/video/dubai-attacco-usa-iran-difesa-aerea-detriti-feriti_120775118-02k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2027-01-02T10:13:00+00:00"
+  },
+  {
+   "id": "d6441f733b94",
+   "title": "Iraq: densa colonna di fumo a Irbil, macerie a Karbala",
+   "summary": "",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2027/01/02/081733222-8a091708-affe-4f07-91bd-ebf7ef69b492.jpg",
+   "url": "https://www.tgcom24.mediaset.it/2027/video/iraq-densa-colonna-di-fumo-a-irbil-esplosioni-a-karbala_120773015-02k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2027-01-02T09:55:46+00:00"
+  },
+  {
+   "id": "07fdd8bddfe9",
+   "title": "Serie C: spazio alla prima giornata di ritorno",
+   "summary": "",
+   "image": "https://wp.trnews.it/wp-content/uploads/2025/09/serie-c-1024x576.png",
+   "url": "https://trnews.it/2027/01/02/serie-c-spazio-alla-prima-giornata-di-ritorno",
+   "source": "TeleRama News",
+   "category": "Sport",
+   "zone": "Lecce",
+   "published_at": "2027-01-02T09:51:00+00:00"
+  },
+  {
+   "id": "f0faec446f07",
+   "title": "Domenica 3 gennaio Dalen da Nuvole al Castello De’ Monti",
+   "summary": "CORIGLIANO D’OTRANTO (Lecce) – Domenica 3 gennaio alle 21:00 (ingresso libero | info e prenotazioni 3343429268) da Nuvole, bistrot e cocktail bar sulle terrazze del Castello De’ Monti di Corigliano d…",
+   "image": null,
+   "url": "https://www.corrieresalentino.it/2027/01/domenica-3-gennaio-dalen-da-nuvole-al-castello-de-monti/",
+   "source": "Corriere Salentino",
+   "category": "Eventi",
+   "zone": "Lecce",
+   "published_at": "2027-01-02T09:47:31+00:00"
+  },
+  {
+   "id": "fb104f910640",
+   "title": "Operazione antidroga a Presicce-Acquarica, due arresti dei Carabinieri nel basso Salento",
+   "summary": "Controlli notturni dei Carabinieri a Presicce-Acquarica: arrestati due uomini del basso Salento per presunta detenzione ai fini di spaccio, sequestrati stupefacenti e contanti.",
+   "image": null,
+   "url": "https://www.leccenews24.it/cronaca/arresti-droga-presicce-acquarica-carabinieri-salento.htm",
+   "source": "LecceNews24",
+   "category": "Cronaca",
+   "zone": "Lecce",
+   "published_at": "2027-01-02T09:46:15+00:00"
+  },
+  {
+   "id": "681421212c82",
+   "title": "San Pietro Vernotico si prepara ad accogliere i Re Magi: corteo storico e calza della Befana per chiudere le festività",
+   "summary": "SAN PIETRO VERNOTICO – La comunità di San Pietro Vernotico si appresta a vivere l’ultimo grand…",
+   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/60562478989172/piazza-del-popolo-san-pietro-natale-2026.jpg",
+   "url": "https://www.brindisireport.it/eventi/san-pietro-vernotico-prepara-accogliere-re-magi-corteo-storico-calza-befana-per-chiudere-le-festivita.html",
+   "source": "BrindisiReport",
+   "category": "Eventi",
+   "zone": "Brindisi",
+   "published_at": "2027-01-02T10:44:00+01:00"
+  },
+  {
+   "id": "318fc4328a14",
+   "title": "Beccati dai carabinieri con la droga addosso, in due finiscono agli arresti domiciliari",
+   "summary": "PRESICCE-ACQUARICA (Lecce) – Nella lotta allo spaccio di stupefacenti, i carabinieri hanno arrestato due persone. Prosegue senza sosta l’azione di contrasto allo spaccio di sostanze stupefacenti su t…",
+   "image": null,
+   "url": "https://www.corrieresalentino.it/2027/01/beccati-dai-carabinieri-con-la-droga-addosso-in-due-finiscono-agli-arresti-domiciliari/",
+   "source": "Corriere Salentino",
+   "category": "Cronaca",
+   "zone": "Lecce",
+   "published_at": "2027-01-02T09:36:39+00:00"
+  },
+  {
+   "id": "521614c45a3c",
+   "title": "Cocaina ed eroina pronte per lo spaccio nel basso Salento: in due in manette",
+   "summary": "Fermati dai carabinieri di Tricase a bordo di un'auto, un 45enne e un 55enne, rispettivamente di Presicce Acquarica e Racale, sono stati trovati con dosi droga e contanti. Dopo le perquisizioni domic…",
+   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/38870165661053/img-20270102-wa0002.jpg",
+   "url": "https://www.lecceprima.it/cronaca/arresti-spaccio-droga-presicce-acquarica-2-gennaio-2027.html",
+   "source": "LeccePrima",
+   "category": "Cronaca",
+   "zone": "Lecce",
+   "published_at": "2027-01-02T10:33:56+01:00"
+  },
+  {
+   "id": "f1aab5450698",
+   "title": "Cuore amico per Isabel: tre anni e un sorriso che scioglie il cuore",
+   "summary": "",
+   "image": "https://wp.trnews.it/wp-content/uploads/2027/01/maxresdefault-1-1024x576.jpg",
+   "url": "https://trnews.it/2027/01/02/cuore-amico-per-isabel-tre-anni-e-un-sorriso-che-scioglie-il-cuore",
+   "source": "TeleRama News",
+   "category": "Altro",
+   "zone": "Lecce",
+   "published_at": "2027-01-02T09:22:39+00:00"
+  },
+  {
+   "id": "0d6713828787",
+   "title": "\"Cosa desideri per il 2027?\": le risposte degli anziani",
+   "summary": "",
+   "image": "https://wp.trnews.it/wp-content/uploads/2027/01/maxresdefault-1024x576.jpg",
+   "url": "https://trnews.it/2027/01/02/cosa-desideri-per-il-2027-le-risposte-degli-anziani",
+   "source": "TeleRama News",
+   "category": "Altro",
+   "zone": "Lecce",
+   "published_at": "2027-01-02T09:20:10+00:00"
+  },
+  {
+   "id": "34bdbc67e5a2",
+   "title": "Lecce, allerta gialla per vento forte: chiusi parchi e Villa Comunale",
+   "summary": "allerta gialla per rischio vento su Lecce e sul territorio interessato dall’avviso di Protezione civile, con validità dalle ore 3 di sabato 2 gennaio 2027 per le successive 17 ore.Sono previsti...",
+   "image": "https://slyvi-tstorage.fra1.digitaloceanspaces.com/l100750213320_tml668590913281_444362675413_1795366309657793.png",
+   "url": "https://www.leccesette.it/news/379088965126/lecce-allerta-gialla-per-vento-forte-chiusi-parchi-e-villa-comunale",
+   "source": "LecceSette",
+   "category": "Cronaca",
+   "zone": "Lecce",
+   "published_at": "2027-01-02T10:09:15+01:00"
+  },
+  {
+   "id": "11a4bb30e792",
+   "title": "Corruzione, falsi e protesi all’Asl di Lecce: chiuse indagini preliminari per 11, anche un brindisino",
+   "summary": "Assunzioni di parenti, biglietti di Serie A, contanti, buoni benzina e due caciocavalli tra le presunte utilità contestate dalla Procura di Lecce. L’inchiesta, portata avanti dalla guardia di finanza…",
+   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/28023299403758/gdf-tributaria-1.jpg",
+   "url": "https://www.brindisireport.it/attualita/corruzione-falsi-protesi-asl-lecce-chiuse-indagini-preliminari-undici.html",
+   "source": "BrindisiReport",
+   "category": "Altro",
+   "zone": "Lecce",
+   "published_at": "2027-01-02T10:08:00+01:00"
+  },
+  {
+   "id": "8dc15a9c1901",
+   "title": "Truffatori prosciugano il conto dell'associazione che aiuta i bambini malati di tumore",
+   "summary": "Svuotati il conto dell'Associazione Genitori della Pediatria dell'Istituto dei Tumori di Milano e quello del tesoriere dopo un falso messaggio della banca",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/31/182118510-ea079852-139d-4806-8f50-c29e18319957.jpg",
+   "url": "https://www.tgcom24.mediaset.it/cronaca/milano-truffatori-svuotano-conto-associazione-bambini-malati-tumore_120735408-202602k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2027-01-02T09:00:00+00:00"
+  },
+  {
+   "id": "e87e5fe8ba02",
+   "title": "Oggi alle 15:30 su Tele Rama Sport Club",
+   "summary": "",
+   "image": "https://wp.trnews.it/wp-content/uploads/2026/10/Sport-Club-2.jpg",
+   "url": "https://trnews.it/2027/01/02/oggi-alle-1530-su-tele-rama-sport-club-2",
+   "source": "TeleRama News",
+   "category": "Sport",
+   "zone": "Salento",
+   "published_at": "2027-01-02T08:51:38+00:00"
+  },
+  {
+   "id": "daeed0d13c39",
+   "title": "BASKET C, Monteroni ospita Foggia per la prima del 2027",
+   "summary": "",
+   "image": "https://wp.trnews.it/wp-content/uploads/2027/01/a070ea95-84f1-49a3-a6c2-8f3f31455856-768x1024.jpg",
+   "url": "https://trnews.it/2027/01/02/basket-c-monteroni-ospita-foggia-per-la-prima-del-2027",
+   "source": "TeleRama News",
+   "category": "Sport",
+   "zone": "Salento",
+   "published_at": "2027-01-02T08:44:16+00:00"
+  },
+  {
+   "id": "df60ca4eedc4",
+   "title": "Un anno di emozioni giallorosse col Corriere Salentino",
+   "summary": "Un 2026 ricco di emozioni giallorosse attraverso il racconto, passo dopo passo, del Corriere Salentino per tutto l’anno.",
+   "image": null,
+   "url": "https://www.corrieresalentino.it/2027/01/un-anno-di-emozioni-giallorosse-col-corriere-salentino/",
+   "source": "Corriere Salentino",
+   "category": "Sport",
+   "zone": "Salento",
+   "published_at": "2027-01-02T08:17:11+00:00"
+  },
+  {
+   "id": "d43d4b77262d",
+   "title": "Ucraina, finita la tregua scattano subito le sirene a Kiev | Mosca: \"Abbattuti 91 droni sulla Russia\"",
+   "summary": "Accuse incrociate tra i due schieramenti a pochi giorni dalla prossima tregua in programma per il 6 e 7 gennaio, in occasione del Natale ortodosso",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2027/01/02/080524551-6544221d-069b-4d2e-8466-0b24ba9c9828.jpg",
+   "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-2-gennaio-2027_120773011-202702k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2027-01-02T08:13:23+00:00"
+  },
+  {
+   "id": "a610e97f5f87",
+   "title": "Pancia gonfia, colon irritabile, pesantezza: rimedi alimentari",
+   "summary": "Ne parla Stefano Faggiano, biologo nutrizionista presso la Clinica Petrucciani di Lecce",
+   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/6354271856468/pexels-cottonbro-5712686.jpg",
+   "url": "https://www.lecceprima.it/salute/esperto-su-salute-pancia-gonfia-2-gennaio-2027.html",
+   "source": "LeccePrima",
+   "category": "Salute",
+   "zone": "Taranto",
+   "published_at": "2027-01-02T09:09:56+01:00"
+  },
+  {
+   "id": "3ce0601e8ab1",
+   "title": "“Cento anni di Brindisi capoluogo, una storia che appartiene a tutti noi”",
+   "summary": "Riceviamo e pubblichiamo un intervento di Francesco Cannalire, segretario del Partito democratico e consigliere comunale di opposizione del Comune di Brindisi, sul centenario della nascita della Prov…",
+   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/30593615077528/brindisi-panoramica-2.jpg",
+   "url": "https://www.brindisireport.it/attualita/cento-anni-brindisi-capoluogo-storia-appartiene-tutti-noi.html",
+   "source": "BrindisiReport",
+   "category": "Altro",
+   "zone": "Brindisi",
+   "published_at": "2027-01-02T09:04:00+01:00"
+  },
+  {
+   "id": "ab454f3499eb",
+   "title": "Lecce, a Como per ripartire: Calabro studia le mosse, dubbi tra 3-5-2 e 4-3-3",
+   "summary": "Il 2027 del Lecce comincia da Como, con una trasferta particolarmente impegnativa e soprattutto con una nuova guida tecnica in panchina. Domenica 3 gennaio, alle 15, allo stadio Sinigaglia, i giallor…",
+   "image": null,
+   "url": "https://www.corrieresalentino.it/2027/01/lecce-a-como-per-ripartire-calabro-studia-le-mosse-dubbi-tra-3-5-2-e-4-3-3/",
+   "source": "Corriere Salentino",
+   "category": "Sport",
+   "zone": "Lecce",
+   "published_at": "2027-01-02T07:56:25+00:00"
+  },
+  {
+   "id": "9ae661c11d82",
+   "title": "Como – Lecce: giallorossi per la 15esima volta su campo-tabù dei lariani, mai vinto",
+   "summary": "Per la 17esima giornata il Lecce ritorna, dopo dieci mesi, al vecchio stadio “Giuseppe Sinigaglia” di Como (fu voluto dal duce Benito Mussolini e fu inaugurato nel 1927; negli ultimi cinquant’anni ha…",
+   "image": null,
+   "url": "https://www.corrieresalentino.it/2027/01/como-lecce-giallorossi-per-la-15esima-volta-su-campo-tabu-dei-lariani-mai-vinto/",
+   "source": "Corriere Salentino",
+   "category": "Sport",
+   "zone": "Lecce",
+   "published_at": "2027-01-02T07:53:54+00:00"
+  },
+  {
+   "id": "cc2aa488ebc8",
+   "title": "L’arbitro di Como – Lecce, fischia Doveri per la 19esima volta con i giallorossi",
+   "summary": "La partita sarà arbitrata dal Signor Daniele DOVERI della Sezione A.I.A. di Roma 1, della quale è anche presidente dal dicembre 2021. L’arbitro DOVERI ha 49 anni. Ẻ nato il 10 dicembre 1977 a Volterr…",
+   "image": null,
+   "url": "https://www.corrieresalentino.it/2027/01/larbitro-di-como-lecce-fischia-doveri-per-la-19esima-volta-con-i-giallorossi/",
+   "source": "Corriere Salentino",
+   "category": "Sport",
+   "zone": "Lecce",
+   "published_at": "2027-01-02T07:50:58+00:00"
+  },
+  {
+   "id": "2a4715f73797",
+   "title": "Hacker, in un anno 9mila attacchi in tutta Italia: scattati 50mila alert",
+   "summary": "Secondo i dati della polizia postale sono state complessivamente denunciate 139 persone, con 4 arresti e 51 perquisizioni",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2027/01/02/073331287-a36a3f1b-77bb-48f9-8830-e993816385c4.jpg",
+   "url": "https://www.tgcom24.mediaset.it/cronaca/hacker-attacchi-italia_120772445-202702k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2027-01-02T07:45:49+00:00"
+  },
+  {
+   "id": "129e4a075ccd",
+   "title": "\"Vera alleanza\" dopo \"Furia Epica\", com'è nata la nuova offensiva contro l'Iran",
+   "summary": "Benché annunciato da tempo, il raid congiunto di Usa e Israele è stato pianificato in gran segreto: lo stallo nelle trattative nucleari e la ripresa dei traffici a Hormuz tra le motivazioni dell'inte…",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2027/01/02/071236872-3cbf0408-145e-470a-965b-39c670afa08f.jpg",
+   "url": "https://www.tgcom24.mediaset.it/mondo/vera-alleanza-offensiva-iran_120772444-202702k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2027-01-02T07:16:57+00:00"
+  },
+  {
+   "id": "57f138142eac",
+   "title": "“Cisternino raccontata”: un viaggio tra storia, architettura e memoria del borgo",
+   "summary": "CISTERNINO - Un percorso tra storia, architettura, arte e memoria per riscoprire il patrimonio cult…",
+   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/55336114618412/palazzo-lagravinese.jpg",
+   "url": "https://www.brindisireport.it/eventi/cisternino-raccontata-viaggio-storia-architettura-memoria-borgo.html",
+   "source": "BrindisiReport",
+   "category": "Eventi",
+   "zone": "Brindisi",
+   "published_at": "2027-01-02T08:15:00+01:00"
+  },
+  {
+   "id": "db00ea364e58",
+   "title": "Food blogger in vetrina: Torta al cioccolato farcita con Nutella e mascarpone di Luisa Amenta",
+   "summary": "L’appuntamento infrasettimanale con la rubrica “Food blogger in vetrina” ospita il blog Paprica e Cannella http://www.papricaecannella.com/ di Luisa Amenta, che oggi ci proporrà la sua ricetta della…",
+   "image": "https://www.corrieresalentino.it/wp-content/uploads/2018/02/8CED813E-BA5A-4A16-ADFC-EE44B2414937-400x267.jpeg",
+   "url": "https://www.corrieresalentino.it/2027/01/278729/",
+   "source": "Corriere Salentino",
+   "category": "Altro",
+   "zone": "Salento",
+   "published_at": "2027-01-02T07:00:54+00:00"
+  },
+  {
+   "id": "eb273fed4a06",
+   "title": "Energie in gioco: il coraggio di mettersi in gioco",
+   "summary": "Venerdì 8 gennaio, alle ore 18.00, presso la Libreria OgniBene, Stefania Quarta presenterà il suo libro Energie in gioco, in dialogo con Simona Cleopazzo. Odi i lunedì? Inizi le frasi con «Io sono co…",
+   "image": null,
+   "url": "https://www.corrieresalentino.it/2027/01/energie-in-gioco-il-coraggio-di-mettersi-in-gioco/",
+   "source": "Corriere Salentino",
+   "category": "Cultura",
+   "zone": "Salento",
+   "published_at": "2027-01-02T07:00:44+00:00"
+  },
+  {
+   "id": "c9224dcf7b40",
+   "title": "Iran, soccorritori setacciano le macerie alla ricerca di vittime",
+   "summary": "Le squadre di soccorso iraniane setacciano le macerie alla ricerca di vittime in seguito agli attacchi in diverse città dell’Iran",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2027/01/02/061652075-908d4de3-8749-48ad-8956-5c2275361610.jpg",
+   "url": "https://www.tgcom24.mediaset.it/2027/video/iran-soccorritori-setacciano-le-macerie-alla-ricerca-di-vittime_120771890-02k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2027-01-02T06:58:24+00:00"
+  },
+  {
+   "id": "16394d657f61",
+   "title": "Riflessi di fuoco sulle onde: l’abbraccio del crepuscolo alla Torre di San Tommaso",
+   "summary": "Lo scatto di un lettore da Torre Lapillo",
+   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/14408902873676/1000323161.jpg",
+   "url": "https://www.lecceprima.it/speciale/foto-giorno/foto-del-giorno-torre-lapillo-2-gennaio-2027.html",
+   "source": "LeccePrima",
+   "category": "Altro",
+   "zone": "Salento",
+   "published_at": "2027-01-02T07:41:34+01:00"
+  },
+  {
+   "id": "f6021556370d",
+   "title": "L’almanacco di oggi 2 gennaio",
+   "summary": "Il Santo del giorno: San Basilio. Il proverbio di Mesciu Ronzu: Tutti de na ventre… no tutti de na mente. Significato: Tutti dalla stesso grembo ma non tutti con la stessa mente. – Sono nati in quest…",
+   "image": null,
+   "url": "https://www.corrieresalentino.it/2027/01/lalmanacco-di-oggi-2-gennaio/",
+   "source": "Corriere Salentino",
+   "category": "Altro",
+   "zone": "Salento",
+   "published_at": "2027-01-02T06:40:18+00:00"
+  },
+  {
+   "id": "4449b2df2189",
+   "title": "Iran, diffuso dalle forze statunitensi il video dell'attacco con la bomba Moab",
+   "summary": "Il Comando Centrale degli Stati Uniti (CENTCOM) ha diffuso un video che, a suo dire, mostra le forze statunitensi colpire in modo “aggressivo” obiettivi militari iraniani. Il CENTCOM ha reso noto sui…",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2027/01/02/063535564-d42152a8-0f8c-41b2-aa54-ce809a6b25d4.jpg",
+   "url": "https://www.tgcom24.mediaset.it/2027/video/diffuso-dalle-forze-statunitensi-il-video-dell-attacco-agli-obiettivi-militari-iraniani-_120772443-02k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2027-01-02T06:35:00+00:00"
+  },
+  {
+   "id": "85f272b3981a",
+   "title": "Corruzione, falsi e protesi all’Asl di Lecce: chiuse le indagini preliminari per undici",
+   "summary": "Assunzioni di parenti, biglietti di Serie A, contanti, buoni benzina e due caciocavalli tra le presunte utilità contestate dalla Procura di Lecce. L’inchiesta, portata avanti dalla guardia di finanza…",
+   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/8113847351506/gdf-tributaria-1.jpg",
+   "url": "https://www.lecceprima.it/cronaca/corruzione-lecce-asl.html",
+   "source": "LeccePrima",
+   "category": "Cronaca",
+   "zone": "Lecce",
+   "published_at": "2027-01-02T07:30:00+01:00"
+  },
+  {
+   "id": "735ad7fd3e3e",
+   "title": "Fondi europei, la Puglia certifica 777 milioni di spesa a fine anno",
+   "summary": "Risorse per imprese, acqua, sanità, istruzione e servizi sociali. \"Le risorse europee qui diventano sviluppo vero e interventi reali che puntano a migliorare la qualità della vita di tutti i cittadin…",
+   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/16859972734222/antonio-decaro-6.jpeg",
+   "url": "https://www.brindisireport.it/attualita/fondi-europei-puglia-certifica-777-milioni-spesa-fine-anno-brindisi.html",
+   "source": "BrindisiReport",
+   "category": "Altro",
+   "zone": "Salento",
+   "published_at": "2027-01-02T07:26:00+01:00"
+  },
+  {
+   "id": "8c74ea44527b",
+   "title": "In un filmato dell'esercito israeliano il momento dell'attacco iniziale in Iran",
+   "summary": "",
+   "image": "https://img-prod.tgcom24.mediaset.it/images/2027/01/02/060915584-049824ba-2cfe-46a7-8122-f1fc1f3cc2e6.jpg",
+   "url": "https://www.tgcom24.mediaset.it/2027/video/in-un-filmato-dell-esercito-israeliano-il-momento-dell-attacco-iniziale-in-iran_120771887-02k.shtml",
+   "source": "TGCOM24",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2027-01-02T06:13:11+00:00"
+  },
+  {
+   "id": "55ee43d1bd98",
+   "title": "Perché a sedici anni si può lavorare ma non votare?",
+   "summary": "Se lo chiedono gli studenti francesi, che dopo mesi di proteste vogliono votare già alle presidenziali di aprile. La loro proposta divide giuristi e politici Leggi",
+   "image": "https://media.internazionale.it/images/2026/12/17/366641-hd.jpg",
+   "url": "https://www.internazionale.it/notizie/anna-franchin/2027/01/02/voto-francia-16-anni",
+   "source": "Internazionale",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2027-01-02T06:10:02+01:00"
+  },
+  {
+   "id": "73edb1427aa2",
+   "title": "La ricetta del giorno: Frittata di zucchine al forno",
+   "summary": "Ingredienti 4 uova 2 zucchine di medie dimensioni 50 gr di Parmigiano Reggiano grattugiato 50 gr di provola affumicata grattugiata Sale Pepe Procedimento In una coppa sbattere le uova; Aggiungere le…",
+   "image": null,
+   "url": "https://www.corrieresalentino.it/2027/01/la-ricetta-del-giorno-frittata-di-zucchine-al-forno/",
+   "source": "Corriere Salentino",
+   "category": "Altro",
+   "zone": "Salento",
+   "published_at": "2027-01-02T04:54:37+00:00"
+  },
+  {
+   "id": "917e44fc17f3",
+   "title": "Leggere Kafka a Kabul",
+   "summary": "Tra le donne afgane relegate in casa dai taliban si stanno diffondendo i gruppi di lettura online. Dove discutono di libri e di storie in cui si riconoscono Leggi",
+   "image": "https://media.internazionale.it/images/2026/12/28/367247-hd.jpg",
+   "url": "https://www.internazionale.it/notizie/2027/01/02/leggere-kafka-a-kabul",
+   "source": "Internazionale",
+   "category": "Altro",
+   "zone": "Italia",
+   "published_at": "2027-01-02T05:45:03+01:00"
+  },
   {
    "id": "c98f722a885e",
    "title": "Protesi e favori nell’Asl di Lecce: bufera su visite anticipate, biglietti dello stadio e…caciocavalli",
@@ -22,17 +528,6 @@
    "category": "Altro",
    "zone": "Italia",
    "published_at": "2027-01-02T02:09:00+00:00"
-  },
-  {
-   "id": "43fa6ad9f93c",
-   "title": "Usa e Israele hanno attaccato di nuovo l'Iran | Colpito il rifugio, giallo sulla sorte di Khamenei | Missili verso Israele, Dubai, Emirati e Baghdad",
-   "summary": "Il presidente americano Donald Trump ha spiegato che Teheran \"voleva colpire funzionari Usa e spargere fentanyl sui grandi centri abitati\". I Pasdaran: \"Stati Uniti e Israele non hanno raggiunto gli…",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2027/01/02/001402921-7980f12a-e9c9-4a13-b939-07e1e6373f19.jpg",
-   "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-1-gennaio_120738693-202702k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2027-01-02T02:03:00+00:00"
   },
   {
    "id": "d363787376a4",
@@ -134,6 +629,17 @@
    "published_at": "2027-01-01T23:05:00+00:00"
   },
   {
+   "id": "ba0cd98216be",
+   "title": "Notte di San Silvestro nel Leccese: auto, ville e «pupi» in fiamme",
+   "summary": "Notte di San Silvestro e prime ore del nuovo anno all’insegna del lavoro per i Vigili del Fuoco del Salento, impegnati in diversi interventi di soccorso su tutto il territorio. Già nella tarda serata…",
+   "image": null,
+   "url": "https://www.corrieresalentino.it/2027/01/notte-di-san-silvestro-nel-leccese-auto-ville-e-pupi-in-fiamme/",
+   "source": "Corriere Salentino",
+   "category": "Cronaca",
+   "zone": "Salento",
+   "published_at": "2027-01-01T22:59:29+00:00"
+  },
+  {
    "id": "25c49a6fe8b9",
    "title": "Cagliari, scontro auto-moto: morto centauro 49enne",
    "summary": "Inutili i tentativi di soccorso dei sanitari del 118: sul posto è stato dirottato anche un elicottero, ma per il 49enne non c'è stato nulla da fare",
@@ -143,6 +649,17 @@
    "category": "Altro",
    "zone": "Italia",
    "published_at": "2027-01-01T22:16:37+00:00"
+  },
+  {
+   "id": "c7794994a153",
+   "title": "Bullizzavano compagna di classe, a 12 anni. Non punibili ma giudice convoca studentesse prima di archiviare",
+   "summary": "GALLIPOLI (Lecce) – Avrebbero perseguitato, minacciato per strada e picchiato – dentro e fuori l’Istituto comprensivo statale Polo 2 di Gallipoli – una compagna di classe di soli 12 anni. L’età, pera…",
+   "image": null,
+   "url": "https://www.corrieresalentino.it/2027/01/bullizzavano-compagna-di-classe-a-12-anni-non-punibili-ma-giudice-convoca-studentesse-prima-di-archiviare/",
+   "source": "Corriere Salentino",
+   "category": "Cronaca",
+   "zone": "Lecce",
+   "published_at": "2027-01-01T22:04:40+00:00"
   },
   {
    "id": "a64bd00fe274",
@@ -970,17 +1487,6 @@
    "published_at": "2027-01-01T13:35:21+00:00"
   },
   {
-   "id": "6d8bb5814e49",
-   "title": "Fondi europei, la Puglia certifica 777 milioni di spesa a fine anno",
-   "summary": "La Regione Puglia chiude l’anno con una certificazione di spesa del Programma Regionale FESR-FSE+ 2021-2027 pari a 777,284 milioni di euro, di cui 667,842 milioni a valere sul Fondo Europeo di Svilup…",
-   "image": null,
-   "url": "https://www.corrieresalentino.it/2027/01/fondi-europei-la-puglia-certifica-777-milioni-di-spesa-a-fine-anno/",
-   "source": "Corriere Salentino",
-   "category": "Politica",
-   "zone": "Salento",
-   "published_at": "2027-01-01T13:34:28+00:00"
-  },
-  {
    "id": "53f063cbcb6c",
    "title": "Trasporti, la Regione Puglia completa l’acquisto di 112 nuovi autobus con oltre 40 milioni di euro",
    "summary": "Con l’accettazione, nella giornata di ieri, degli ultimi ordini di acquisto attraverso Consip, la centrale nazionale per gli acquisti della pubblica amministrazione, la Regione Puglia ha completato,…",
@@ -1410,17 +1916,6 @@
    "published_at": "2027-01-01T09:21:23+00:00"
   },
   {
-   "id": "ba0cd98216be",
-   "title": "Notte di San Silvestro nel Leccese: auto, ville e «pupi» in fiamme",
-   "summary": "Notte di San Silvestro e prime ore del nuovo anno all’insegna del lavoro per i Vigili del Fuoco del Salento, impegnati in diversi interventi di soccorso su tutto il territorio. Già nella tarda serata…",
-   "image": null,
-   "url": "https://www.corrieresalentino.it/2027/01/notte-di-san-silvestro-nel-leccese-auto-ville-e-pupi-in-fiamme/",
-   "source": "Corriere Salentino",
-   "category": "Cronaca",
-   "zone": "Salento",
-   "published_at": "2027-01-01T09:20:29+00:00"
-  },
-  {
    "id": "1db535afc7c3",
    "title": "Melissano, casa trasformata in uno “store” clandestino: sequestrati 337 botti illegali, marijuana e tabacchi",
    "summary": "MELISSANO (Lecce) – Una normale abitazione privata trasformata a tutti gli effetti in un vero e proprio “store” clandestino. È quanto hanno scoperto i militari della Tenenza della Guardia di Finanza…",
@@ -1443,15 +1938,15 @@
    "published_at": "2027-01-01T09:02:35+00:00"
   },
   {
-   "id": "7b3bd406264f",
-   "title": "Cuba, Raul Castro rompe il silenzio: “Supereremo tutti gli ostacoli”. Ma L’Avana si blinda: soldati e veicoli militari in strada",
-   "summary": "“Andremo avanti e supereremo tutti gli ostacoli”. Raul Castro ha rotto il silenzio dopo l’attacco militare degli Usa contro le installazioni militari a L’Avana. “Con la convinzione che un 2027 miglio…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2027/01/01/attacco-usa-cuba-avana-militari-notizie/8617218/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2027-01-01T08:42:47+00:00"
+   "id": "788b05a366dc",
+   "title": "Lecce, il bilancio del 2026. Un anno tra passione, sfide e aspettative",
+   "summary": "",
+   "image": "https://wp.trnews.it/wp-content/uploads/2026/08/maglia-lecce.jpg",
+   "url": "https://trnews.it/2027/01/01/lecce-il-bilancio-del-2026-un-anno-tra-passione-sfide-e-aspettative",
+   "source": "TeleRama News",
+   "category": "Sport",
+   "zone": "Lecce",
+   "published_at": "2027-01-01T09:02:28+00:00"
   },
   {
    "id": "cc143dae3f2a",
@@ -1520,50 +2015,6 @@
    "published_at": "2027-01-01T08:08:38+00:00"
   },
   {
-   "id": "464d4c8301e1",
-   "title": "Ti ricordi… Chia Boon Leong, la storia del piccoletto dai “piedi scintillanti” che fece impazzire 12mila persone senza segnare un gol",
-   "summary": "“Scintillante”, o magari “danzante”, meglio ancora. Chissà se lo sia stato il Capodanno di 102 anni fa a Singapore. Qualcosa di scintillante, in ogni caso, il 1925 lo ha portato. “Twinkletoes”, ovver…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2027/01/01/chia-boon-leong-twinkletoes-singapore-olimpiadi-notizie/8616985/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Sport",
-   "zone": "Italia",
-   "published_at": "2027-01-01T08:05:47+00:00"
-  },
-  {
-   "id": "e8e91a26afa3",
-   "title": "Lo sport nel 2027: dall’America’s Cup a Napoli ai Mondiali di volley e basket | Il calendario con tutte le date da segnare",
-   "summary": "Dopo le Olimpiadi di Milano-Cortina nel 2026, il grande evento sportivo italiano del 2027 sarà l’Americàs Cup a Napoli. In un anno senza Giochi e grandi eventi di calcio maschile, la scena se la pren…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2027/01/01/calendario-eventi-sport-2027-americas-cup-napoli-date-mondiali/8616247/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2027-01-01T08:05:44+00:00"
-  },
-  {
-   "id": "563b6953ad48",
-   "title": "Nel 2027 il tennis riscopre l’incertezza: senza Sinner e con i dubbi di Alcaraz, chi può prendersi la scena in Australia?",
-   "summary": "Il 2027 del tennis parte all’insegna dell’incertezza alla vigilia dell’Australian Open, primo Slam della stagione. Melbourne è lontano poco più di due settimane e la situazione al momento è la seguen…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2027/01/01/analisi-2027-tennis-incertezza-senza-sinner-dubbi-alcaraz-rivali-zverev-australian-open-djokovic-musetti/8616987/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2027-01-01T08:05:41+00:00"
-  },
-  {
-   "id": "7237380ce051",
-   "title": "Tajani auspica il “modello venezuelano” per Cuba, ma a Caracas Washington temporeggia sulle urne e gestisce il petrolio",
-   "summary": "La “transizione democratica sul modello venezuelano”, invocata dal ministro degli Esteri Antonio Tajani per L’Avana, non esiste. In termini concreti comporta una resa, come quella verificatasi il 3 g…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2027/01/01/tajani-auspica-il-modello-venezuelano-per-cuba-ma-a-caracas-washington-temporeggia-sulle-urne-e-gestisce-il-petrolio/8617153/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2027-01-01T08:03:07+00:00"
-  },
-  {
    "id": "58ae7a0f9bf0",
    "title": "Mercoledì 6 gennaio Secondo Pinocchio della Compagnia Burambò per la terza edizione di Briciole",
    "summary": "COLLEPASSO (Lecce) – Sino al 27 febbraio nel Teatro Auditorium della Scuola Primaria di via Giacomo Puccini a Collepasso, in provincia di Lecce, prosegue la terza edizione di Briciole, organizzata da…",
@@ -1586,83 +2037,6 @@
    "published_at": "2027-01-01T08:02:46+00:00"
   },
   {
-   "id": "788b05a366dc",
-   "title": "Lecce, il bilancio del 2026. Un anno tra passione, sfide e aspettative",
-   "summary": "",
-   "image": "https://wp.trnews.it/wp-content/uploads/2026/08/maglia-lecce.jpg",
-   "url": "https://trnews.it/2027/01/01/lecce-il-bilancio-del-2026-un-anno-tra-passione-sfide-e-aspettative",
-   "source": "TeleRama News",
-   "category": "Sport",
-   "zone": "Lecce",
-   "published_at": "2027-01-01T08:02:28+00:00"
-  },
-  {
-   "id": "cea3287c9646",
-   "title": "A Firenze la Chiesa incalza la giunta, dall’emergenza abitativa al lavoro. E a Natale messa in carcere per il vescovo Gambelli",
-   "summary": "Dalla casa al cemento, fino al carcere: l’arcivescovo Gherardo Gambelli e l’abate di San Miniato padre Francesco Bernardo Gianni sono i punti di riferimento di un mondo cattolico che in riva all’Arno…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2027/01/01/chiesa-firenze-emergenza-abitativa-urbanistica-notizie/8616975/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Cronaca",
-   "zone": "Italia",
-   "published_at": "2027-01-01T08:02:24+00:00"
-  },
-  {
-   "id": "6d98a88f261e",
-   "title": "L’ex commissaria prefettizia Rosalba Scialla è indagata per l’occupazione abusiva del Sedil Dominova di Sorrento",
-   "summary": "L’accusa è di favoreggiamento reale, l’articolo 379 del codice penale. È contenuta nell’avviso conclusa indagine notificato al prefetto in pensione Rosalba Scialla, fino a giugno scorso commissario s…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2027/01/01/sedil-dominova-sorrento-occupato-abusivamente-indagata-favoreggiamento-ex-commissaria-prefettizia-scialla/8615785/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Cronaca",
-   "zone": "Italia",
-   "published_at": "2027-01-01T08:02:21+00:00"
-  },
-  {
-   "id": "ab5b4e97d038",
-   "title": "Multato perché chiedeva l’elemosina davanti a Padre Pio, il santo dei poveri: la storia di Emanuele, morto a Natale",
-   "summary": "Ci sono storie che finiscono con un necrologio. E poi ci sono storie che, anche dopo la morte, continuano a porre domande. Quella di Emanuele D’Amico, 46 anni, è una di queste. È morto il 27 dicembre…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2027/01/01/emanuele-damico-multa-elemosina-padre-pio-notizie/8616920/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Cronaca",
-   "zone": "Italia",
-   "published_at": "2027-01-01T08:02:03+00:00"
-  },
-  {
-   "id": "c18d756943df",
-   "title": "Il flop del “master della cartapesta” all’Università del Salento: zero iscritti al corso lanciato in pompa magna da Bernini e Mantovano (con una cerimonia costata 72mila euro)",
-   "summary": "Il master della cartapesta leccese fa flop: zero iscritti per la creatura tenuta a battesimo dalla stessa ministra dell’Università Anna Maria Bernini, in una cerimonia faraonica costata più di 72mila…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2027/01/01/master-cartapesta-universita-salento-zero-iscritti-notizie/8616894/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Cronaca",
-   "zone": "Italia",
-   "published_at": "2027-01-01T08:01:45+00:00"
-  },
-  {
-   "id": "412df899b2cb",
-   "title": "Minorenni, ONG, esiliati: nel 2026 la repressione in Russia si è inasprita ancora di più",
-   "summary": "A quasi cinque anni dall’invasione su larga scala dell’Ucraina, la stretta politica in Russia non rallenta: tra inchieste sulle donazioni (anche in Telegram Stars), processi contro gli adolescenti, i…",
-   "image": null,
-   "url": "https://www.valigiablu.it/minorenni-ong-esiliati-repressione-russia-2026/",
-   "source": "Valigia Blu",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2027-01-01T08:00:00+00:00"
-  },
-  {
-   "id": "6741fd66ef7c",
-   "title": "Agenda 2027 – Trump attacca Cuba e spariglia le carte globali: cosa ci aspetta nel nuovo anno",
-   "summary": "L’Anno Nuovo, quale che sia, nasce sempre con un carico di speranze, che spesso si rivelano illusioni, e di timori, che spesso trovano conferma. Quando, poi, un anno è nel segno di Trump, c’è davvero…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2027/01/01/agenda-2027-trump-attacca-cuba-e-spariglia-le-carte-globali-cosa-ci-aspetta-nel-nuovo-anno/8615930/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2027-01-01T07:59:17+00:00"
-  },
-  {
    "id": "01d0ea47e427",
    "title": "Saldi invernali, quando i “desideri” scendono di prezzo",
    "summary": "Dopo la corsa ai regali di Natale, c’è grande attesa per i saldi invernali. In Puglia l'appuntamento con i ribassi di stagione comincia il 5 gennaio",
@@ -1672,17 +2046,6 @@
    "category": "Altro",
    "zone": "Salento",
    "published_at": "2027-01-01T07:53:07+00:00"
-  },
-  {
-   "id": "d8fbe2dc6343",
-   "title": "Incendio in un cascinale nel Torinese: sei persone soccorse, tre vigili del fuoco feriti",
-   "summary": "",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2027/01/01/074548020-428cbf7e-b4d9-47d3-8ac8-b09425152932.jpg",
-   "url": "https://www.tgcom24.mediaset.it/cronaca/incendio-in-un-cascinale-nel-torinese-sei-persone-soccorse-tre-vigili-del-fuoco-feriti_120742753-202702k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2027-01-01T07:52:02+00:00"
   },
   {
    "id": "b3a5286d46af",
@@ -1773,17 +2136,6 @@
    "published_at": "2027-01-01T07:38:35+00:00"
   },
   {
-   "id": "fd0ea3e1e482",
-   "title": "Paura del nuovo anno, obiettivi mancati e sensazione di essere in ritardo nella vita: il lato oscuro del Capodanno. La psicologa: “Non spaventa il futuro sconosciuto, ma che non cambi nulla rispetto al presente”",
-   "summary": "Se per molti il Capodanno è il momento dei buoni propositi e della speranza di cogliere nuove opportunità, per altri, forse non pochi, l’arrivo di un nuovo anno può suscitare inquietudine, malinconia…",
-   "image": null,
-   "url": "https://www.ilfattoquotidiano.it/2027/01/01/paura-del-nuovo-anno-obiettivi-mancati-e-sensazione-di-essere-in-ritardo-nella-vita-il-lato-oscuro-del-capodanno-la-psicologa-non-spaventa-il-futuro-sconosciuto-ma-che-non-cambi-nulla-rispetto/8597141/",
-   "source": "Il Fatto Quotidiano",
-   "category": "Salute",
-   "zone": "Italia",
-   "published_at": "2027-01-01T07:30:12+00:00"
-  },
-  {
    "id": "f5a03d07fc6d",
    "title": "Perché l’anno inizia il 1° gennaio: una decisione di Giulio Cesare",
    "summary": "Quando brindiamo al nuovo anno, in realtà stiamo seguendo una decisione presa da Giulio Cesare più di duemila anni fa. È una delle curiosità meno note della nostra quotidianità: il 1° gennaio non è d…",
@@ -1795,15 +2147,15 @@
    "published_at": "2027-01-01T07:25:57+00:00"
   },
   {
-   "id": "c52a4d3bd4d9",
-   "title": "Pordenone, la storia del vecchio aereo Alitalia che diventerà una suite di lusso",
-   "summary": "Il progetto di Raffaele Gardenal e Gabriella Barroero per recuperare e valorizzare il vecchio velivolo",
-   "image": "https://img-prod.tgcom24.mediaset.it/images/2026/12/31/105710719-8ce3c6e9-6941-447f-9f7f-41be1834fa8d.png",
-   "url": "https://www.tgcom24.mediaset.it/cronaca/pordenone-vecchio-aereo-alitalia-abbandonato-diventera-suite-di-lusso_120722990-202602k.shtml",
-   "source": "TGCOM24",
-   "category": "Altro",
-   "zone": "Italia",
-   "published_at": "2027-01-01T07:24:15+00:00"
+   "id": "fc59dd3b4b39",
+   "title": "Per il Taranto un mese che può indirizzare la stagione",
+   "summary": "",
+   "image": "https://wp.trnews.it/wp-content/uploads/2026/12/Screenshot-2026-12-31-200459.png",
+   "url": "https://trnews.it/2027/01/01/per-il-taranto-un-mese-che-puo-indirizzare-la-stagione",
+   "source": "TeleRama News",
+   "category": "Sport",
+   "zone": "Taranto",
+   "published_at": "2027-01-01T07:14:42+00:00"
   },
   {
    "id": "ffd1f88b87ef",
@@ -1859,17 +2211,6 @@
    "category": "Altro",
    "zone": "Lecce",
    "published_at": "2027-01-01T07:30:00+01:00"
-  },
-  {
-   "id": "fc59dd3b4b39",
-   "title": "Per il Taranto un mese che può indirizzare la stagione",
-   "summary": "",
-   "image": "https://wp.trnews.it/wp-content/uploads/2026/12/Screenshot-2026-12-31-200459.png",
-   "url": "https://trnews.it/2027/01/01/per-il-taranto-un-mese-che-puo-indirizzare-la-stagione",
-   "source": "TeleRama News",
-   "category": "Sport",
-   "zone": "Taranto",
-   "published_at": "2027-01-01T06:14:42+00:00"
   },
   {
    "id": "f05f56ba24cc",
@@ -4015,428 +4356,43 @@
    "category": "Cultura",
    "zone": "Lecce",
    "published_at": "2026-12-30T10:56:10+00:00"
-  },
-  {
-   "id": "e7d03235795a",
-   "title": "Beethoven fra ironia e dramma: al Teatro Paisiello l’omaggio di Gabriele e Luigi Ceci",
-   "summary": "LECCE – Ironia, vitalità, virtuosismo e dramma si incontrano nel nuovo appuntamento dei “Concerti con Aperitivo” della Camerata Musicale Salentina. Domenica 24 gennaio 2027 alle 11, il Teatro Paisiel…",
-   "image": null,
-   "url": "https://www.corrieresalentino.it/2026/12/beethoven-fra-ironia-e-dramma-al-teatro-paisiello-lomaggio-di-gabriele-e-luigi-ceci/",
-   "source": "Corriere Salentino",
-   "category": "Eventi",
-   "zone": "Lecce",
-   "published_at": "2026-12-30T10:53:36+00:00"
-  },
-  {
-   "id": "6aa82e85db0b",
-   "title": "Maltrattamenti e lesioni personali a una donna: arrestato il compagno",
-   "summary": "Prevaricazioni, offese e violenze nell'ultimo anno e mezzo. La vittima ha dovuto ricorrere anche alle cure del personale sanitario per lievi lesioni",
-   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/33414452891861/polizia-a-ostuni-2.jpg",
-   "url": "https://www.brindisireport.it/cronaca/ostuni-maltrattamenti-lesioni-personali-donna-arrestato-compagno.html",
-   "source": "BrindisiReport",
-   "category": "Cronaca",
-   "zone": "Salento",
-   "published_at": "2026-12-30T11:46:00+01:00"
-  },
-  {
-   "id": "d6d4284c7a94",
-   "title": "Serie C, il Potenza scappa, alle sue spalle è bagarre. La lotta per la B si accende",
-   "summary": "",
-   "image": "https://wp.trnews.it/wp-content/uploads/2026/12/potenza-1024x682.jpeg",
-   "url": "https://trnews.it/2026/12/30/serie-c-il-potenza-scappa-alle-sue-spalle-e-bagarre-la-lotta-per-la-b-si-accende",
-   "source": "TeleRama News",
-   "category": "Sport",
-   "zone": "Lecce",
-   "published_at": "2026-12-30T10:45:56+00:00"
-  },
-  {
-   "id": "957f9f288f5d",
-   "title": "Provincia di Lecce, il bilancio 2026 di Tarantino. 66 milioni per scuole e strade",
-   "summary": "Scopri il bilancio 2026 della Provincia di Lecce guidata da Fabio Tarantino: 66 milioni PNRR per le scuole, strade sicure, tutela ambientale, lavoro e legalità.",
-   "image": null,
-   "url": "https://www.leccenews24.it/attualita/provincia-di-lecce-bilancio-2026-fabio-tarantino.htm",
-   "source": "LecceNews24",
-   "category": "Altro",
-   "zone": "Lecce",
-   "published_at": "2026-12-30T10:41:51+00:00"
-  },
-  {
-   "id": "98cda8861f8c",
-   "title": "Monteroni di Lecce elegge la Befana 2027: dirette su Rai 1, Rai 2 e Telenorba",
-   "summary": "Monteroni di Lecce si prepara a eleggere la sua nuova Befana il 5 e 6 gennaio 2027, con dirette tel…",
-   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/35814921586851/casa_della_befana_2027.jpg",
-   "url": "https://www.lecceprima.it/eventi/elezione-befana-monteroni-2027.html",
-   "source": "LeccePrima",
-   "category": "Eventi",
-   "zone": "Lecce",
-   "published_at": "2026-12-30T11:40:48+01:00"
-  },
-  {
-   "id": "a745c31df47a",
-   "title": "Meteo di domani 31 dicembre nel Salento: previsioni, temperature e cosa aspettarsi",
-   "summary": "Puglia – Giornata all’insegna del tempo asciutto su tutta la regione con cieli poco o irregolarmente nuvolosi sia al mattino che al pomeriggio. In serata e nottata nuvolosità in aumento e piogge spar…",
-   "image": null,
-   "url": "https://www.corrieresalentino.it/2026/12/meteo-di-domani-31-dicembre-nel-salento-previsioni-temperature-e-cosa-aspettarsi/",
-   "source": "Corriere Salentino",
-   "category": "Altro",
-   "zone": "Salento",
-   "published_at": "2026-12-30T10:40:12+00:00"
-  },
-  {
-   "id": "3b8c82d4ec5d",
-   "title": "Taranto, 14enne perse dita di una mano per un petardo: al Policlinico di Bari ricostruito pollice dall'alluce",
-   "summary": "",
-   "image": "https://wp.trnews.it/wp-content/uploads/2026/12/Paziente_dopo_impianto_dito-1798620220857.jpeg--e1798626948726.webp",
-   "url": "https://trnews.it/2026/12/30/taranto-14enne-perse-dita-di-una-mano-per-un-petardo-al-policlinico-di-bari-ricostruito-pollice-dallalluce",
-   "source": "TeleRama News",
-   "category": "Cronaca",
-   "zone": "Taranto",
-   "published_at": "2026-12-30T10:35:53+00:00"
-  },
-  {
-   "id": "8b4940395824",
-   "title": "Tutelare sicurezza, animali e patrimonio: stop a botti e fuochi d’artificio di fine anno",
-   "summary": "Diversi comuni della provincia di Brindisi hanno emesso apposite ordinanze per vietare l'utilizzo e l'accensione di materiale pirotecnico durante le festività",
-   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/12910098889738/fuochi-artificio-botti-capodanno.jpeg",
-   "url": "https://www.brindisireport.it/attualita/brindisi-tutelare-sicurezza-animali-patrimonio-stop-botti-fuochi-artificio-fine-anno.html",
-   "source": "BrindisiReport",
-   "category": "Altro",
-   "zone": "Brindisi",
-   "published_at": "2026-12-30T11:18:00+01:00"
-  },
-  {
-   "id": "4123e4999138",
-   "title": "Tenta la truffa del “finto carabiniere” a un anziano, ma viene bloccato e denunciato un 18enne",
-   "summary": "Nei giorni scorsi, a Melendugno, un 18enne è finito nei guai dopo l’intervento dei carabinieri. Avrebbe cercato di raggirare un uomo, con la tecnica dell’auto coinvolta in una presunta rapina. Un par…",
-   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/27563892316715/foto1-1-12.jpg",
-   "url": "https://www.lecceprima.it/cronaca/denuncia-truffa-anziani-melendugno-30-dicembre-2026.html",
-   "source": "LeccePrima",
-   "category": "Cronaca",
-   "zone": "Lecce",
-   "published_at": "2026-12-30T11:05:01+01:00"
-  },
-  {
-   "id": "9a650b84aa1b",
-   "title": "Il 2027 di Terza Pagina: nuove energie, nuove storie, nuovi sguardi",
-   "summary": "Dopo cinque anni cambia il progetto editoriale della rubrica culturale di LeccePrima. Nuovi percorsi narrativi, incontri con il mondo culturale, letteratura contemporanea e speciali tematici per alla…",
-   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/22767296496864/copertina_2027.jpg",
-   "url": "https://www.lecceprima.it/blog/terza-pagina/terza-pagina-2027.html",
-   "source": "LeccePrima",
-   "category": "Altro",
-   "zone": "Salento",
-   "published_at": "2026-12-30T11:02:29+01:00"
-  },
-  {
-   "id": "8b570767e264",
-   "title": "Torna \"Goal di Natale\": il torneo di calcio per regalare un sorriso ai bambini della pediatria",
-   "summary": "Sabato 2 gennaio alla struttura tensostatica di via Pietro Mennea si gioca per beneficenza. L'intero ricavato sarà devoluto all'acquisto di doni che Babbo Natale e la Befana consegneranno ai piccoli…",
-   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/38100357179552/il-castello-incantato-nella-pediatria-del-camberlingo-2026.jpeg",
-   "url": "https://www.brindisireport.it/attualita/carovigno-torna-goal-natale-torneo-calcio-beneficienza-doni-bambini-pediatria.html",
-   "source": "BrindisiReport",
-   "category": "Altro",
-   "zone": "Salento",
-   "published_at": "2026-12-30T10:37:00+01:00"
-  },
-  {
-   "id": "ad13aa75b921",
-   "title": "Torre Chianca, correnti e moto ondoso creano una barra di sabbia e alghe ridisegnando la foce dell’Idume",
-   "summary": "Ancora una volta la forza della natura mostra tutta la sua potenza lungo il litorale leccese, modificando in modo evidente la morfologia della costa. A Torre Chianca, marina di Lecce, l’azione combin…",
-   "image": null,
-   "url": "https://www.corrieresalentino.it/2026/12/torre-chianca-correnti-e-moto-ondoso-creano-una-barra-di-sabbia-e-alghe-ridisegnando-la-foce-dellidume/",
-   "source": "Corriere Salentino",
-   "category": "Altro",
-   "zone": "Lecce",
-   "published_at": "2026-12-30T09:36:32+00:00"
-  },
-  {
-   "id": "0a27e664924d",
-   "title": "Capodanno a Nardò: festa in piazza Salandra con i Tv Color",
-   "summary": "La notte più attesa dell'anno si prepara ad accendere il cuore della città. Nardò si prepara a salutare il 2026 e ad accogliere il nuovo anno con una grande festa in piazza Salandra, all'insegna...",
-   "image": "https://slyvi-tstorage.fra1.digitaloceanspaces.com/l100750213320_tml668590913281_306151970005_1798621583399348.png",
-   "url": "https://www.leccesette.it/news/293189619206/capodanno-a-nard-festa-in-piazza-salandra-con-i-tv-color",
-   "source": "LecceSette",
-   "category": "Altro",
-   "zone": "Lecce",
-   "published_at": "2026-12-30T10:28:00+01:00"
-  },
-  {
-   "id": "3ba282936168",
-   "title": "Tra l’inverno demografico e l’Italia della stabilità, perché è importante ”cambiare sguardo”",
-   "summary": "Con il suo libro Carlo Salvemini attraversa i mutamenti italiani chiedendosi quali trasformazioni meritino di avere la precedenza e soprattutto quale idea di Paese possa tenere insieme le scelte",
-   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/55996906930096/dsc_0135.jpg",
-   "url": "https://www.lecceprima.it/attualita/lecce-cambiare-sguardo-carlo-salvemini.html",
-   "source": "LeccePrima",
-   "category": "Altro",
-   "zone": "Salento",
-   "published_at": "2026-12-30T10:21:00+01:00"
-  },
-  {
-   "id": "26e147b33613",
-   "title": "Sicurezza stradale: \"Nuovi impianti di illuminazione pubblica e una rotatoria a Tuturano\"",
-   "summary": "Pasquale Luperti (Fi): “In consiglio provinciale accolte le nostre istanze. Interventi anche sulla San Vito dei Normanni - Carovigno”",
-   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/19069192252582/la-strada-provinciale-carovigno-san-vito-al-buio.jpg",
-   "url": "https://www.brindisireport.it/scuola/sicurezza-strade-provincia-rotatorie-interventi-brindisi.html",
-   "source": "BrindisiReport",
-   "category": "Altro",
-   "zone": "Brindisi",
-   "published_at": "2026-12-30T10:03:00+01:00"
-  },
-  {
-   "id": "6a601759f738",
-   "title": "Disciplina, impegno e rispetto. E' il Lecce targato Calabro",
-   "summary": "",
-   "image": "https://wp.trnews.it/wp-content/uploads/2026/12/caloabro-e1798570147725-1024x777.jpg",
-   "url": "https://trnews.it/2026/12/30/disciplina-impegno-e-rispetto-e-il-lecce-targato-calabro",
-   "source": "TeleRama News",
-   "category": "Sport",
-   "zone": "Lecce",
-   "published_at": "2026-12-30T09:00:52+00:00"
-  },
-  {
-   "id": "248fd25d7923",
-   "title": "Dalla Ruota della Fortuna alla passione per i supermercati, Giulia Manni si racconta",
-   "summary": "La campionessa leccese de La Ruota della Fortuna, Giulia Manni, è protagonista di un’intervista ironica su Instagram nel nuovo format “Tra una lettera e l’altra”, ideato e condotto dall’ex...",
-   "image": "https://slyvi-tstorage.fra1.digitaloceanspaces.com/l100750213320_tml668590913281_512310400213_1798619560588769.jpg",
-   "url": "https://www.leccesette.it/news/256682397190/giulia-manni-de-la-ruota-della-fortuna-si-racconta",
-   "source": "LecceSette",
-   "category": "Altro",
-   "zone": "Salento",
-   "published_at": "2026-12-30T10:00:00+01:00"
-  },
-  {
-   "id": "6ce2c305cf60",
-   "title": "Covid, aumentano i contagi anche in Puglia: la Regione richiama le Asl alla vigilanza",
-   "summary": "In crescita i casi registrati nell'ultima settimana, pur su numeri contenuti. Il Dipartimento Salute e Benessere diffonde una circolare per uniformare le procedure di sorveglianza nelle strutture san…",
-   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/16861836966422/tampone-rapido-covid-tamponi-2.jpeg",
-   "url": "https://www.brindisireport.it/attualita/puglia-covid-aumentano-contagi-regione-richiama-asl-alla-vigilanza.html",
-   "source": "BrindisiReport",
-   "category": "Altro",
-   "zone": "Salento",
-   "published_at": "2026-12-30T09:33:00+01:00"
-  },
-  {
-   "id": "0d420719ebdc",
-   "title": "Liste d’attesa, la Puglia vara il piano 2026-2028: cinque azioni per ridurre i tempi",
-   "summary": "La Giunta rende strutturali le misure: percorsi di tutela, controlli fissati dai professionisti, sale operatorie su 12 ore e monitoraggio mensile per portare almeno il 90 per cento delle cure entro l…",
-   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/26745797587336/7cd495ef-1028-4b22-a3e7-1f77bb6cf2a7.jpg",
-   "url": "https://www.lecceprima.it/salute/liste-attesa-puglia-2026-2028.html",
-   "source": "LeccePrima",
-   "category": "Salute",
-   "zone": "Salento",
-   "published_at": "2026-12-30T09:28:56+01:00"
-  },
-  {
-   "id": "d66f3f1107cc",
-   "title": "Auto fuori controllo abbatte muro e palo della luce: grave una donna",
-   "summary": "Grave incidente all’alba sulla provinciale 6, tra Monteroni di Lecce e Copertino, dove una Fiat Punto, condotta da una donna di 26 anni, è uscita autonomamente di strada. Non risultano coinvolti...",
-   "image": "https://slyvi-tstorage.fra1.digitaloceanspaces.com/l100750213320_tml668590913281_99993539797_1798618679539721.jpg",
-   "url": "https://www.leccesette.it/news/531560304134/incidente-tra-monteroni-e-copertino-grave-una-26enne",
-   "source": "LecceSette",
-   "category": "Cronaca",
-   "zone": "Lecce",
-   "published_at": "2026-12-30T09:18:00+01:00"
-  },
-  {
-   "id": "41fb1e1fdac9",
-   "title": "Armonia e beneficenza: l’Ensemble Tito Schipa inaugura il nuovo anno a Tuglie",
-   "summary": "TUGLIE (Lecce) : Iniziare il nuovo anno all’insegna della grande musica e della solidarietà concreta. È questa la doppia promessa del Concerto di Capodanno organizzato dalla Compagnia “Calandra” di T…",
-   "image": null,
-   "url": "https://www.corrieresalentino.it/2026/12/armonia-e-beneficenza-lensemble-tito-schipa-inaugura-il-nuovo-anno-a-tuglie/",
-   "source": "Corriere Salentino",
-   "category": "Cultura",
-   "zone": "Lecce",
-   "published_at": "2026-12-30T08:08:35+00:00"
-  },
-  {
-   "id": "276b43d603d6",
-   "title": "\"Il bomber delle città di mare\": Marcello Prima si racconta nel libro di Mimmo Ciaccia",
-   "summary": "Dall'infanzia tra i vicoli di Carovigno fino all'arrivo al Brindisi, la squadra che sognava da bambino. Qui, però, la società crollò, gli stipendi sparirono e i giocatori più importanti partirono. Pr…",
-   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/60039360532480/marcello-prima.jpg",
-   "url": "https://www.brindisireport.it/attualita/carovigno-bomber-citta-mare-marcello-prima-libro-mimmo-ciaccia.html",
-   "source": "BrindisiReport",
-   "category": "Altro",
-   "zone": "Brindisi",
-   "published_at": "2026-12-30T09:02:00+01:00"
-  },
-  {
-   "id": "825cc304879d",
-   "title": "Lecce, Vespucci: meno auto in coda, più persone in città",
-   "summary": "Le festività natalizie offrono l’occasione per riflettere sulla capacità di Lecce di accogliere migliaia di visitatori senza compromettere la qualità della vita dei cittadini. A proporre una diversa…",
-   "image": null,
-   "url": "https://www.corrieresalentino.it/2026/12/lecce-vespucci-meno-auto-in-coda-piu-persone-in-citta/",
-   "source": "Corriere Salentino",
-   "category": "Politica",
-   "zone": "Lecce",
-   "published_at": "2026-12-30T08:00:14+00:00"
-  },
-  {
-   "id": "7d2d8a25c8dd",
-   "title": "Incidente sulla Monteroni-Copertino, 26enne in codice rosso al “Vito Fazzi”",
-   "summary": "Schianto autonomo sulla SP6 tra Monteroni di Lecce e Copertino: 26enne trasportata in codice rosso al Vito Fazzi. Intervento dei Vigili del Fuoco per la messa in sicurezza.",
-   "image": null,
-   "url": "https://www.leccenews24.it/cronaca/incidente-stradale-sp6-monteroni-copertino-grave-26enne.htm",
-   "source": "LecceNews24",
-   "category": "Cronaca",
-   "zone": "Lecce",
-   "published_at": "2026-12-30T07:40:34+00:00"
-  },
-  {
-   "id": "7c3ab566047a",
-   "title": "Capodanno in cordoglio: luminarie spente per un’ora in memoria delle vittime di Lampedusa",
-   "summary": "La Giunta comunale guidata dal sindaco Marco Ruggiero ha approvato all’unanimità l’iniziativa simbolica per il 1° gennaio per ricordare i bambini e i migranti scomparsi nel naufragio dello scorso dic…",
-   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/46652133740693/luminarie-natalizie-2026-san-vito-dei-normanni.jpeg",
-   "url": "https://www.brindisireport.it/attualita/san-vito-normanni-capodanno-cordoglio-luminarie-spente-memoria-vittime-lampedusa.html",
-   "source": "BrindisiReport",
-   "category": "Altro",
-   "zone": "Salento",
-   "published_at": "2026-12-30T08:38:00+01:00"
-  },
-  {
-   "id": "fd6fbca903bc",
-   "title": "Covid, aumentano i casi in Puglia: la Regione dirama circolare",
-   "summary": "Come riportato sul sito istituzionale della Regione Puglia, nelle ultime settimane sono aumentati i casi di SARS-CoV-2, complice il periodo dell’anno favorevole alla diffusione dei virus...",
-   "image": "https://slyvi-tstorage.fra1.digitaloceanspaces.com/l100750213320_tml668590913281_460770792661_1798615351525638.jpg",
-   "url": "https://www.leccesette.it/news/119243443718/covid-aumentano-casi-in-puglia-la-regione-dirama-circolare",
-   "source": "LecceSette",
-   "category": "Salute",
-   "zone": "Salento",
-   "published_at": "2026-12-30T08:30:50+01:00"
-  },
-  {
-   "id": "f4d6536d12a5",
-   "title": "Capodanno e botti a Lecce, l’appello di Pagliaro e i divieti del Regolamento",
-   "summary": "Scopri l'appello di Gianmarco Pagliaro per un Capodanno senza botti a Lecce: i divieti del Regolamento di Polizia Urbana e i consigli per proteggere cani e gatti.",
-   "image": "https://www.leccenews24.it/wp-content/uploads/2026/12/895428050_122245776452309514_4049840596023718697_n.jpg",
-   "url": "https://www.leccenews24.it/attualita/capodanno-senza-botti-lecce-divieti-appello-pagliaro.htm",
-   "source": "LecceNews24",
-   "category": "Altro",
-   "zone": "Lecce",
-   "published_at": "2026-12-30T07:22:50+00:00"
-  },
-  {
-   "id": "10a4ee79040f",
-   "title": "Lecce, musica e scienza si incontrano per promuovere la cultura del benessere",
-   "summary": "Quale relazione intercorre tra la musica, il funzionamento del cervello e i processi di apprendimento? Da questo interrogativo prende vita “MUSICA E CERVELLO – Neuroscienze e Pedagogia nel segno...",
-   "image": "https://slyvi-tstorage.fra1.digitaloceanspaces.com/l100750213320_tml668590913281_185892885717_1798615354754141.jpg",
-   "url": "https://www.leccesette.it/news/394121350662/lecce-rassegna-note-di-benessere-il-30-dicembre-2026",
-   "source": "LecceSette",
-   "category": "Altro",
-   "zone": "Lecce",
-   "published_at": "2026-12-30T08:22:47+01:00"
-  },
-  {
-   "id": "2677995be362",
-   "title": "Auto fuori controllo sulla provinciale: abbattuti un muro e un palo della luce, grave una 26enne",
-   "summary": "Una giovane automobilista è stata trasportata in “codice rosso” al “Vito Fazzi” di Lecce, dopo aver perso il controllo della sua auto lungo la via che collega Monteroni di Lecce e Copertino. Sul post…",
-   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/66198525514140/whatsapp-image-2026-12-30-at-09-28-52.jpeg",
-   "url": "https://www.lecceprima.it/cronaca/incidente-stradale/incidente-grave-monteroni-copertino-30-dicembre-2026.html",
-   "source": "LeccePrima",
-   "category": "Altro",
-   "zone": "Lecce",
-   "published_at": "2026-12-30T08:07:49+01:00"
-  },
-  {
-   "id": "2155d54dfd88",
-   "title": "Al via i Patti di collaborazione: cittadini protagonisti nella cura dei beni comuni",
-   "summary": "Il Comune apre a singoli cittadini, associazioni, imprese, scuole e gruppi informali la possibilità di presentare progetti per la gestione e la rigenerazione di spazi pubblici e iniziative culturali.…",
-   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/69484168654573/immagine-1-8.jpeg",
-   "url": "https://www.brindisireport.it/attualita/via-patti-collaborazione-cittadini-san-vito-normanni.html",
-   "source": "BrindisiReport",
-   "category": "Altro",
-   "zone": "Salento",
-   "published_at": "2026-12-30T08:06:00+01:00"
-  },
-  {
-   "id": "8ac2bef3e807",
-   "title": "Sanità pugliese: approvato il Piano per la gestione delle liste d’attesa 2026-2028",
-   "summary": "Come comunicato attraverso il sito istituzionale della Regione Puglia, la Giunta ha approvato il Piano per la gestione delle liste d’attesa 2026-2028, che prevede nuovi percorsi di tutela,...",
-   "image": "https://slyvi-tstorage.fra1.digitaloceanspaces.com/l100750213320_tml668590913281_300414162133_176476403210191.jpg",
-   "url": "https://www.leccesette.it/news/187962920454/sanit-puglia-piano-gestione-liste-dattesa-2026-2028",
-   "source": "LecceSette",
-   "category": "Salute",
-   "zone": "Salento",
-   "published_at": "2026-12-30T08:00:00+01:00"
-  },
-  {
-   "id": "3903c99a2103",
-   "title": "Il sole si nasconde dietro il Pollino",
-   "summary": "Lo scatto di una lettrice da Gallipoli",
-   "image": "https://citynews-lecceprima.stgy.ovh/~media/original-hi/8784872968420/1000770572.jpg",
-   "url": "https://www.lecceprima.it/speciale/foto-giorno/foto-del-giorno-gallipoli-30-dicembre-2026.html",
-   "source": "LeccePrima",
-   "category": "Altro",
-   "zone": "Lecce",
-   "published_at": "2026-12-30T07:56:57+01:00"
-  },
-  {
-   "id": "1f595fb9df3a",
-   "title": "Provincia di Lecce, il bilancio del 2026: investimenti, servizi, tutela del territorio e opportunità per i giovani",
-   "summary": "LECCE – Gli investimenti nell’edilizia scolastica e nella viabilità, le politiche ambientali, il sostegno all’occupazione, l’innovazione, l’attenzione ai giovani, la promozione della legalità e il ra…",
-   "image": null,
-   "url": "https://www.corrieresalentino.it/2026/12/provincia-di-lecce-il-bilancio-del-2026-investimenti-servizi-tutela-del-territorio-e-opportunita-per-i-giovani/",
-   "source": "Corriere Salentino",
-   "category": "Politica",
-   "zone": "Lecce",
-   "published_at": "2026-12-30T06:41:20+00:00"
-  },
-  {
-   "id": "723427ce8864",
-   "title": "Canile comunale e benessere animale, Fusco: \"No alla privatizzazione dei servizi\"",
-   "summary": "Il consigliere del Movimento 5 Stelle ha richiamato l'ordine del giorno approvato all'unanimità oltre un anno fa. Marchionna e il presidente del Consiglio si sono impegnati a istituire il garante del…",
-   "image": "https://citynews-brindisireport.stgy.ovh/~media/original-hi/69639496286447/roberto-fusco-12.jpeg",
-   "url": "https://www.brindisireport.it/politica/canile-benessere-animali-roberto-fusco-brindisi.html",
-   "source": "BrindisiReport",
-   "category": "Politica",
-   "zone": "Salento",
-   "published_at": "2026-12-30T07:38:00+01:00"
-  },
-  {
-   "id": "092b7ea9f22d",
-   "title": "L’almanacco di oggi 30 dicembre",
-   "summary": "Il Santo del giorno: Sant’Eugenio. Il proverbio di Mesciu Ronzu: Amore, tosse e rugna, nù sse potenu scunnere. Significato: L’amore, la tosse e la rogna non si possono nascondere a lungo. – Sono nati…",
-   "image": null,
-   "url": "https://www.corrieresalentino.it/2026/12/lalmanacco-di-oggi-30-dicembre/",
-   "source": "Corriere Salentino",
-   "category": "Altro",
-   "zone": "Salento",
-   "published_at": "2026-12-30T06:30:21+00:00"
   }
  ],
  "sources_status": [
   {
    "source": "Corriere Salentino",
    "ok": true,
-   "last_ok": "2027-01-02T03:48:59.352932+00:00",
+   "last_ok": "2027-01-02T10:55:57.032490+00:00",
    "error": null
   },
   {
    "source": "TeleRama News",
    "ok": true,
-   "last_ok": "2027-01-02T03:48:59.352932+00:00",
+   "last_ok": "2027-01-02T10:55:57.032490+00:00",
    "error": null
   },
   {
    "source": "LecceNews24",
    "ok": true,
-   "last_ok": "2027-01-02T03:48:59.352932+00:00",
+   "last_ok": "2027-01-02T10:55:57.032490+00:00",
    "error": null
   },
   {
    "source": "LeccePrima",
    "ok": true,
-   "last_ok": "2027-01-02T03:48:59.352932+00:00",
+   "last_ok": "2027-01-02T10:55:57.032490+00:00",
    "error": null
   },
   {
    "source": "LecceSette",
    "ok": true,
-   "last_ok": "2027-01-02T03:48:59.352932+00:00",
+   "last_ok": "2027-01-02T10:55:57.032490+00:00",
    "error": null
   },
   {
    "source": "BrindisiReport",
    "ok": true,
-   "last_ok": "2027-01-02T03:48:59.352932+00:00",
+   "last_ok": "2027-01-02T10:55:57.032490+00:00",
    "error": null
   },
   {
@@ -4448,44 +4404,44 @@
   {
    "source": "Valigia Blu",
    "ok": true,
-   "last_ok": "2027-01-02T03:48:59.352932+00:00",
+   "last_ok": "2027-01-02T10:55:57.032490+00:00",
    "error": null
   },
   {
    "source": "IrpiMedia",
    "ok": true,
-   "last_ok": "2027-01-02T03:48:59.352932+00:00",
+   "last_ok": "2027-01-02T10:55:57.032490+00:00",
    "error": null
   },
   {
    "source": "Altreconomia",
    "ok": true,
-   "last_ok": "2027-01-02T03:48:59.352932+00:00",
+   "last_ok": "2027-01-02T10:55:57.032490+00:00",
    "error": null
   },
   {
    "source": "Openpolis",
    "ok": true,
-   "last_ok": "2027-01-02T03:48:59.352932+00:00",
+   "last_ok": "2027-01-02T10:55:57.032490+00:00",
    "error": null
   },
   {
    "source": "Internazionale",
    "ok": true,
-   "last_ok": "2027-01-02T03:48:59.352932+00:00",
+   "last_ok": "2027-01-02T10:55:57.032490+00:00",
    "error": null
   },
   {
    "source": "TGCOM24",
    "ok": true,
-   "last_ok": "2027-01-02T03:48:59.352932+00:00",
+   "last_ok": "2027-01-02T10:55:57.032490+00:00",
    "error": null
   },
   {
    "source": "Il Fatto Quotidiano",
-   "ok": true,
+   "ok": false,
    "last_ok": "2027-01-02T03:48:59.352932+00:00",
-   "error": null
+   "error": "ValueError: feed vuoto o non valido"
   }
  ]
 }
